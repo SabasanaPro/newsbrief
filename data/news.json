@@ -1,24 +1,10 @@
 {
-  "generatedAt": "2026-11-29T03:28:29+09:00",
+  "generatedAt": "2026-11-29T04:57:17+09:00",
   "categories": [
     {
       "id": "politics",
       "name": "정치",
       "items": [
-        {
-          "title": "'김정은 추가 방중설'에 국정원 \"여러 동향 주시 중\"",
-          "summary": "국가정보원이 김정은 북한 국무위원장의 추가 방중 가능성에 대해 \"여러 동향을 주시 중\"이라고 밝혔습니다.청와대와 외교부도 북중 간…",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867914",
-          "publishedAt": "2026-11-28T07:24:00+00:00",
-          "sourceCount": 5,
-          "otherSources": [
-            "경향신문",
-            "매일경제",
-            "조선일보",
-            "한겨레"
-          ]
-        },
         {
           "title": "李대통령, 주문진시장 방문해 민생 점검…오징어·노가리 구입",
           "summary": "이재명 대통령은 28일 강원도 강릉시 주문진건어물시장을 방문해 상인들을 격려하고 민생 경기를 점검했다.",
@@ -28,6 +14,19 @@
           "sourceCount": 5,
           "otherSources": [
             "SBS",
+            "경향신문",
+            "조선일보",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "'김정은 추가 방중설'에 국정원 \"여러 동향 주시 중\"",
+          "summary": "국가정보원이 김정은 북한 국무위원장의 추가 방중 가능성에 대해 \"여러 동향을 주시 중\"이라고 밝혔습니다.청와대와 외교부도 북중 간…",
+          "source": "SBS",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867914",
+          "publishedAt": "2026-11-28T07:24:00+00:00",
+          "sourceCount": 4,
+          "otherSources": [
             "경향신문",
             "조선일보",
             "한겨레"
@@ -159,15 +158,14 @@
           ]
         },
         {
-          "title": "죄 없는 주민들을 인간방패로 쓰다니…공영방송 폭로에 이스라엘 ‘발칵’",
-          "summary": "현역 군인·장교 실명 공개하며 증언 군견·드론 부족하자 민간인 군사작전 동원 이스라엘군, 관련 의혹 16건 조사 중이스라엘군이 가자지구 전쟁 과정에서 팔레스타인 주민들을 ‘인간 방..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/world/12220654",
-          "publishedAt": "2026-11-28T00:54:29+00:00",
-          "sourceCount": 3,
+          "title": "머스크 \"구글, 스페이스X 연산자원 추가 임차에 관심\"",
+          "summary": "구글이 스페이스X에서 연산자원을 추가로 임차하는 데 관심을 보인 것으로 나타났다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261129003100091",
+          "publishedAt": "2026-11-28T18:58:55+00:00",
+          "sourceCount": 2,
           "otherSources": [
-            "동아일보",
-            "연합뉴스"
+            "SBS"
           ]
         }
       ]
@@ -212,29 +210,29 @@
       "name": "가상화폐",
       "items": [
         {
-          "title": "하락장세 속 낙폭 줄인 알트코인⋯매수세 회복 관건은 12월 FOMC",
-          "summary": "코생지는 가격 흐름 뒤에 가려진 디지털자산 시장의 내부 움직임을 데이터로 관찰하는 블록미디어의 분석 리포트입니다.…",
+          "title": "라트비아 중앙은행 “비트코인 비축 논의한 적 없다”⋯ 국채 토큰화도 신중",
+          "summary": "[멕시코=심영재 특파원] 라트비아 중앙은행이 비트코인(BTC)의 국가 전략 비축자산 편입과 국채 토큰화에 신중한 입장을 밝혔다.…",
           "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1169790?utm_source=general&utm_medium=rss",
-          "publishedAt": "2026-11-28T09:32:18+00:00",
+          "link": "https://www.blockmedia.co.kr/archives/1171820?utm_source=general&utm_medium=rss",
+          "publishedAt": "2026-11-28T19:51:32+00:00",
           "sourceCount": 1,
           "otherSources": []
         },
         {
-          "title": "비트코인, 6만달러 재돌파…변동성 장세 지속",
-          "summary": "[블록미디어 이혜연 기자] 비트코인이 6만달러 선을 다시 돌파하며 투자자들의 이목을 집중시키고 있다. 28일 현재 비트코인은 6만달러 선에서 거래되고 있다.…",
+          "title": "나스닥 2.3% 상승에도 비트코인 하락⋯30일 6만달러 회복 분수령",
+          "summary": "[멕시코=심영재 특파원] 비트코인(BTC)이 미국 나스닥지수 상승에도 6만달러선을 내줬다. 미국 비트코인 현물 상장지수펀드(ETF)에서도 대규모 자금 유출이 이어졌다.…",
           "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1171730?utm_source=general&utm_medium=rss",
-          "publishedAt": "2026-11-28T04:09:41+00:00",
+          "link": "https://www.blockmedia.co.kr/archives/1171818?utm_source=general&utm_medium=rss",
+          "publishedAt": "2026-11-28T19:34:42+00:00",
           "sourceCount": 1,
           "otherSources": []
         },
         {
-          "title": "바이낸스 출금 정상화…일부 네트워크는 ‘점검 중'",
-          "summary": "[블록미디어 이혜연 기자] 세계 최대 디지털자산(가상자산) 거래소인 바이낸스가 지난 10월 해킹 사고 이후 걸어뒀던 출금 정지 조치를 모두 풀었다.…",
+          "title": "트럼프 일가 WLFI, 하루 새 54% 하락⋯ 바이낸스 선물 거래 조사",
+          "summary": "[멕시코=심영재 특파원] 트럼프 대통령 일가가 지원하는 탈중앙화금융(디파이·DeFi) 프로젝트 월드리버티파이낸셜(WLFI)의 토큰 가격이 하루 만에 반토막 났다.…",
           "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1171720?utm_source=general&utm_medium=rss",
-          "publishedAt": "2026-11-28T03:25:36+00:00",
+          "link": "https://www.blockmedia.co.kr/archives/1171815?utm_source=general&utm_medium=rss",
+          "publishedAt": "2026-11-28T19:22:38+00:00",
           "sourceCount": 1,
           "otherSources": []
         }
@@ -256,14 +254,14 @@
           ]
         },
         {
-          "title": "우승 트로피 든 FC서울 김진수의 MVP 욕심…\"꼭 내가 받길\"",
-          "summary": "\"축구 선수로 처음 우승을 경험했을 때만큼 이번에도 기쁩니다.\"",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261128048400007",
-          "publishedAt": "2026-11-28T09:58:34+00:00",
+          "title": "FC서울 서포터즈에게 우승 트로피 건네는 주장 김진수",
+          "summary": "[OSEN=서울월드컵경기장, 박준형 기자] 10년을 기다린 FC서울의 우승 대관식은 그 어느 때보다 화려했다.FC서울은 28일 오후 2시 서울월드컵경기장에서 열린 하나은행 K리그1 2026 37라운드에서 대전하나시티즌을 4-1로 완파했다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/sports/sports_photo/2026/11/28/GU2WCN3CGM4DSZBYGA2DGMTGMM/",
+          "publishedAt": "2026-11-28T14:04:00+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "조선일보"
+            "연합뉴스"
           ]
         },
         {
@@ -294,7 +292,7 @@
       "name": "국제정세",
       "phrase": "김정은 추가 방중설 에 국정원 여러 동향 주시",
       "sentence": "국가정보원이 김정은 북한 국무위원장의 추가 방중 가능성에 대해 \"여러 동향을 주시 중\"이라고 밝혔습니다.청와대와 외교부도 북중 간…",
-      "articleCount": 244,
+      "articleCount": 230,
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008867914"
     },
     {
@@ -302,7 +300,7 @@
       "name": "AI·인공지능",
       "phrase": "젠슨황 불륜 상대 연계 中시설서 엔비디아",
       "sentence": "젠슨 황 엔비디아 최고경영자(CEO)의 불륜 상대였던 앨리스 황과 연계된 중국 데이터센터에 미국의 수출통제 ...",
-      "articleCount": 222,
+      "articleCount": 202,
       "link": "https://www.yna.co.kr/view/AKR20261128002400072"
     },
     {
@@ -310,7 +308,7 @@
       "name": "스포츠",
       "phrase": "우승 트로피 든 FC서울 김진수의 MVP 욕심",
       "sentence": "\"축구 선수로 처음 우승을 경험했을 때만큼 이번에도 기쁩니다.\"",
-      "articleCount": 120,
+      "articleCount": 119,
       "link": "https://www.yna.co.kr/view/AKR20261128048400007"
     },
     {
@@ -318,47 +316,47 @@
       "name": "교육",
       "phrase": "올 수능 부정행위 70% 급증⋯ 스마트기기",
       "sentence": "국민일보DB 올해 대학수학능력시험(수능)에서 부정행위 적발 건수가 작년보다 70% 급증한 것으로 나타났다.…",
-      "articleCount": 111,
+      "articleCount": 98,
       "link": "https://www.kmib.co.kr/article/20261127500860"
+    },
+    {
+      "id": "entertain",
+      "name": "연예·문화",
+      "phrase": "빌뇌브 감독 영화의 신에게 기도",
+      "sentence": "올해 할리우드 최고 기대작인 '어벤져스: 둠스데이'와 '듄: 파트3'가 같은 날 개봉하며 맞대결을 예...",
+      "articleCount": 89,
+      "link": "https://www.yna.co.kr/view/AKR20261128011300075"
     },
     {
       "id": "stock",
       "name": "증시",
       "phrase": "나스닥 2.3%↑",
       "sentence": "미국 뉴욕증시의 3대 주요 주가지수가 27일(현지시간) 인공지능(AI) 투자에 대한 우려가 완화되면서 일제히...",
-      "articleCount": 100,
+      "articleCount": 88,
       "link": "https://www.yna.co.kr/view/AKR20261128004851072"
     },
     {
-      "id": "entertain",
-      "name": "연예·문화",
-      "phrase": "이정재와 설립한 아티스트컴퍼니 떠났다",
-      "sentence": "배우 정우성이 이정재와 함께 설립한 소속사 아티스트컴퍼니를 떠났다.",
-      "articleCount": 93,
-      "link": "https://www.yna.co.kr/view/AKR20261127133500005"
+      "id": "realestate",
+      "name": "부동산",
+      "phrase": "비거주1주택 지적",
+      "sentence": "홍익표 통일부 장관 후보자가 자신과 배우자 등 가족 명의로 64억9천300만원의 재산을 신고했다.",
+      "articleCount": 75,
+      "link": "https://www.yna.co.kr/view/AKR20261127131452001"
     },
     {
       "id": "health",
       "name": "건강·의료",
       "phrase": "응급구조사 등 보건의료인 국시서도",
       "sentence": "최근 스마트안경·초소형 카메라 등 첨단기기를 활용한 각종 시험 부정행위가 논란이 되면서 보건의료인 국가시험도 ...",
-      "articleCount": 78,
+      "articleCount": 70,
       "link": "https://www.yna.co.kr/view/AKR20261128028700530"
-    },
-    {
-      "id": "realestate",
-      "name": "부동산",
-      "phrase": "광명 아파트 신축 공사현장서 60대 작업자",
-      "sentence": "경기 광명시의 아파트 신축 공사현장에서 60대 작업자가 추락해 숨졌다.",
-      "articleCount": 76,
-      "link": "https://www.yna.co.kr/view/AKR20261128037500061"
     },
     {
       "id": "semiconductor",
       "name": "반도체",
       "phrase": "삼전·하이닉스에 채용 많이 해달라",
       "sentence": "한성숙 국무총리는 28일 청년들의 취업 현실을 점검하고 삼성전자·SK하이닉스 등 대기업 관계자들에게 채용을 늘...",
-      "articleCount": 71,
+      "articleCount": 61,
       "link": "https://www.yna.co.kr/view/AKR20261128043500001"
     },
     {
@@ -366,31 +364,31 @@
       "name": "수출·관세",
       "phrase": "베네수엘라·이라크에 OPEC 탈퇴 압박",
       "sentence": "도널드 트럼프 미국 행정부가 베네수엘라와 이라크에 석유수출국기구(OPEC) 탈퇴를 검토하도록 압박한 것으로 알려졌다.…",
-      "articleCount": 65,
+      "articleCount": 60,
       "link": "https://www.mt.co.kr/world/2026/11/28/2026112814064243914"
-    },
-    {
-      "id": "industry",
-      "name": "산업·기업",
-      "phrase": "밤 10시 직원 400여명 호출",
-      "sentence": "이해욱 DL그룹 회장이 계열사 경영진과의 회의에서 실적 부진 등을 질책하다 밤 10시쯤 해당 부서 전 직원에게 출근을 지시한 것으로 확인됐다.…",
-      "articleCount": 64,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261128500018"
     },
     {
       "id": "price",
       "name": "물가·고용",
       "phrase": "포스코 노사 2차 잠정합의안 최종 타결",
       "sentence": "포스코 노사의 임금 교섭이 최종 타결됐다.",
-      "articleCount": 60,
+      "articleCount": 58,
       "link": "https://www.yna.co.kr/view/AKR20261128041851053"
+    },
+    {
+      "id": "industry",
+      "name": "산업·기업",
+      "phrase": "밤 10시 직원 400여명 호출",
+      "sentence": "이해욱 DL그룹 회장이 계열사 경영진과의 회의에서 실적 부진 등을 질책하다 밤 10시쯤 해당 부서 전 직원에게 출근을 지시한 것으로 확인됐다.…",
+      "articleCount": 53,
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261128500018"
     },
     {
       "id": "labor",
       "name": "노동",
       "phrase": "철도노조 준법투쟁 후 첫 주말",
       "sentence": "전국철도노동조합(철도노조)의 '안전운행 투쟁'(준법투쟁) 후 처음으로 맞는 주말인 28일 수도권에서 운행 중인...",
-      "articleCount": 53,
+      "articleCount": 46,
       "link": "https://www.yna.co.kr/view/AKR20261128047500063"
     },
     {
@@ -398,7 +396,7 @@
       "name": "유가·에너지",
       "phrase": "중동발 공급 차질 우려에도 하락",
       "sentence": "국제유가가 27일(현지시간) 중동 지역의 원유 공급 차질 우려가 지속되는 가운데서도 하락했다.",
-      "articleCount": 45,
+      "articleCount": 43,
       "link": "https://www.yna.co.kr/view/AKR20261128007900072"
     },
     {
@@ -406,7 +404,7 @@
       "name": "게임",
       "phrase": "전 세계 들썩 GTA 게임 의 로스 산토스 가",
       "sentence": "전 세계 들썩 ‘GTA 게임’의 ‘로스 산토스’가 물에 잠긴다면?",
-      "articleCount": 43,
+      "articleCount": 40,
       "link": "https://www.hani.co.kr/arti/science/science_general/1288509.html"
     },
     {
@@ -414,7 +412,7 @@
       "name": "우주·과학",
       "phrase": "姜측 연구윤리 위반 아냐",
       "sentence": "강유정 문화체육관광부 장관 후보자가 과거 자신의 학술지 논문을 박사 학위 논문에 출처 표기 없이 상당 ...",
-      "articleCount": 34,
+      "articleCount": 32,
       "link": "https://www.yna.co.kr/view/AKR20261127133751001"
     },
     {
@@ -422,7 +420,7 @@
       "name": "환경·기후",
       "phrase": "지구촌 기후 조별과제 는 개혁 가능할까",
       "sentence": "‘실패’인가 ‘승리’인가 …지구촌 ‘기후 조별과제’는 개혁 가능할까",
-      "articleCount": 31,
+      "articleCount": 29,
       "link": "https://www.hani.co.kr/arti/science/science_general/1289015.html"
     },
     {
@@ -430,7 +428,7 @@
       "name": "금리",
       "phrase": "대출확대·금리인상 영향",
       "sentence": "국내은행 1∼3분기 이자이익 또 역대 최대치…“대출확대·금리인상 영향”",
-      "articleCount": 30,
+      "articleCount": 28,
       "link": "https://www.hani.co.kr/arti/economy/finance/1289368.html"
     },
     {
@@ -438,23 +436,23 @@
       "name": "유통·소비",
       "phrase": "백악관까지 나선 쿠팡 옹호",
       "sentence": "백악관까지 나선 ‘쿠팡 옹호’…공정위 “국적 따른 ‘차별 조사’ 없다” 반박",
-      "articleCount": 27,
+      "articleCount": 25,
       "link": "https://www.hani.co.kr/arti/economy/economy_general/1289408.html"
     },
     {
       "id": "crypto",
       "name": "가상자산",
-      "phrase": "167년 난제 풀어버린 AI",
-      "sentence": "160년 넘은 수학 난제, '리만 가설'을 AI가 증명해 냈단 발표 이후, 우려와 기대가 교차하고 있습니다.…",
-      "articleCount": 24,
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868018"
+      "phrase": "커닝용 AI장비 파는 텔레그램 8곳서 28억",
+      "sentence": "인공지능(AI) 스마트안경과 초소형 이어폰 등 시험 부정행위를 위한 장비를 판매하는 텔레그램 계정으로 약 28억 원이 흘러들어갔다.…",
+      "articleCount": 23,
+      "link": "https://www.pressian.com/pages/articles/2026112822245244675&ref=rss"
     },
     {
       "id": "telecom",
       "name": "통신",
       "phrase": "이제 비싼 요금제값 하려나? 7년 만에 진짜",
       "sentence": "이제 비싼 요금제값 하려나? 7년 만에 ‘진짜 5G’ 나온다",
-      "articleCount": 16,
+      "articleCount": 14,
       "link": "https://www.hani.co.kr/arti/economy/it/1289297.html"
     },
     {
@@ -462,7 +460,7 @@
       "name": "환율",
       "phrase": "이불 빨래·난방비 지원⋯ 동네 골목마다 온기",
       "sentence": "매서운 칼바람이 옷깃을 파고들며 본격적인 한파가 시작됐다.",
-      "articleCount": 12,
+      "articleCount": 9,
       "link": "https://www.kmib.co.kr/article/20261127500974"
     }
   ],
