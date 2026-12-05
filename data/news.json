@@ -1,44 +1,44 @@
 {
-  "generatedAt": "2026-12-05T12:48:30+09:00",
+  "generatedAt": "2026-12-06T03:57:12+09:00",
   "categories": [
     {
       "id": "politics",
       "name": "정치",
       "items": [
         {
-          "title": "내란특수본 찾은 李 “누구도 다시 내란 꿈꿀 수 없도록 수사”",
-          "summary": "이재명 대통령은 4일 중대범죄수사청(중수청)과 경찰청 합동 내란 특별수사본부(내란 특수본)를 찾아 “누구도 다시는 감히 내란을 꿈꿀 수 없도록 수사해 달라”고 밝혔다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Politics/article/all/20261204/135146986/2",
-          "publishedAt": "2026-12-04T16:40:00+00:00",
+          "title": "이 대통령 “사욕을 가치로 포장…극좌·극우 만난 ‘사익연합’ 심각”",
+          "summary": "청와대 사진기자단이재명 대통령은 5일 “사욕을 좌파 또는 우파의 가치로 포장하고 극좌적 선동이 극우선동과 만나 사익연합을 시도하는 것이 가장 심각한 문제”라며 “경계심을 가지고 국민주권 민주공화정을 지켜내야 한다”고 말했다.이 대통령은 이날 X에 “극과 극은 통한다”며 이같이 적었다.…",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612051530001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+          "publishedAt": "2026-12-05T06:30:00+00:00",
           "sourceCount": 4,
           "otherSources": [
-            "SBS",
+            "연합뉴스",
             "조선일보",
             "한겨레"
           ]
         },
         {
-          "title": "'원광보건대 학력 누락' 한준호, 중수청에 고발당해",
-          "summary": "국회 인사청문요청안에 원광보건대 졸업 이력을 누락한 한준호 행정안전부 장관 후보자를 수사해달라는 고발장이 중대...",
+          "title": "張 \"曺탄핵, 개가 주인을 무는 짓\"…국힘, 경북 영주서 규탄대회",
+          "summary": "국민의힘은 5일 경북 영주시에서 여당의 조희대 대법원장 탄핵 추진을 성토하며 사법부에 이재명 대통령 관련 재판...",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261205025900004",
-          "publishedAt": "2026-12-05T01:02:48+00:00",
+          "link": "https://www.yna.co.kr/view/AKR20261205033551001",
+          "publishedAt": "2026-12-05T10:49:40+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "동아일보",
-            "한겨레"
+            "SBS",
+            "조선일보"
           ]
         },
         {
-          "title": "‘정윤회 문건’ 작성자 박관천 경호처 정책관 사의 표명",
-          "summary": "연합뉴스박근혜 정부 당시 이른바 ‘정윤회 문건’을 작성한 박관천 대통령경호처 정책관이 4일 사의를 표명했다.경호처 관계자는 이날 기자와의 통화에서 “일신상의 이유로 의원면직을 신청한 것으로 알고 있다”고 밝혔다.박 정책관은···…",
+          "title": "“더러운 인종”…한준호 싱가포르 비하 발언, 현지 매체들도 보도",
+          "summary": "연합뉴스싱가포르 현지 언론들이 5일 한준호 행정안전부 장관 후보자가 과거 인터뷰에서 한 “싱가포르는 세상에서 가장 더러운 인종들이 모여 사는 나라” 발언을 보도했다.싱가포르 중국어 매체 8월드와 영어 매체 스톰프는 이날 한 후보자···…",
           "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612042240001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-          "publishedAt": "2026-12-04T13:40:00+00:00",
+          "link": "https://www.khan.co.kr/article/202612051741001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+          "publishedAt": "2026-12-05T08:41:00+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "동아일보",
+            "조선일보",
             "한겨레"
           ]
         }
@@ -49,42 +49,37 @@
       "name": "경제",
       "items": [
         {
-          "title": "OECD, 한국 성장률 전망 올해 3.8%로 올려…내년 3.1%로 상향",
-          "summary": "경제협력개발기구(OECD)가 올해와 내년 한국 경제 성장률 전망치를 각각 3.8%와 3.1%로 상향 조정했다. 반도체 호황으로 수출과 투자가 늘어나는 가운데 소비 회복이 본격화하면..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/economy/12226491",
-          "publishedAt": "2026-12-04T10:05:08+00:00",
-          "sourceCount": 6,
-          "otherSources": [
-            "경향신문",
-            "동아일보",
-            "아시아경제",
-            "연합뉴스",
-            "한겨레"
-          ]
-        },
-        {
-          "title": "산업은행에 해킹 공격… 퇴직연금 가입정보 유출",
-          "summary": "산업은행이 해킹 공격을 당해 퇴직연금 가입정보 등이 외부로 유출된 것으로 4일 나타났다. 은행 측은 정확한 유출 규모를 파악 중이다.…",
+          "title": "11번가, 7485명 개인정보 유출… 이름·전화번호·메일 빠져나가",
+          "summary": "11번가에서 외부의 비정상적인 시스템 접근으로 7485명의 개인 정보가 유출됐다. 이들 대부분이 판매자로, 이름, 휴대전화 번호와 이메일 등의 정보가 빠져나간 것으로 알려졌다.…",
           "source": "조선일보",
-          "link": "https://www.chosun.com/economy/stock-finance/2026/12/04/GNRGGZRSMVSTKZTBGU3DQOBSGY/",
-          "publishedAt": "2026-12-04T09:57:36+00:00",
-          "sourceCount": 3,
+          "link": "https://www.chosun.com/economy/industry-company/2026/12/05/GM3DKMJZMM2TSMBXGFTDOYLFGU/",
+          "publishedAt": "2026-12-05T10:22:41+00:00",
+          "sourceCount": 4,
           "otherSources": [
-            "동아일보",
+            "SBS",
+            "경향신문",
             "한겨레"
           ]
         },
         {
-          "title": "엔비디아·오픈AI 겹악재에 비명…나스닥 2.37% 급락",
-          "summary": "뉴욕증시 3대 지수가 인공지능(AI) 관련주 투매에 일제히 하락 마감했다. 엔비디아의 분기보고서 제출 지연 전망과 오픈AI의 매출 부진 보도가 겹치면서 기술주가 크게 밀렸다.…",
-          "source": "머니투데이",
-          "link": "https://www.mt.co.kr/world/2026/12/05/2026120506502665085",
-          "publishedAt": "2026-12-04T21:54:13+00:00",
+          "title": "세계식량가격지수 두 달 연속 하락…설탕 가격 9.7% 내려",
+          "summary": "세계식량가격지수가 두 달 연속 하락했다. 유제품을 제외한 모든 품목군의 가격지수가 내린 가운데 설탕 가격이 큰...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205035000030",
+          "publishedAt": "2026-12-05T05:33:05+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "조선일보"
+            "SBS"
           ]
+        },
+        {
+          "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로",
+          "summary": "",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/economy/finance/1290674.html",
+          "publishedAt": null,
+          "sourceCount": 1,
+          "otherSources": []
         }
       ]
     },
@@ -93,43 +88,39 @@
       "name": "사회",
       "items": [
         {
-          "title": "전국 법원장들 “부당한 탄핵 등 정치적 시도에 단호히 반대”…‘탄핵 반대’ 목소리 확산할 듯",
-          "summary": "공동취재사진전국 법원장들이 4일 “재판의 독립을 심대하게 침해하는 부당한 탄핵 등 정치적 시도에 단호히 반대한다”는 입장을 밝혔다.…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612041904001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "publishedAt": "2026-12-04T10:04:00+00:00",
-          "sourceCount": 5,
+          "title": "거제 캠핑장서 SUV가 어린이들 치어 1명 심정지·2명 부상",
+          "summary": "5일 오전 9시 21분께 경남 거제의 한 캠핑장에서 스포츠유틸리티 차량(SUV)이 어린이 3명을 치는 사고가 ...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205028500057",
+          "publishedAt": "2026-12-05T01:57:03+00:00",
+          "sourceCount": 3,
           "otherSources": [
-            "SBS",
-            "연합뉴스",
-            "조선일보",
-            "한겨레"
+            "노컷뉴스",
+            "조선일보"
           ]
         },
         {
-          "title": "거제 캠핑장서 승용차가 어린이 ‘쾅’…1명 사망·2명 부상",
-          "summary": "A씨는 음주나 무면허 상태는 아닌 것으로 확인됐다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Society/article/all/20261205/135147753/1",
-          "publishedAt": "2026-12-05T03:07:58+00:00",
-          "sourceCount": 4,
+          "title": "기상청 “울릉읍 인근 시간당 100㎜ 폭우…안전 확보해야”",
+          "summary": "기상청은 5일 오후 9시 울릉군 울릉읍 인근에 시간당 100㎜ 상당의 매우 강한 비가 내리고 있다고 밝혔다. 기상청은 재난 문자를 통해 주민들에게 즉시 안전을 확보해달라고 요청했다..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/society/12226948",
+          "publishedAt": "2026-12-05T12:50:16+00:00",
+          "sourceCount": 3,
           "otherSources": [
             "SBS",
-            "경향신문",
-            "매일경제"
+            "연합뉴스"
           ]
         },
         {
-          "title": "결혼 약속하고 동거하던 남자친구 살해한 30대 여성…경찰에 자수",
-          "summary": "결혼을 약속한 남자친구를 살해한 30대 여성이 경찰에 붙잡혔다. 5일 충북 제천경찰서는 살인 혐의로 30대 여성 A씨를 붙잡아 조사하고 있다고 밝혔다.…",
-          "source": "서울신문",
-          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261205500017",
-          "publishedAt": "2026-12-05T01:48:33+00:00",
-          "sourceCount": 4,
+          "title": "증평 다가구주택서 가스 폭발 화재…2명 부상",
+          "summary": "5일 오후 1시 21분께 충북 증평군 증평읍의 4층짜리 다가구주택 3층에서 가스 폭발과 함께 불이 났다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205038400064",
+          "publishedAt": "2026-12-05T06:20:16+00:00",
+          "sourceCount": 3,
           "otherSources": [
             "SBS",
-            "경향신문",
-            "매일경제"
+            "조선일보"
           ]
         }
       ]
@@ -139,37 +130,37 @@
       "name": "국제",
       "items": [
         {
-          "title": "미 F-16, 호르무즈 인근서 추락…무인수상정이 조종사 구조",
-          "summary": "미군 F-16 전투기가 호르무즈 해협 인근에서 추락했다.",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261205018700009",
-          "publishedAt": "2026-12-04T23:32:24+00:00",
+          "title": "뉴욕 지하철서 10대들에 집단폭행 당한 중국계 요리사…끝내 숨져",
+          "summary": "지난 4일(현지시간) 숨진 지에 차이 량(42).…",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612051824001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+          "publishedAt": "2026-12-05T09:24:00+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
-            "경향신문",
-            "동아일보"
+            "연합뉴스",
+            "한겨레"
           ]
         },
         {
-          "title": "북미서 코로나19 변이 ‘페리조브’ 확산…전파 속도 빨라",
-          "summary": "4일(현지시각) 워싱턴포스트(WP)와 CNN 등에 따르면 페리조브는 미국과 캐나다에서 유행 중이다.…",
+          "title": "트럼프 “김정은과 조만간 만날 것…우리는 좋은 관계”",
+          "summary": "AP연합뉴스도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 곧 만나겠다는 뜻을 또 밝혔다.트럼프 대통령은 4일(현지시간) 폭스뉴스와 인터뷰에서 “알다시피 나는 김 위원장과 좋은 관계를 갖고 있고, 그를 두 번 만났다”며 “우리는 조만간(Pretty soon) 만날 것”이라고 했다.트럼프 대통령은 “김 위원장은 버락 오바마 ···…",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612051514001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+          "publishedAt": "2026-12-05T06:14:00+00:00",
+          "sourceCount": 4,
+          "otherSources": [
+            "SBS",
+            "연합뉴스",
+            "조선일보"
+          ]
+        },
+        {
+          "title": "트럼프 “美 공장 안 지으면 300% 관세”… ‘힘 통한 평화·트럼프 혁명’ 역설",
+          "summary": "도널드 트럼프 미국 대통령이 4일(현지시각) 미국 내 공장을 짓지 않으면 최대 300%의 관세를 물리겠다고 거듭 밝혔다.…",
           "source": "조선일보",
-          "link": "https://www.chosun.com/international/international_general/2026/12/05/HFRGKYZXMYYGKZJXG4YGEN3FMY/",
-          "publishedAt": "2026-12-05T00:31:10+00:00",
-          "sourceCount": 4,
-          "otherSources": [
-            "SBS",
-            "경향신문",
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "SK하이닉스, 美 뉴욕주 59조원 규모 낸드공장 건설 계획 철회",
-          "summary": "계획 철회에 뉴욕주 “실망스럽지만 결정 존중”SK하이닉스가 미국 뉴욕주에 약 60조원을 투입해 낸드플래시 생산공장 2곳을 짓기로 한 계획을 철회했다. 4일(현지시간) 로이터통신은 ..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/stock/12226648",
-          "publishedAt": "2026-12-04T13:40:11+00:00",
+          "link": "https://www.chosun.com/international/international_general/2026/12/05/MEZGEMDCGBSDSZBVGI3WIODBHA/",
+          "publishedAt": "2026-12-05T04:22:22+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
@@ -184,33 +175,33 @@
       "name": "IT·과학",
       "items": [
         {
-          "title": "출시 첫 오프라인 나들이 '아주르 프로밀리아'...넥슨, 풍성한 이벤트로 팬덤 소통 확장",
-          "summary": "넥슨이 지난달 정식 출시한 '아주르 프로밀리아'를 들고 국내 최대 애니메이션·게임 축제 'AGF 26'을 찾았다.…",
-          "source": "테크M",
-          "link": "https://www.techm.kr/news/articleView.html?idxno=158092",
-          "publishedAt": "2026-12-04T17:33:31+00:00",
+          "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+          "summary": "[지디넷코리아]SK하이닉스의 미국 손자회사 솔리다임이 뉴욕주에 450억 달러(약 59조 3775억원)를 투입해 낸드플래시 메모리 반도체 공장을 건설하려던 계획을 전격 철회했다.…",
+          "source": "ZDNet코리아",
+          "link": "https://zdnet.co.kr/view/?no=20261205120307",
+          "publishedAt": "2026-12-05T03:47:09+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "전자신문"
+            "블로터"
           ]
         },
         {
-          "title": "엔씨 '아스트라에 오라티오', 내년 1분기 글로벌 출격... 연재형 콘텐츠로 팬덤 구축",
-          "summary": "엔씨가 서브컬처 신작 '아스트라에 오라티오'를 내년 1분기 글로벌 시장에 선보인다.…",
+          "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+          "summary": "삼성전자가 미국 데이터센터 냉각시스템 기업 모덱서스 솔루션스 인수를 위한 막바지 협상을 벌이고 있다.…",
           "source": "전자신문",
-          "link": "https://www.etnews.com/20261205000044",
-          "publishedAt": "2026-12-05T00:51:02+00:00",
+          "link": "https://www.etnews.com/20261205000074",
+          "publishedAt": "2026-12-05T05:34:22+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "테크M"
+            "ZDNet코리아"
           ]
         },
         {
-          "title": "교보문고 웹·앱 일부 접속장애 후 복구…\"이용 제한에 사과\"",
-          "summary": "5일 오전 한때 국내 최대 서점인 교보문고 온라인 웹페이지와 애플리케이션에서 일부 접속 장애가 발생했다...",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261205018951005",
-          "publishedAt": "2026-12-05T01:51:27+00:00",
+          "title": "S급 짝퉁도 가려낼 숨은 지문…명품에 열 가하면 ‘스윽’",
+          "summary": "",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1290666.html",
+          "publishedAt": null,
           "sourceCount": 1,
           "otherSources": []
         }
@@ -226,23 +217,22 @@
           "source": "연합뉴스",
           "link": "https://www.yna.co.kr/view/AKR20261205006700075",
           "publishedAt": "2026-12-04T20:43:26+00:00",
-          "sourceCount": 5,
+          "sourceCount": 4,
           "otherSources": [
-            "SBS",
             "경향신문",
             "아시아경제",
             "조선일보"
           ]
         },
         {
-          "title": "국힘, 한준호 후보자 사퇴 촉구…“리플리 증후군이 다분히 의심”",
-          "summary": "국민의힘 정점식 원내대표가 한준호 행정안전부 장관 후보자의 즉각 사퇴를 촉구했습니다.…",
+          "title": "비트코인 급락에 유통량 58% 손실 상태…커지는 'AI 암호 무력화' 공포",
+          "summary": "양자컴퓨터가 기존 암호 체계를 위협할 수 있다는 우려로 비트코인 가격이 급락하면서 전체 유통량의 58%가 손실 상태에 놓인 것으로 나타났습니다.…",
           "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878098",
-          "publishedAt": "2026-12-04T07:34:00+00:00",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878955",
+          "publishedAt": "2026-12-05T05:36:00+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "동아일보"
+            "연합뉴스"
           ]
         },
         {
@@ -263,226 +253,223 @@
       "name": "문화·스포츠",
       "items": [
         {
-          "title": "쇼트트랙 최민정, 월드투어 1000m 5연속 우승 도전…전 종목 예선 통과",
-          "summary": "한국 여자 쇼트트랙 간판 최민정(성남시청)이 월드투어 여자 1000m 5개 대회 연속 우승에 도전한다.최민정은 4일 중국 베이징의 캐피털 인도어 스타디움에서 열린 2026~2027 국제빙상경기연맹(ISU) 쇼트트랙 월드투어 5차 대회 여자 1000m 예선 1조에서 1분31초838의 기록으로 결승선을 통과했다.그는 장얀(중국·1분31초873)을 제치고 조 1위에 오르며 무난하게 준준결승 진출에 성공했다.최민정은 지난주 중국 상하이에서 열린 월드투어 4차 대회에서 이 종목 정상에 오르며 올 시즌 1~4차 대회 여자 1000m 금메달을 모두 휩쓸었다.하루 뒤인 5일 열리는 여자 1000m 결승에서 우승을 차지할 경우, 그는 개인 통산 처음으로 단일 시즌 동일 종목 5개 대회 연속 우승을 달성하게 된다.최민정은 2015~2016시즌 여자 1500m에서 월드컵 2~5차 대회에 걸쳐 4개 대회 연속 금메달을 목에 건 바 있다.한국 선수로서는 2011~2012시즌 고(故) 노진규, 2",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Sports/article/all/20261204/135146731/1",
-          "publishedAt": "2026-12-04T10:58:51+00:00",
-          "sourceCount": 3,
+          "title": "대구FC 강등 1년 만에 K리그1 승격 달성…이랜드 2-0 완파",
+          "summary": "프로축구 대구FC가 강등 1년 만에 K리그1 승격 티켓을 거머쥐었다.",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205047600007",
+          "publishedAt": "2026-12-05T09:27:40+00:00",
+          "sourceCount": 2,
           "otherSources": [
-            "연합뉴스",
             "조선일보"
           ]
         },
         {
-          "title": "'외야 대신 투수!' 롯데 아시아쿼터 이이무라와 재계약...총액 20만 달러",
-          "summary": "[OSEN=조형래 기자] 롯데자이언츠가 불펜 뎁스 강화를 위해 아시아쿼터 투수 이이무라 쇼타(飯村将太)와 총액 20만달러에 재계약했다.이이무라 쇼타는 2026시즌 중반 팀에 합류해 프로 무대와 새로운 환경에 빠르게 적응하며, 마운드에 힘을 보탰다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/sports/baseball/2026/12/05/GY2WCYJUMFRTQNRXGJTDENDFGU/",
-          "publishedAt": "2026-12-05T01:21:00+00:00",
+          "title": "어른들의 사정?···머니그라피, 민희진 출연 방송 통째 폐지",
+          "summary": "유튜브 채널 ‘머니그라피’ 갈무리토스 운영 유튜브 채널 ‘머니그라피’공개 티저 이미 18만 조회수 기록한김간지 진행 새 프로 첫 방송 전 “사업적 관계” 이유 폐지92만 구독자를 보유한 유튜브 채널 ‘머니그라피’가 민희진 오케이레코즈 대표 등이 출연하는 새 프로그램 을 첫 방송도 하기 전에 “사업적 관계”를 이유···",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612051553001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "publishedAt": "2026-12-05T06:53:00+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "연합뉴스"
+            "한겨레"
           ]
         },
         {
-          "title": "사격 반효진, ISSF 월드컵 파이널 여자 공기소총 2년 연속 은메달",
-          "summary": "한국 사격 간판 반효진(대구공공시설관리공단)이 2026 국제사격연맹(ISSF) 월드컵 파이널에서 접전 끝에 은메달을 수확했다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Sports/article/all/20261205/135147543/1",
-          "publishedAt": "2026-12-05T00:34:00+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "연합뉴스"
-          ]
+          "title": "5일",
+          "summary": "◇ KB스타뱅킹 2026-2027 여자프로농구 정규리그 중간순위(5일)",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261205046300007",
+          "publishedAt": "2026-12-05T09:06:14+00:00",
+          "sourceCount": 1,
+          "otherSources": []
         }
       ]
     }
   ],
   "topics": [
     {
-      "id": "ai",
-      "name": "AI·인공지능",
-      "phrase": "엔비디아·오픈AI 겹악재에 하락",
-      "sentence": "엔비디아의 분기보고서 제출 지연 전망과 오픈AI의 매출 목표 달성 난항 보도 등 인공지능(AI) 관련 악재가...",
+      "id": "world",
+      "name": "국제정세",
+      "phrase": "트럼프 김정은과 아주 좋은 관계",
+      "sentence": "도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 조만간 만나겠다는 뜻을 또 밝혔다.",
       "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20261205008951072"
+      "link": "https://www.yna.co.kr/view/AKR20261205035300009"
     },
     {
       "id": "politics",
       "name": "정치",
-      "phrase": "누구도 내란 꿈꿀 수 없도록 수사",
-      "sentence": "이재명 대통령은 4일 서울 소공동에 문을 연 '내란 등 종합특검 인계사건 중대범죄수사청·경찰청 합동 특별수사본...",
-      "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20261204163100001"
+      "phrase": "트럼프 김정은과 아주 좋은 관계",
+      "sentence": "도널드 트럼프 미국 대통령이 김정은 북한 국무위원장과 조만간 만나겠다는 뜻을 또 밝혔다.",
+      "articleCount": 208,
+      "link": "https://www.yna.co.kr/view/AKR20261205035300009"
     },
     {
-      "id": "world",
-      "name": "국제정세",
-      "phrase": "한국인 원정구매 에 日당뇨환자 공급부담 우려",
-      "sentence": "비만 치료제 마운자로 제조사가 한국인들의 일본 '원정 구매' 열풍 탓에 현지 당뇨병 환자들이 의약품을 공급받기...",
-      "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20261205013700009"
+      "id": "ai",
+      "name": "AI·인공지능",
+      "phrase": "美 냉각업체 모덱서스 인수 막바지",
+      "sentence": "삼성전자가 미국 데이터센터 냉각시스템 업체 모덱서스 솔루션스(Modexus Solutions)를 인수하기 위한...",
+      "articleCount": 203,
+      "link": "https://www.yna.co.kr/view/AKR20261205012700009"
     },
     {
       "id": "sports",
       "name": "스포츠",
-      "phrase": "축구협회 선거제도 공동 TF 만들기로",
-      "sentence": "대한축구협회 거버넌스 개혁을 두고 갈등을 빚어온 국제축구연맹(FIFA)·아시아축구연맹(AFC)과 대한체육회가 ...",
-      "articleCount": 171,
-      "link": "https://www.yna.co.kr/view/AKR20261204098151007"
-    },
-    {
-      "id": "entertain",
-      "name": "연예·문화",
-      "phrase": "제자 성폭행 남경주 1심 징역 1년6개월에 항소",
-      "sentence": "공소청이 제자를 성폭행한 혐의로 1심에서 징역 1년 6개월의 실형을 선고받은 뮤지컬 배우 남경주씨 판결에 불복해 항소했다.4일 법조계에 따르면 공소청은 이날 남씨…",
-      "articleCount": 148,
-      "link": "https://www.donga.com/news/Society/article/all/20261204/135146183/1"
-    },
-    {
-      "id": "semiconductor",
-      "name": "반도체",
-      "phrase": "美뉴욕주 60조원 규모 낸드 공장 계획 철회",
-      "sentence": "SK하이닉스가 미국 뉴욕주에 450억달러(59조4천억원) 규모의 낸드플래시 메모리 반도체 공장을 건설하려던 ...",
-      "articleCount": 133,
-      "link": "https://www.yna.co.kr/view/AKR20261204175051072"
-    },
-    {
-      "id": "stock",
-      "name": "증시",
-      "phrase": "코스닥 이어 코스피도 급락장에 매도 사이드카",
-      "sentence": "4일 오후 코스피와 코스닥이 낙폭을 확대 중인 가운데 양 시장에서 프로그램 매도호가 일시효력정지(매도 사이드카...",
-      "articleCount": 129,
-      "link": "https://www.yna.co.kr/view/AKR20261204106451008"
-    },
-    {
-      "id": "education",
-      "name": "교육",
-      "phrase": "세종시 중학교 흉기살인 피의자는 35세 김건학",
-      "sentence": "경찰이 스토킹 피해자가 근무하는 세종시 한 중학교에 무단 침입해 흉기를 휘둘러 교직원 1명을 숨지게 하고 1명...",
-      "articleCount": 128,
-      "link": "https://www.yna.co.kr/view/AKR20261204158700063"
+      "phrase": "일본프로야구 지바롯데 입단",
+      "sentence": "올해 프로야구 삼성 라이온즈의 한국시리즈 우승에 앞장선 오른팔 투수 크리스 페덱(30)이 일본프로야구(NPB)...",
+      "articleCount": 151,
+      "link": "https://www.yna.co.kr/view/AKR20261205034400007"
     },
     {
       "id": "game",
       "name": "게임",
       "phrase": "20년 뒤에도 기억되는 게임 만들 것",
       "sentence": "“1990년대와 2000년대 초반에 우리가 좋아했던 게임과 서브컬처 콘텐츠가 있듯, 10년, 20년이 지나서도 좋은 게임이었다고 기억하고 그 감동을 다른 사람에게…",
-      "articleCount": 126,
+      "articleCount": 142,
       "link": "https://www.chosun.com/economy/tech_it/2026/12/04/HBTGMNDFGQ2DQYRZHBSGIMRYGU/"
+    },
+    {
+      "id": "education",
+      "name": "교육",
+      "phrase": "英 대학생 종신형",
+      "sentence": "미국의 인기 범죄 드라마 '덱스터'에 심취해 극 중 주인공의 범행 수법을 모방, 여성을 살해한 영국 대학생에게...",
+      "articleCount": 90,
+      "link": "https://www.yna.co.kr/view/AKR20261205050800009"
+    },
+    {
+      "id": "entertain",
+      "name": "연예·문화",
+      "phrase": "범죄 미드 덱스터 심취해 모방 살인",
+      "sentence": "미국의 인기 범죄 드라마 '덱스터'에 심취해 극 중 주인공의 범행 수법을 모방, 여성을 살해한 영국 대학생에게 종신형이 선고됐다고…",
+      "articleCount": 86,
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879261"
+    },
+    {
+      "id": "semiconductor",
+      "name": "반도체",
+      "phrase": "美뉴욕주 60조원 규모 낸드 공장 계획 철회",
+      "sentence": "SK하이닉스가 미국 뉴욕주에 450억달러(59조4천억원) 규모의 낸드플래시 메모리 반도체 공장을 건설하려던 ...",
+      "articleCount": 73,
+      "link": "https://www.yna.co.kr/view/AKR20261204175051072"
     },
     {
       "id": "trade",
       "name": "수출·관세",
-      "phrase": "서울 시내버스 기사 통상임금 일부 승소",
-      "sentence": "서울 시내버스 노동자들이 회사를 상대로 낸 통상임금 관련 소송 1심에서 일부 승소했습니다.서울중앙지방법원은 삼성여객과 우신버스 등 2개 버스 회…",
-      "articleCount": 109,
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878460"
+      "phrase": "한국 콕 집어 경고⋯ 美에 공장 안 지으면",
+      "sentence": "AFP 연합뉴스 도널드 트럼프 미국 대통령이 한국과 중국, 일본 등 주요 교역국을 거론하며 미국에 공장을 짓지 않는 외국 기업에 최대 300%의 관세를 부과하겠다…",
+      "articleCount": 72,
+      "link": "https://www.kmib.co.kr/article/20261205500078"
     },
     {
       "id": "health",
       "name": "건강·의료",
-      "phrase": "북미서 코로나19 변이 페리조브 확산",
-      "sentence": "4일(현지시각) 워싱턴포스트(WP)와 CNN 등에 따르면 페리조브는 미국과 캐나다에서 유행 중이다.…",
-      "articleCount": 104,
-      "link": "https://www.chosun.com/international/international_general/2026/12/05/HFRGKYZXMYYGKZJXG4YGEN3FMY/"
+      "phrase": "거제 캠핑장서 SUV가 어린이 3명 덮쳐",
+      "sentence": "경향신문 자료사진경남 거제의 한 캠핑장에서 스포츠유틸리티차량(SUV)이 어린이들을 덮쳐 6세 여아가 숨지고 어린이 2명이 다쳤다.5일 연합뉴스에 따르면 이날 오전…",
+      "articleCount": 72,
+      "link": "https://www.khan.co.kr/article/202612051234001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+    },
+    {
+      "id": "stock",
+      "name": "증시",
+      "phrase": "나스닥 2.4%↓",
+      "sentence": "엔비디아의 분기보고서 제출 지연 전망과 오픈AI의 매출 목표 달성 난항 보도 등 인공지능(AI) 관련 악재가...",
+      "articleCount": 71,
+      "link": "https://www.yna.co.kr/view/AKR20261205008951072"
     },
     {
       "id": "industry",
       "name": "산업·기업",
-      "phrase": "스시자로 원정구매 열풍에 제조사도 日당뇨환자",
-      "sentence": "뉴시스 마운자로 제조사가 한국인들의 일본 ‘원정 구매’ 열풍과 관련해 현지 당뇨병 환자들이 의약품을 공급받기 어려운 상황이 닥칠 수 있다고 경고했다.…",
-      "articleCount": 93,
-      "link": "https://www.kmib.co.kr/article/20261205500013"
+      "phrase": "日 당뇨환자 걱정된다 한국인 싹쓸이에 마운자로",
+      "sentence": "일본에서 비만 치료제 마운자로를 구해오는 이른바 ‘스시자로’ 원정 열풍과 관련해 마운자로 제조사인 일라이 릴리가 일본 당뇨병 환자들의 약 공급에 차질이 생길 수…",
+      "articleCount": 62,
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261205500021"
     },
     {
       "id": "realestate",
       "name": "부동산",
-      "phrase": "디에이치 반포124 분양가 평당 9천768만원",
-      "sentence": "서울 서초구 반포주공1단지 1·2·4주구를 재건축하는 '디에이치 반포124'의 일반분양가가 3.3㎡당 9천76...",
-      "articleCount": 88,
-      "link": "https://www.yna.co.kr/view/AKR20261204152700003"
+      "phrase": "증평 다가구주택서 가스 폭발 화재",
+      "sentence": "5일 오후 1시 21분께 충북 증평군 증평읍의 4층짜리 다가구주택 3층에서 가스 폭발과 함께 불이 났다.",
+      "articleCount": 58,
+      "link": "https://www.yna.co.kr/view/AKR20261205038400064"
     },
     {
       "id": "price",
       "name": "물가·고용",
-      "phrase": "美 11월 고용 충격",
-      "sentence": "미 노동부 노동통계국은 11월 미국의 비농업 일자리가 전월 대비 6천명 감소했다고 4일(현지시간) 밝혔다.",
-      "articleCount": 75,
-      "link": "https://www.yna.co.kr/view/AKR20261204176000072"
+      "phrase": "내년 3월까지 3차례 인상 관측도",
+      "sentence": "미국의 고용지표 부진과 인공지능(AI) 관련주를 중심으로 한 뉴욕증시 급락에도 미 연방준비제도(Fed·연준)...",
+      "articleCount": 44,
+      "link": "https://www.yna.co.kr/view/AKR20261206001000072"
     },
     {
-      "id": "oil",
-      "name": "유가·에너지",
-      "phrase": "서울 3주 연속 평균 1천800원대",
-      "sentence": "전국 주유소 기름값이 29주 연속 하락했다.",
-      "articleCount": 59,
-      "link": "https://www.yna.co.kr/view/AKR20261204143000003"
+      "id": "science",
+      "name": "우주·과학",
+      "phrase": "여우주연상 도전",
+      "sentence": "이창동 감독의 영화 '가능한 사랑'이 북미 비평가 단체가 주관하는 권위 있는 시상식 크리틱스 초이스 ...",
+      "articleCount": 42,
+      "link": "https://www.yna.co.kr/view/AKR20261205003552075"
     },
     {
       "id": "crypto",
       "name": "가상자산",
       "phrase": "AI 암호위협에 비트코인 5만달러 깨졌다",
       "sentence": "인공지능(AI) 기술로 인해 가상화폐 암호 체계가 무력해질 수 있다는 우려가 커지면서 비트코인 가격이...",
-      "articleCount": 48,
+      "articleCount": 34,
       "link": "https://www.yna.co.kr/view/AKR20261205006700075"
+    },
+    {
+      "id": "oil",
+      "name": "유가·에너지",
+      "phrase": "서울 3주 연속 평균 1천800원대",
+      "sentence": "전국 주유소 기름값이 29주 연속 하락했다.",
+      "articleCount": 33,
+      "link": "https://www.yna.co.kr/view/AKR20261204143000003"
     },
     {
       "id": "retail",
       "name": "유통·소비",
-      "phrase": "지역별 890∼1천490원 적용",
-      "sentence": "쿠팡이츠가 한집배달비 할인 프로모션을 종료하고 배달 환경에 따라 요금을 달리 책정하는 탄력형 배달비를 적용한다...",
-      "articleCount": 46,
-      "link": "https://www.yna.co.kr/view/AKR20261204165300030"
-    },
-    {
-      "id": "science",
-      "name": "우주·과학",
-      "phrase": "韓최초 여우주연상 도전",
-      "sentence": "이창동 감독의 영화 '가능한 사랑'이 북미 비평가 단체가 주관하는 권위 있는 시상식 크리틱스 초이스 ...",
-      "articleCount": 43,
-      "link": "https://www.yna.co.kr/view/AKR20261205003551075"
-    },
-    {
-      "id": "telecom",
-      "name": "통신",
-      "phrase": "경영임원·상무보 25% 줄여 세대교체",
-      "sentence": "KT가 경영임원과 상무보를 합친 인원을 전년보다 약 25% 줄이고 박윤영 대표 취임 8개월 만에 인공지능 전환(AX) 사업과 개인 고객 대상 통신 사업 책임자를…",
-      "articleCount": 41,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261204500190"
-    },
-    {
-      "id": "climate",
-      "name": "환경·기후",
-      "phrase": "이상기후·탄소규제 겹치면 2028년 GDP",
-      "sentence": "극심한 폭염·호우와 탄소 감축 규제 강화가 겹치면 2028년 우리나라 국내총생산(GDP)이 기준 시나리오보다 ...",
-      "articleCount": 35,
-      "link": "https://www.yna.co.kr/view/AKR20261204084400002"
+      "phrase": "비트코인 급락에 유통량 58% 손실권",
+      "sentence": "양자컴퓨터가 기존 암호 체계를 위협할 수 있다는 우려로 비트코인 가격이 급락하면서 전체 유통량의 58%가 손실...",
+      "articleCount": 31,
+      "link": "https://www.yna.co.kr/view/AKR20261204162200002"
     },
     {
       "id": "rate",
       "name": "금리",
       "phrase": "하나생명 남궁원·하나저축은행 양동원 연임",
       "sentence": "남궁원 하나생명 대표와 양동원 하나저축은행 대표가 연임에 성공했다.",
-      "articleCount": 33,
+      "articleCount": 20,
       "link": "https://www.seoul.co.kr/news/newsView.php?id=20261204500228"
+    },
+    {
+      "id": "telecom",
+      "name": "통신",
+      "phrase": "상무보·경영임원 25% 감축",
+      "sentence": "KT가 성과와 전문성 중심의 리더십 세대교체, AX 사업 강화, 실행 중심의 조직 혁신을 골자로 한 2027년 정기 조직개편 및 임원인사를 단행했다고 4일 밝혔다…",
+      "articleCount": 20,
+      "link": "https://www.mk.co.kr/news/world/12226405"
     },
     {
       "id": "labor",
       "name": "노동",
-      "phrase": "청년 반발에 정년연장법 공식입장 아냐",
-      "sentence": "더불어민주당이 4일 당 정년연장특별위원회(정년연장특위)가 발의한 정년연장법안(고령자고용촉진법 개정안)에 대해 “당과 정부의 공식 입장이 아니다”라고 밝혔다.…",
-      "articleCount": 27,
-      "link": "https://www.donga.com/news/Politics/article/all/20261204/135147106/2"
+      "phrase": "정년연장발 청년 일자리 감소 논란에 상생 해법",
+      "sentence": "김민석, ‘정년연장발’ 청년 일자리 감소 논란에 “상생 해법 최선”",
+      "articleCount": 20,
+      "link": "https://www.hani.co.kr/arti/politics/politics_general/1290525.html"
+    },
+    {
+      "id": "climate",
+      "name": "환경·기후",
+      "phrase": "극한 폭염·탄소 규제 겹치면",
+      "sentence": "극한 폭염·탄소 규제 겹치면…2028년 국내총생산 2.5% 감소",
+      "articleCount": 18,
+      "link": "https://www.hani.co.kr/arti/economy/economy_general/1290567.html"
     },
     {
       "id": "fx",
       "name": "환율",
-      "phrase": "尹 징역 30년→23년으로 감형",
-      "sentence": "연합뉴스 12·3 비상계엄 직전 ‘평양 무인기 작전’을 지시한 혐의로 1심에서 징역 30년을 선고받은 윤석열 전 대통령의 형이 항소심에서 징역 23년으로 감형됐다…",
-      "articleCount": 20,
-      "link": "https://www.kmib.co.kr/article/20261204500407"
+      "phrase": "또 외환개입 나서나",
+      "sentence": "‘브레이크 없는 엔저’ 다시 160엔대…일, 또 외환개입 나서나",
+      "articleCount": 11,
+      "link": "https://www.hani.co.kr/arti/international/international_general/1290401.html"
     }
   ],
   "topicCatalog": [
@@ -581,19 +568,19 @@
   ],
   "lottery": {
     "lotto": {
-      "round": 1252,
-      "drawDate": "2026-11-28",
+      "round": 1253,
+      "drawDate": "2026-12-05",
       "numbers": [
-        9,
-        19,
-        23,
-        28,
-        33,
-        44
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
       ],
-      "bonus": 43,
+      "bonus": 18,
       "firstPrizeWinners": 16,
-      "firstPrizeAmount": 1759099758,
+      "firstPrizeAmount": 1681434985,
       "link": "https://www.dhlottery.co.kr/lt645/result"
     },
     "pension": {
