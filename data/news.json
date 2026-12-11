@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T12:50:08+09:00",
+  "generatedAt": "2026-12-11T13:21:37+09:00",
   "categories": [
     {
       "id": "politics",
@@ -78,16 +78,15 @@
           ]
         },
         {
-          "title": "스타벅스, 전국 매장서 네이버페이 QR 결제 지원",
-          "summary": "스타벅스코리아가 11일부터 전국 매장에 네이버페이 QR 결제를 도입한다. 기존 SSG페이와 카카오페이, 위챗페이, 알리페이 등에 이어 간편결제 수단을 확대했다.…",
+          "title": "메리츠금융그룹",
+          "summary": "메리츠금융지주 ◇부사장▲브랜드·가치전략총괄 한정원◇상무▲리스크관리팀장 최병갑 ▲준법감시인 현창훈 ■메리츠화재 ◇전무▲디지털전환팀장 김승욱▲경영관리팀장 박성주◇상무▲인사총무팀장 김종만▲정보보안팀장 안운기▲TM사업부문장 이원진▲기업영업3본부장 황승현 ◇상무▲개인영업운영팀장 박운형◇상무보▲GA3본부장 박호웅▲기업솔루션팀장 김종락 ■메리츠증권 ◇ 상무▲인사총무본부장 곽종욱▲SF2팀장 배정하 ◇상무▲리테일채널본부장 김일태◇상무보▲IT본부장 박재홍▲투자금융팀장 최지일▲법인파생영업팀 조재욱",
           "source": "서울신문",
-          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261211500049",
-          "publishedAt": "2026-12-11T00:41:04+00:00",
-          "sourceCount": 4,
+          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261211500127",
+          "publishedAt": "2026-12-11T04:02:56+00:00",
+          "sourceCount": 3,
           "otherSources": [
-            "아시아경제",
-            "연합뉴스",
-            "조선일보"
+            "머니투데이",
+            "연합뉴스"
           ]
         }
       ]
@@ -112,6 +111,20 @@
           ]
         },
         {
+          "title": "이별 통보에 ‘흉기 살해’ 20대, 1심 무기징역…“영구 격리해야”",
+          "summary": "뉴시스 이별을 통보한 여자친구를 살해한 혐의로 재판에 넘겨진 20대 남성이 1심에서 무기징역을 선고 받았다.…",
+          "source": "국민일보",
+          "link": "https://www.kmib.co.kr/article/20261211500140",
+          "publishedAt": "2026-12-11T02:05:29+00:00",
+          "sourceCount": 5,
+          "otherSources": [
+            "SBS",
+            "동아일보",
+            "연합뉴스",
+            "한겨레"
+          ]
+        },
+        {
           "title": "법원행정처장 \"조희대 탄핵, 사법 독립 토대 훼손\"",
           "summary": "대법관인 노경필 법원행정처장이 조희대 대법원장 탄핵에 대해 \"중대한 헌법과 법률 위반이 없음에도 대법원장 직무가 정리된 상황에 이른 것은 우리 사회가 오랜 세월에 걸쳐 지켜 온 사법 독립의 토대를 훼손한 것\"이라고 비판했다.…",
           "source": "노컷뉴스",
@@ -123,19 +136,6 @@
             "국민일보",
             "조선일보"
           ]
-        },
-        {
-          "title": "10대 여성 다리 아래로 던지고 장난이라니…20대 남성 자택서 긴급 체포",
-          "summary": "영장실질심사…구속 여부 이르면 오후 전망만취 상태에서 10대 여성을 다리 아래로 던져 중상을 입힌 혐의로 구속영장이 청구된 20대 남성이 구속 전 피의자 심문(영장실질심사)을 받았..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/society/12231782",
-          "publishedAt": "2026-12-11T02:07:20+00:00",
-          "sourceCount": 4,
-          "otherSources": [
-            "SBS",
-            "동아일보",
-            "연합뉴스"
-          ]
         }
       ]
     },
@@ -144,46 +144,46 @@
       "name": "국제",
       "items": [
         {
-          "title": "이스라엘 새 총리에 아이젠코트…‘19년 집권’ 네타냐후 실각",
-          "summary": "가디 아이젠코트(66)가 10일(현지 시간) 집권의 마지막 관문인 의회 표결을 넘어서며 이스라엘의 새 총리에 올랐다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Inter/article/all/20261211/135181544/1",
-          "publishedAt": "2026-12-10T20:53:00+00:00",
+          "title": "‘19년 집권’ 네타냐후 실각…이스라엘 새 총리에 軍 출신 아이젠코트",
+          "summary": "트럼프 “탁월할 것으로 생각” 기대군 참모총장 출신인 가디 아이젠코트(66) 야샤르당 대표가 새 총리로 취임하면서 이스라엘의 정권 교체가 이뤄졌다. 세 차례에 걸쳐 19년간 집권한..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/world/12231590",
+          "publishedAt": "2026-12-10T21:26:04+00:00",
           "sourceCount": 6,
           "otherSources": [
             "경향신문",
-            "매일경제",
+            "동아일보",
             "연합뉴스",
             "조선일보",
             "한겨레"
           ]
         },
         {
-          "title": "위성락 “미국과 핵잠·핵연료 농축 협의 신속 재개키로 합의···워싱턴서 2차 실무회의”",
-          "summary": "연합뉴스미국을 방문 중인 위성락 국가안보실장이 방미 일정을 마무리한 후 “핵추진 잠수함(핵잠) 건조와 사용 후 핵연료 농축·재처리 등 안보 분야 사안 관련 협의를 신속히 재개하기로 했다”고 밝혔다.위 실장은 10일(현지시간) 워싱턴 유니언스테이션에서···…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612110502001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
-          "publishedAt": "2026-12-10T20:02:00+00:00",
+          "title": "위성락 “美와 핵잠·우라늄농축 협의 신속 재개 합의…전작권 생산적 논의”",
+          "summary": "위성락 청와대 국가안보실장이 10일(현지 시간) 한국의 핵추진잠수함(핵잠) 건조와 우라늄 농축·사용후핵연료 재처리 권한 확보를 위한 한미 간 실무 협의를 조속히 재개하기로 했다고 밝혔다.방미 중인 위 실장은 이날 미국 워싱턴DC 유니언스테이션에서 특파원들과 만나 “(한미 정상회담) 조인트 팩트시트 상 안보 관련 협의, 특히 농축, 재처리, 핵잠 분야 협의를 다시 신속히 재개하기로 했다”고 말했다.이어 “미측에서 지난해 6월에 왔기 때문에 우리 쪽에서 이번에 미국에 와서 협의를 진행하려고 한다”고 덧붙였다.앞서 한미 양국은 지난해 11월 정상회담 결과를 담은 공동설명자료(조인트 팩트시트)를 통해 한국의 핵추진잠수함 건조와 우라늄 농축 및 사용후핵연료 재처리 권한 확보에 관한 합의 내용을 발표했다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261211/135181558/2",
+          "publishedAt": "2026-12-10T21:37:00+00:00",
           "sourceCount": 6,
           "otherSources": [
             "SBS",
-            "동아일보",
+            "경향신문",
             "매일경제",
             "연합뉴스",
             "한겨레"
           ]
         },
         {
-          "title": "트럼프, 아이젠코트 이스라엘 신임 총리에 축하 전화",
-          "summary": "도널드 트럼프 미국 대통령이 10일(현지시각) 가디 아이젠코트 이스라엘 신임 총리에게 전화해 취임을 축하했다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/international/international_general/2026/12/11/HEYDMMRUGUYTENJSGY3DENJXMM/",
-          "publishedAt": "2026-12-11T00:44:24+00:00",
+          "title": "트럼프, 이스라엘 신임 총리와 통화···축하 의사 전한 듯",
+          "summary": "도널드 트럼프 미국 대통령이 10일(현지시간) 가디 아이젠코트 이스라엘 신임 총리와 통화했다.미 인터넷매체 악시오스는 트럼프 대통령이 이날 아이젠코트 총리와의 통화에서 취임 축하 인사를 건넸다고 이스라엘 당국자를 인용해 보도했다.통화의 구체적인 내용은 아직 알려지지 않고 있다.두 사람은 이스라엘 연립 정부 구상 작업 중인 지난 1일에도 이뤄진 ···",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612110837001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+          "publishedAt": "2026-12-10T23:37:00+00:00",
           "sourceCount": 5,
           "otherSources": [
             "SBS",
-            "경향신문",
             "연합뉴스",
+            "조선일보",
             "한겨레"
           ]
         }
@@ -252,11 +252,11 @@
           "otherSources": []
         },
         {
-          "title": "비트코인 5만달러 붕괴에 ‘장기 상승론’ 흔들…“수년짜리 조정될 수도”",
-          "summary": "[블록미디어 양원모 기자] 비트코인이 5만달러 아래로 밀리면서 장기 상승 추세가 무너질 수 있다는 경고가 나왔다.…",
+          "title": "비트코인 ‘극단적 공포’ 속 ETF에 3일간 8억달러 유입… “전형적인 매수 신호”",
+          "summary": "[블록미디어 명정선 기자] 비트코인(BTC) 투자심리가 ‘극단적 공포’ 수준에 머물러 있는 가운데 미국 비트코인 현물 상장지수펀드(ETF)에 3거래일 연속 자금이 유입됐다.…",
           "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1177855?utm_source=general&utm_medium=rss",
-          "publishedAt": "2026-12-11T03:47:34+00:00",
+          "link": "https://www.blockmedia.co.kr/archives/1177864?utm_source=general&utm_medium=rss",
+          "publishedAt": "2026-12-11T04:13:31+00:00",
           "sourceCount": 1,
           "otherSources": []
         }
@@ -307,10 +307,10 @@
     {
       "id": "ai",
       "name": "AI·인공지능",
-      "phrase": "내년 상하이 증시 상장 추진",
-      "sentence": "중국 인공지능(AI) 스타트업 딥시크가 기업가치 2500억 달러(약 332조 원)를 목표로 기업공개(IPO)를 추진 중인 것으로 알려졌다.…",
+      "phrase": "몸값 332조원 목표로 상장 추진",
+      "sentence": "연합뉴스 중국 인공지능(AI) 스타트업 딥시크가 2500억 달러(약 332조원)의 기업가치를 목표로 기업공개(IPO)를 추진한다.…",
       "articleCount": 250,
-      "link": "https://www.donga.com/news/Inter/article/all/20261211/135181858/1"
+      "link": "https://www.kmib.co.kr/article/20261211500218"
     },
     {
       "id": "politics",
@@ -323,33 +323,33 @@
     {
       "id": "world",
       "name": "국제정세",
-      "phrase": "백악관으로 초청",
-      "sentence": "도널드 트럼프 미국 대통령이 10일(현지시간) 이스라엘 크네세트(의회)의 신임 투표를 통...",
+      "phrase": "몸값 2천500억달러 목표로 내년 2월 상장",
+      "sentence": "중국 인공지능(AI) 스타트업 딥시크가 기업가치 2천500억달러(약 332조원)를 목표로 기업공개(IPO)를 ...",
       "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20261211002952071"
-    },
-    {
-      "id": "stock",
-      "name": "증시",
-      "phrase": "코스피 장초반 4%대 급락",
-      "sentence": "코스피가 11일 장 초반 4% 넘게 급락하면서 프로그램 매도호가 일시효력정지(사이드카)가 발동했다.",
-      "articleCount": 147,
-      "link": "https://www.yna.co.kr/view/AKR20261211037851008"
+      "link": "https://www.yna.co.kr/view/AKR20261211020700009"
     },
     {
       "id": "sports",
       "name": "스포츠",
       "phrase": "아스널 4-2 꺾고 UCL 16강 직행",
       "sentence": "스페인 프로축구 레알 마드리드가 킬리안 음바페의 멀티골을 앞세워 잉글랜드 프리미어리그(EPL) 아스널을 꺾고 ...",
-      "articleCount": 147,
+      "articleCount": 149,
       "link": "https://www.yna.co.kr/view/AKR20261210031151007"
+    },
+    {
+      "id": "stock",
+      "name": "증시",
+      "phrase": "코스피 장초반 4%대 급락",
+      "sentence": "코스피가 11일 장 초반 4% 넘게 급락하면서 프로그램 매도호가 일시효력정지(사이드카)가 발동했다.",
+      "articleCount": 140,
+      "link": "https://www.yna.co.kr/view/AKR20261211037851008"
     },
     {
       "id": "education",
       "name": "교육",
       "phrase": "첫 국가시험 응시생 전원 합격",
       "sentence": "전국 평균 69.6% 웃돌아 대구경북 대학 중 유일계명문화대 응급구조과가 1급 응급구조사 국가시험에서 응시생 전원 합격이라는 성과를 거뒀다.",
-      "articleCount": 136,
+      "articleCount": 135,
       "link": "https://www.mk.co.kr/news/society/12231750"
     },
     {
@@ -357,55 +357,55 @@
       "name": "반도체",
       "phrase": "반도체 244% 급증",
       "sentence": "반도체 수출이 급증하면서 12월 초순 수출액과 무역흑자가 나란히 역대 최대 기록을 갈아치웠다.",
-      "articleCount": 124,
+      "articleCount": 119,
       "link": "https://www.yna.co.kr/view/AKR20261211047051002"
+    },
+    {
+      "id": "entertain",
+      "name": "연예·문화",
+      "phrase": "배우고 나누고 보듬는 대구 남구",
+      "sentence": "배움의 성과를 나누는 주민들의 웃음소리와 어려운 이웃에게 전해질 겨울나기 물품이 한자리에 모였다.…",
+      "articleCount": 117,
+      "link": "https://www.pressian.com/pages/articles/2026121112335197149&ref=rss"
     },
     {
       "id": "trade",
       "name": "수출·관세",
       "phrase": "2030년까지 협력사에 8조5000억원 지원",
       "sentence": "현대차그룹이 2030년까지 8조5000억원 규모의 상생협력 프로그램을 운영한다.…",
-      "articleCount": 121,
+      "articleCount": 105,
       "link": "https://www.chosun.com/economy/industry-company/2026/12/11/MFRGENTEGBTDCNZUMFRWCYRSMQ/"
-    },
-    {
-      "id": "entertain",
-      "name": "연예·문화",
-      "phrase": "상큼 매력 뽐내며",
-      "sentence": "[OSEN=대구, 이석우 기자] 10일 대구체육관에서 2026-2027 KCC 프로농구 대구 한국가스공사와 원주 DB의 경기가 열렸다.…",
-      "articleCount": 115,
-      "link": "https://www.chosun.com/sports/sports_photo/2026/12/10/G5RDAYJYGUZDKZBXGU2DKOJWME/"
     },
     {
       "id": "industry",
       "name": "산업·기업",
       "phrase": "미래차 생태계 강화에 2030년까지 8.5조",
       "sentence": "현대차그룹이 미래차 생태계 강화를 위해 오는 2030년까지 8조5천억원 규모의 중장기 상생 프로그램을 추진한다...",
-      "articleCount": 109,
+      "articleCount": 100,
       "link": "https://www.yna.co.kr/view/AKR20261211061900003"
-    },
-    {
-      "id": "rate",
-      "name": "금리",
-      "phrase": "추가 긴축·AI 투자 불안에 일제히 급락",
-      "sentence": "10일(현지시간) 미국 뉴욕증시는 연방준비제도(Fed·연준)의 추가 금리인상 우려와 인공지능(AI)에 대한 ...",
-      "articleCount": 103,
-      "link": "https://www.yna.co.kr/view/AKR20261211009251072"
     },
     {
       "id": "health",
       "name": "건강·의료",
       "phrase": "환자들 맞는 주사액에 락스·세제 섞은 방사선사",
       "sentence": "환자들에게 투여할 주사액에 락스와 주방세제를 섞어 특수상해 등 혐의를 받는 방사선사 30대 남성 A씨가 지난 10일 서울남부지법에서 구속 전 피의자 심문(영장실질…",
-      "articleCount": 102,
+      "articleCount": 94,
       "link": "https://www.khan.co.kr/article/202612110750001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+    },
+    {
+      "id": "rate",
+      "name": "금리",
+      "phrase": "추가 긴축·AI 투자 불안에 일제히 급락",
+      "sentence": "10일(현지시간) 미국 뉴욕증시는 연방준비제도(Fed·연준)의 추가 금리인상 우려와 인공지능(AI)에 대한 ...",
+      "articleCount": 93,
+      "link": "https://www.yna.co.kr/view/AKR20261211009251072"
     },
     {
       "id": "realestate",
       "name": "부동산",
       "phrase": "서울 당산동에 국내 첫 양육친화주택 380세대",
       "sentence": "서울 영등포구 당산동에 주거시설과 보육·돌봄·놀이시설을 한곳에 모은 국내 첫 양육친화형 복합주거단지가 들어선다...",
-      "articleCount": 91,
+      "articleCount": 84,
       "link": "https://www.yna.co.kr/view/AKR20261210193600004"
     },
     {
@@ -413,7 +413,7 @@
       "name": "유가·에너지",
       "phrase": "코스피 장중 4% 급락해 매도 사이드카",
       "sentence": "[블록미디어 명정선 기자] 코스피가 11일 장 초반 4% 넘게 떨어지면서 유가증권시장에 매도 사이드카가 발동됐다.…",
-      "articleCount": 86,
+      "articleCount": 80,
       "link": "https://www.blockmedia.co.kr/archives/1177772?utm_source=general&utm_medium=rss"
     },
     {
@@ -421,7 +421,7 @@
       "name": "물가·고용",
       "phrase": "美 물가 3.7% 상승에 일제히 하락",
       "sentence": "미국의 11월 소비자물가 상승률이 3%대 후반에 머물면서 연방준비제도(Fed·연준)의 추가 긴축에 대한 우려가 커진 영향이다.…",
-      "articleCount": 84,
+      "articleCount": 75,
       "link": "https://www.chosun.com/international/international_general/2026/12/11/GIYWEOJRGRSTQZDGMQZTQNRSGM/"
     },
     {
@@ -429,7 +429,7 @@
       "name": "우주·과학",
       "phrase": "위성락 美와 핵잠·핵연료농축 협의 신속",
       "sentence": "미국을 방문 중인 위성락 국가안보실장은 10일(현지시간) 한미 정상이 합의한 한국의 핵추진 잠수함(핵잠) ...",
-      "articleCount": 58,
+      "articleCount": 57,
       "link": "https://www.yna.co.kr/view/AKR20261211005352071"
     },
     {
@@ -437,7 +437,7 @@
       "name": "게임",
       "phrase": "넥슨 빈딕투스: 디파잉 페이트 내년 1월 오픈",
       "sentence": "넥슨이 '마비노기 영웅전' 후속작 액션 역할수행게임(RPG) '빈딕투스: 디파잉 페이트'의 오픈 베타 테스트(...",
-      "articleCount": 49,
+      "articleCount": 50,
       "link": "https://www.yna.co.kr/view/AKR20261211077600017"
     },
     {
@@ -445,31 +445,31 @@
       "name": "유통·소비",
       "phrase": "내년 말까지 서울 전역 새벽배송",
       "sentence": "네이버가 내년 말까지 서울 전역으로 당일·새벽배송 서비스를 확대하고, 2030년까지 대형 물류센터 10여 곳을 구축합니다.물류 거점을 대폭 늘리…",
-      "articleCount": 43,
+      "articleCount": 37,
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887012"
-    },
-    {
-      "id": "labor",
-      "name": "노동",
-      "phrase": "지인 살해뒤 자해했다 허위신고 50대",
-      "sentence": "지인을 흉기로 찔러 숨지게 한 뒤 “자해했다”고 허위신고한 일용직 노동자가 중형을 선고받았다.광주지법 형사11부(부장판사 김송현)는 11일 살인혐의로 기소된 A(…",
-      "articleCount": 33,
-      "link": "https://www.donga.com/news/Society/article/all/20261211/135182843/1"
     },
     {
       "id": "telecom",
       "name": "통신",
       "phrase": "AI 에이전트 클로드 듀엣 韓 출시",
       "sentence": "앤트로픽이 이용자의 업무를 파악해 스스로 처리하는 업무용 인공지능(AI) 에이전트 ‘클로드 듀엣’을 한국을 포함한 150개국에 정식 출시했다고 11일 밝혔다.…",
-      "articleCount": 31,
+      "articleCount": 32,
       "link": "https://www.chosun.com/economy/tech_it/2026/12/11/MI4DCM3BMI2DCNZTGY2TCMRRGI/"
+    },
+    {
+      "id": "labor",
+      "name": "노동",
+      "phrase": "지인 살해뒤 자해했다 허위신고 50대",
+      "sentence": "지인을 흉기로 찔러 숨지게 한 뒤 “자해했다”고 허위신고한 일용직 노동자가 중형을 선고받았다.광주지법 형사11부(부장판사 김송현)는 11일 살인혐의로 기소된 A(…",
+      "articleCount": 30,
+      "link": "https://www.donga.com/news/Society/article/all/20261211/135182843/1"
     },
     {
       "id": "climate",
       "name": "환경·기후",
       "phrase": "미국 빌보드 2026 최고의 노래 100선",
       "sentence": "그룹 방탄소년단(BTS), 블랙핑크 제니, 엔믹스가 빌보드가 꼽은 '2026 최고의 노래 100선'에 이름을 ...",
-      "articleCount": 28,
+      "articleCount": 26,
       "link": "https://www.yna.co.kr/view/AKR20261210130400005"
     },
     {
@@ -477,16 +477,16 @@
       "name": "가상자산",
       "phrase": "기부금 15억 빼돌린 공무원 코인·사채 빚",
       "sentence": "담당공무원 진술, 광주경찰청이 수사고향사랑기부제.전남광주시가 고향사랑기부금 업무를 맡았던 공무원이 거액의 기금을 횡령한 사건과 관련해 사과했다.…",
-      "articleCount": 24,
+      "articleCount": 19,
       "link": "https://www.khan.co.kr/article/202612101549011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
     },
     {
       "id": "fx",
       "name": "환율",
-      "phrase": "환율은 하락세⋯ 원자재 수입 부담 줄지만 수출",
-      "sentence": "원·달러 환율은 1.3원 오른 1321.2원 마감하고 있다.",
+      "phrase": "폐기물 자원순환 실적 국제 검증",
+      "sentence": "글로벌 시험·인증기업 UL솔루션즈 검증…국내 다른 사업장으로 확대 추진 금호타이어가 곡성공장의 폐기물 처리 및 자원순환 실적에 대해 국제적인 제3자 검증을 받았다…",
       "articleCount": 16,
-      "link": "https://www.kmib.co.kr/article/20261210502385"
+      "link": "https://www.mt.co.kr/policy/2026/12/11/2026121113004071922"
     }
   ],
   "topicCatalog": [
