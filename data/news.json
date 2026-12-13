@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T11:18:26+09:00",
+  "generatedAt": "2026-12-13T13:20:04+09:00",
   "categories": [
     {
       "id": "politics",
@@ -19,6 +19,18 @@
           ]
         },
         {
+          "title": "한준호 “스폰서·유흥업소 동영상 의혹 사실무근…책임 묻겠다”",
+          "summary": "한준호 행정안전부 장관 후보자는 13일 자신을 둘러싼 스폰서 및 유흥업소 동영상 의혹을 전면 부인하며 허위사실 유포에 대한 강경 대응을 예고했다.…",
+          "source": "서울신문",
+          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261213500030",
+          "publishedAt": "2026-12-13T01:53:55+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "연합뉴스",
+            "한겨레"
+          ]
+        },
+        {
           "title": "北 김정은, 식료설비공장 현지지도…“국산화 비중 늘려야”",
           "summary": "김정은 북한 국무위원장이 지난 12일 식료설비종합공장을 현지지도하고 설비 생산에서 국산화 비중을 높여야 한다고 강조했다.…",
           "source": "동아일보",
@@ -28,17 +40,6 @@
           "otherSources": [
             "SBS",
             "한겨레"
-          ]
-        },
-        {
-          "title": "한준호 “스폰서·유흥업소 의혹 사실무근…책임 묻겠다”",
-          "summary": "한준호 행정안전부 장관 후보자는 13일 자신을 둘러싼 스폰서 및 유흥업소 동영상 의혹을 전면 부인하며 허위사실 유포에 대한 강경 대응을 예고했다.…",
-          "source": "서울신문",
-          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261213500030",
-          "publishedAt": "2026-12-13T01:53:55+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "SBS"
           ]
         }
       ]
@@ -53,35 +54,36 @@
           "source": "조선일보",
           "link": "https://www.chosun.com/economy/economy_general/2026/12/13/MQZWEODGMY2DOMRZGFSTINRYGI/",
           "publishedAt": "2026-12-13T01:27:53+00:00",
-          "sourceCount": 4,
+          "sourceCount": 5,
           "otherSources": [
             "SBS",
             "매일경제",
+            "아시아경제",
             "연합뉴스"
           ]
         },
         {
-          "title": "GS리테일, CDP 기후변화 평가 2년 연속 '리더십' 등급 획득",
-          "summary": "GS리테일이 글로벌 환경정보 평가기관으로부터 2년 연속 기후변화 대응 역량을 인정받았다.…",
+          "title": "택배비 내려다 사기범 사이트서 270만원 결제…금감원 \"소비자경보 발령\"",
+          "summary": "택배 재배송비 4000원을 결제하려다 사기범이 설정한 해외 가맹점에서 270만원이 결제되는 등 택배와 교통범칙금 납부를 사칭한 스미싱 피해가 잇따르고 있다.…",
           "source": "머니투데이",
-          "link": "https://www.mt.co.kr/living/2026/12/13/2026121310061463640",
-          "publishedAt": "2026-12-13T01:50:29+00:00",
+          "link": "https://www.mt.co.kr/finance/2026/12/13/2026121309345927903",
+          "publishedAt": "2026-12-13T03:00:00+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "연합뉴스",
-            "조선일보"
+            "SBS",
+            "연합뉴스"
           ]
         },
         {
-          "title": "삼성전자, 16일부터 글로벌 전략협의회… ‘에이전틱 AI’로 실적 반등 추진",
-          "summary": "삼성전자가 오는 16일부터 글로벌 전략협의회를 열고 내년 사업 전략을 논의한다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/economy/tech_it/2026/12/13/GE4TSODBGFQWGZBXGY2WGMTEMI/",
-          "publishedAt": "2026-12-13T00:17:58+00:00",
+          "title": "가계부채 비율 80.4%로 10년 만에 최저…반도체 특수 빼면 87.6%",
+          "summary": "우리나라 명목 국내총생산(GDP) 대비 가계부채 비율이 올해 3분기 말 80.4%로 낮아지며 10년 만에 최저 수준으로 떨어졌다.…",
+          "source": "아시아경제",
+          "link": "https://view.asiae.co.kr/article/2026121311425361011",
+          "publishedAt": "2026-12-13T02:42:53+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "머니투데이",
-            "한겨레"
+            "SBS",
+            "연합뉴스"
           ]
         }
       ]
@@ -99,35 +101,35 @@
           "sourceCount": 5,
           "otherSources": [
             "SBS",
+            "매일경제",
             "서울신문",
-            "연합뉴스",
-            "오마이뉴스"
+            "연합뉴스"
           ]
         },
         {
-          "title": "학교에서 또···둔기 들고 “선생님 만나겠다” 모교 침입한 20대 졸업생 구속영장",
-          "summary": "7일 세종시의 한 중학교에 학생들의 안전한 하굣길을 위해 경찰관들이 배치돼 있다.…",
+          "title": "디스코드 통화 상대 성관계 소리 녹음…20대 집유",
+          "summary": "온라인 플랫폼에서 상대방이 음성통화를 끊지 않은 틈을 타 성관계 소리와 대화를 몰래 녹음한 20대 남성에게 징역형 집행유예가 선고됐다.…",
+          "source": "노컷뉴스",
+          "link": "https://www.nocutnews.co.kr/news/6620842",
+          "publishedAt": "2026-12-13T10:17:23+00:00",
+          "sourceCount": 4,
+          "otherSources": [
+            "경향신문",
+            "연합뉴스",
+            "조선일보"
+          ]
+        },
+        {
+          "title": "24일부터 병원 간 MRI 촬영 이력 공유···불필요한 중복검사 줄인다",
+          "summary": "오는 24일부터 환자가 의료기관에서 자기공명영상(MRI) 촬영을 할 경우 촬영여부 등이 전산시스템에 등록돼 다른 의료기관에서도 확인을 할 수 있게 된다.오는 24일부터 환자가 의료기관에서 자기공명영상(MRI) 촬영을 할 경우 촬영여부 등이 전산시스템에 등록돼 다른 의료기관에서도 확인을 할 수 있게 된다.…",
           "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612122146001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
-          "publishedAt": "2026-12-12T12:46:00+00:00",
+          "link": "https://www.khan.co.kr/article/202612131022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "publishedAt": "2026-12-13T01:22:00+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
-            "동아일보",
+            "노컷뉴스",
             "한겨레"
-          ]
-        },
-        {
-          "title": "“술 취해 기억 나질 않아”…직장동료 차도로 밀어 살해한 50대",
-          "summary": "술자리 후 직장동료 차도로 밀어 살해한 50대 A씨가 경찰에 체포됐다. 12일 연합뉴스에 따르면 광주 서부경찰서는 전날 오후 9시 48분께 전남광주 서구 농성동 한 식당 앞 인도에..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/society/12232727",
-          "publishedAt": "2026-12-12T13:47:06+00:00",
-          "sourceCount": 4,
-          "otherSources": [
-            "동아일보",
-            "서울신문",
-            "연합뉴스"
           ]
         }
       ]
@@ -136,6 +138,19 @@
       "id": "world",
       "name": "국제",
       "items": [
+        {
+          "title": "트럼프 “푸틴, G20 정상회의에 화상으로 참석”",
+          "summary": "트럼프 “푸틴, 줌 통해 회의 참여” 러시아 대표로는 라브로프 참석 우크라 배제에 유럽서도 반발미국에서 열리는 주요 20개국(G20) 정상회의에 불참하기로 했던 블라디미르 푸틴 러..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/world/12232807",
+          "publishedAt": "2026-12-13T02:08:05+00:00",
+          "sourceCount": 4,
+          "otherSources": [
+            "경향신문",
+            "연합뉴스",
+            "조선일보"
+          ]
+        },
         {
           "title": "세르비아 공장 폭발 11명 사망·1600명 부상…\"사보타주도 의심\"",
           "summary": "12일(현지시간) 세르비아의 한 폭발물 제조 공장에서 대규모 폭발 사고가 발생해 최...",
@@ -150,27 +165,15 @@
           ]
         },
         {
-          "title": "'주가급락' 엔비디아, 신입사원에 추가 주식보상…이탈방지 총력",
-          "summary": "젠슨 황 최고경영자(CEO)의 스캔들 여파로 주가가 급락한 엔비디아가 인재 이탈을 막고자 추가 보상에...",
+          "title": "'어미 대신 오랑우탄 인형' 日아기원숭이 '펀치' 하늘나라로",
+          "summary": "(서울=연합뉴스) 오랑우탄 인형을 꼭 끌어안고 지내는 모습으로 전 세계의 사랑을 받은 일본원숭이 '펀치'가 지난 11일 숨졌습니다.",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261213017200091",
-          "publishedAt": "2026-12-13T01:10:16+00:00",
+          "link": "https://www.yna.co.kr/view/AKR20261213027000704",
+          "publishedAt": "2026-12-13T03:05:09+00:00",
           "sourceCount": 3,
           "otherSources": [
             "SBS",
-            "조선일보"
-          ]
-        },
-        {
-          "title": "한국인 여성 시신과 2주 넘게 지낸 남성…파타야서 체포",
-          "summary": "태국 휴양지인 파타야의 한 콘도에서 한국인 여성이 숨진 채 발견돼 현지 경찰이 한국인 남성 용의자를 긴급 체포했습니다.이 남성은 객실 안에서 시…",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890215",
-          "publishedAt": "2026-12-13T00:51:00+00:00",
-          "sourceCount": 3,
-          "otherSources": [
-            "동아일보",
-            "서울신문"
+            "한겨레"
           ]
         }
       ]
@@ -180,11 +183,11 @@
       "name": "IT·과학",
       "items": [
         {
-          "title": "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
-          "summary": "[지디넷코리아]SK하이닉스가 10일(현지시간) 미국 캘리포니아주 산타클라라에서 열린 GSA 어워즈 2026에서 '우수 아시아 태평양 반도체 기업상'을 수상했다고 13일 밝혔다.…",
+          "title": "LG디스플레이, CES서 로봇 얼굴 디스플레이 전시...\"표정 변화 섬세\"",
+          "summary": "[지디넷코리아]LG디스플레이가 내년 1월 열리는 CES 2027에서 세계 최초로 휴머노이드 전용 '리얼 페이스 디스플레이'를 공개한다고 13일 밝혔다.…",
           "source": "ZDNet코리아",
-          "link": "https://zdnet.co.kr/view/?no=20261213090019",
-          "publishedAt": "2026-12-13T00:26:19+00:00",
+          "link": "https://zdnet.co.kr/view/?no=20261213110630",
+          "publishedAt": "2026-12-13T02:29:37+00:00",
           "sourceCount": 3,
           "otherSources": [
             "아이뉴스24",
@@ -192,25 +195,26 @@
           ]
         },
         {
-          "title": "LG디스플레이, 휴머노이드에 '얼굴' 입힌다⋯CES 2027서 공개",
-          "summary": "LG디스플레이가 사람처럼 표정을 짓고 눈을 맞출 수 있는 휴머노이드 전용 디스플레이를 선보이며 로봇 시장 공략에 나선다.LG디스플레이는 내년 1월 미국 라스베이거스에서 열리는 세계 최대 IT·가전 전시회 'CES 2027'에서 차세",
+          "title": "SK하이닉스, GSA 어워즈 '우수 아태 반도체 기업상' 2년 연속 수상",
+          "summary": "SK하이닉스는 지난 10일(현지시간) 미국 캘리포니아주 산타클라라에서 세계반도체연맹(GSA)이 개최한 'GSA 어워즈 2026'에서 '우수 아시아 태평양 반도체 기업상'을 수상했다고 13일 밝혔다.GSA는 300개 이상의 기업을 회원사로 둔 글",
           "source": "아이뉴스24",
-          "link": "https://www.inews24.com/view/2036746",
-          "publishedAt": "2026-12-13T01:12:09+00:00",
-          "sourceCount": 2,
+          "link": "https://www.inews24.com/view/2036747",
+          "publishedAt": "2026-12-13T01:20:12+00:00",
+          "sourceCount": 3,
           "otherSources": [
+            "ZDNet코리아",
             "연합뉴스"
           ]
         },
         {
-          "title": "LG전자, TV로 보는 예술작품에 인도 컬렉션 35점 추가",
-          "summary": "LG전자는 TV로 다양한 예술작품을 감상할 수 있는 콘텐츠 서비스 'LG 갤러리 플러스'에 인도 컬렉션 35점...",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261213012200003",
-          "publishedAt": "2026-12-13T01:00:02+00:00",
+          "title": "삼성 준감위, 박학규 사업지원실장과 간담회…노사·주주환원 논의 예정",
+          "summary": "[지디넷코리아]삼성 준법감시위원회(준감위)가 박학규 삼성전자 사업지원실장(사장)과 만난다.…",
+          "source": "ZDNet코리아",
+          "link": "https://zdnet.co.kr/view/?no=20261213101114",
+          "publishedAt": "2026-12-13T02:35:37+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "ZDNet코리아"
+            "연합뉴스"
           ]
         }
       ]
@@ -242,11 +246,11 @@
           ]
         },
         {
-          "title": "비트코인 4만8000달러 고비 넘겼지만…현물 매수세는 여전히 부족",
-          "summary": "[블록미디어 명정선 기자] 비트코인(BTC)이 3% 가까이 오르며 4만8000달러선을 회복했지만 상승세를 뒷받침할 현물 매수세는 여전히 부족하다는 분석이 나왔다.…",
-          "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1178447?utm_source=general&utm_medium=rss",
-          "publishedAt": "2026-12-13T01:22:13+00:00",
+          "title": "‘양자 공포’에 휘청인 비트코인…내 지갑은 안전할까",
+          "summary": "국내외 디지털자산 시장의 흐름과 주요 이슈, 그 속에 담긴 이야기(談)를 전합니다.이달 초까지 8000만원대를 지키던 비트코인이 5일 장중 5695만원까지 곤두박질쳤습니다.…",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681212",
+          "publishedAt": "2026-12-13T11:30:00+00:00",
           "sourceCount": 1,
           "otherSources": []
         }
@@ -257,6 +261,28 @@
       "name": "문화·스포츠",
       "items": [
         {
+          "title": "엄지성, 리그 5호골 작렬…스완지는 찰턴과 1-1 무승부",
+          "summary": "한국 남자 축구 대표팀 공격수 엄지성(24)이 리그 5호골을 터트리며 잉글랜드 프로축구 챔피언십(2부 리그) 스완지시티에 승점을 안겼다.스완지는 13일(한국 시간) 영국 런던의 더 밸리에서 열린 찰턴과의 2026~2027시즌 챔피언십 21라운드 원정 경기에서 1-1 무승부를 거뒀다.10승4무7패(승점 34)가 된 스완지는 리그 6위에 자리했다.찰턴은 6승6무9패(승점 24)로 17위에 머물렀다.엄지성은 이날 4-3-3 포메이션에서 두 번째 ‘3’의 왼쪽 측면 날개로 출전해 풀타임을 소화했다.스완지는 전반 40분 찰턴의 칼런 그랜트에게 선제골을 내줬다.다행히 후반 23분 엄지성의 동점골로 승점 1을 획득했다.엄지성은 조지프 오포쿠의 패스를 받은 후, 상대 페널티박스 왼쪽 측면을 파고들었다.이후 오른발 감아차기 슈팅으로 상대 골망을 흔들었다.리그 5호골을 터트린 엄지성은 이번 시즌 공격 포인트 5골4도움을 작성했다.한편 국가대표 미드필더 백승호(29)의 소속팀인 버밍엄",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Sports/article/all/20261213/135189426/1",
+          "publishedAt": "2026-12-13T02:24:19+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "연합뉴스"
+          ]
+        },
+        {
+          "title": "대회 출범 이후 총재 방문은 처음…이호진 KOVO 총재 “한국 배구의 미래, 유소년 육성에 달렸다”",
+          "summary": "[OSEN=손찬익 기자] 이호진 한국배구연맹(KOVO) 총재가 한국 배구의 지속 가능한 발전을 위해 유소년 배구 육성에 적극적으로 나서겠다는 뜻을 밝혔다.이 총재는 12일 김천실내체육관에서 열린 ‘2026 김천 KOVO컵 유소년 배구대회’ 개회식에 참석해 “한국 배구의 장기적인 성장을 위한 가장 확실한 투자는 유소년 배구 육성”이라고 강조했다.이어 “프로배",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/sports/volleyball/2026/12/13/GBRGKMZYMU2TGZJSG4YDKNBYMM/",
+          "publishedAt": "2026-12-13T01:39:00+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "동아일보"
+          ]
+        },
+        {
           "title": "스노보드 이상호, 9개월 만에 월드컵 우승…개인 통산 6승",
           "summary": "이상호(넥센 윈가드)가 9개월 만에 국제스키연맹(FIS) 스노보드 월드컵에서 우승을 차지했다.",
           "source": "연합뉴스",
@@ -266,26 +292,6 @@
           "otherSources": [
             "조선일보"
           ]
-        },
-        {
-          "title": "‘점프 실수’ 피겨 최하빈, 주니어 GP 파이널 4위…대회 첫 메달 불발",
-          "summary": "한국 피겨스케이팅 남자 싱글 기대주 최하빈(한광고)이 자신의 두 번째 주니어 그랑프리 파이널에서도 아쉽게 메달을 놓쳤다.최하빈은 12일 중국 충칭의 화시 라이브 위둥 아레나에서 열린 2026~2027시즌 국제빙상경기연맹(ISU) 피겨스케이팅 주니어 그랑프리 파이널 남자 싱글 프리스케이팅에서 기술점수(TES) 71.39점, 예술점수(PCS) 66.64점에 감점 1점을 받아 137.03점을 획득했다.지난 10일 쇼트프로그램에서 72.72점으로 전체 6명 중 5위에 올랐던 최하빈은 이날 프리스케이팅에서 3위를 기록, 최종 총점 209.75점을 받았다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Sports/article/all/20261212/135188470/1",
-          "publishedAt": "2026-12-12T09:50:33+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "\"'토토' 이름만 믿었다간 형사처벌까지\" 한국스포츠레저, 불법스포츠도박 주의 당부…유사한 명칭-게임방식 불법스포츠도박 사이트 주의해야",
-          "summary": "체육진흥투표권 스포츠토토의 수탁사업자 한국스포츠레저가 스포츠토토와 유사한 명칭 및 게임 방식을 사용하는 불법스포츠도박 사이트에 대해 각별한 주의를 당부했다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/sports/sports_general/2026/12/13/HFQTKNRSGIYTONRVHBRTMNRXGA/",
-          "publishedAt": "2026-12-13T02:03:41+00:00",
-          "sourceCount": 1,
-          "otherSources": []
         }
       ]
     }
@@ -296,31 +302,31 @@
       "name": "정치",
       "phrase": "李대통령 허위사실 기초한 선동행위",
       "sentence": "이재명 대통령은 13일 \"허위사실에 기초한 선동행위는 반드시 엄벌해야 할 중대 사회악\"이라고 말했다.",
-      "articleCount": 237,
+      "articleCount": 250,
       "link": "https://www.yna.co.kr/view/AKR20261213016200001"
     },
     {
       "id": "world",
       "name": "국제정세",
-      "phrase": "북한 국적자 24명 美 FBI 공개수배",
-      "sentence": "가상화폐 탈취 등 사이버 범죄 관련 혐의를 받는 북한 국적자 24명이 미국 연방수사국(FBI)의 공개수배 명단에 오른 것으로 파악됐다.12일 미국의소리(VOA)에…",
-      "articleCount": 223,
-      "link": "https://www.donga.com/news/Inter/article/all/20261212/135188048/1"
+      "phrase": "백악관 별도 발표 없다",
+      "sentence": "도널드 트럼프 미국 대통령은 15일(현지시간) 주요 20개국(G20) 정상회의를 마치고 시진핑 중국 국가주...",
+      "articleCount": 232,
+      "link": "https://www.yna.co.kr/view/AKR20261213000551071"
     },
     {
       "id": "ai",
       "name": "AI·인공지능",
-      "phrase": "주가급락 엔비디아",
-      "sentence": "젠슨 황 최고경영자(CEO)의 스캔들 여파로 주가가 급락한 엔비디아가 인재 이탈을 막고자 추가 보상에...",
-      "articleCount": 189,
-      "link": "https://www.yna.co.kr/view/AKR20261213017200091"
+      "phrase": "새 AI GPT-6.3 아스트라 공개",
+      "sentence": "오픈AI가 3주 만에 자율 작업 성능을 대폭 높인 새 최첨단 인공지능(AI) 모델을 공개했다.",
+      "articleCount": 194,
+      "link": "https://www.yna.co.kr/view/AKR20261212007400091"
     },
     {
       "id": "sports",
       "name": "스포츠",
       "phrase": "트럼프 골프 회동 불투명",
-      "sentence": "이재명 대통령이 주요 20개국(G20) 정상회의 참석과 페루 방문을 위해 13일 출국했다.…",
-      "articleCount": 172,
+      "sentence": "이재명 대통령이 주요 20개국(G20) 정상회의 참석과 페루 방문을 위해 13일 출국한다.…",
+      "articleCount": 164,
       "link": "https://www.donga.com/news/Politics/article/all/20261213/135188883/1"
     },
     {
@@ -328,39 +334,39 @@
       "name": "교육",
       "phrase": "양천구 고등학교에 둔기 들고 침입",
       "sentence": "서울 양천구 고등학교에 둔기를 들고 침입한 20대 졸업생이 경찰에 붙잡혔다.12일 경찰에 따르면 서울 양천경찰서는 전날(11일) 오전 스토킹처벌법 위반 혐의로 2…",
-      "articleCount": 128,
+      "articleCount": 119,
       "link": "https://www.donga.com/news/Society/article/all/20261212/135188545/1"
-    },
-    {
-      "id": "stock",
-      "name": "증시",
-      "phrase": "반도체·레버리지 ETF 쏠림",
-      "sentence": "미국 증시에서 야간거래가 시작된 첫 주에 거래대금이 403억1천만달러(약 53조2천억원)에 달했고, 반도체 레...",
-      "articleCount": 92,
-      "link": "https://www.yna.co.kr/view/AKR20261212023500009"
     },
     {
       "id": "semiconductor",
       "name": "반도체",
       "phrase": "GSA 어워즈 아태 부문 2년 연속 수상",
       "sentence": "SK하이닉스가 세계반도체연맹(GSA)이 선정하는 우수 아시아태평양 반도체 기업상을 2년 연속 받았다.",
-      "articleCount": 82,
+      "articleCount": 85,
       "link": "https://www.yna.co.kr/view/AKR20261213011400003"
     },
     {
       "id": "health",
       "name": "건강·의료",
-      "phrase": "금호타이어 1년차 직원",
-      "sentence": "금호타이어 소속 직원이 회사 건물 화장실에서 쓰러진 채 발견돼 병원으로 옮겨졌으나 하루 만에 숨졌다.",
-      "articleCount": 82,
-      "link": "https://www.yna.co.kr/view/AKR20261212026300004"
+      "phrase": "24일부터 병원 간 MRI 촬영 이력",
+      "sentence": "오는 24일부터 환자가 의료기관에서 자기공명영상(MRI) 촬영을 할 경우 촬영여부 등이 전산시스템에 등록돼 다른 의료기관에서도 확인을 할 수 있게 된다.오는 24…",
+      "articleCount": 85,
+      "link": "https://www.khan.co.kr/article/202612131022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+    },
+    {
+      "id": "stock",
+      "name": "증시",
+      "phrase": "삼전닉스 시총 비중",
+      "sentence": "최근 삼성전자[005930]와 SK하이닉스[000660]의 주가가 급락하면서 두 종목의 코스피 내 시가총액 비...",
+      "articleCount": 84,
+      "link": "https://www.yna.co.kr/view/AKR20261212023700008"
     },
     {
       "id": "realestate",
       "name": "부동산",
       "phrase": "李 불법 부동산 투기 전담기구 설치",
       "sentence": "이재명 대통령이 13일 불법 부동산 투기 행위에 대응할 상설 전담기구를 설치하고 세무조사와 형사처벌은 물론 투기 이익을 넘어서는 환수 조치를 예외 없이 시행하겠다…",
-      "articleCount": 76,
+      "articleCount": 83,
       "link": "https://www.donga.com/news/Politics/article/all/20261213/135189080/1"
     },
     {
@@ -368,55 +374,55 @@
       "name": "연예·문화",
       "phrase": "BBC 올해 최고의 영화 26편 선정",
       "sentence": "이창동 감독의 영화 '가능한 사랑'이 영국 BBC 방송이 선정한 올해 최고의 영화 26편에 선정됐다.",
-      "articleCount": 74,
+      "articleCount": 76,
       "link": "https://www.yna.co.kr/view/AKR20261212032100009"
     },
     {
       "id": "trade",
       "name": "수출·관세",
-      "phrase": "K푸드 수출 확대·농업협력 강화",
-      "sentence": "송미령 농림축산식품부 장관이 북미 지역 K푸드 수출 확대와 페루와의 농업협력 강화를 위해 14∼17일 미국과 ...",
-      "articleCount": 68,
-      "link": "https://www.yna.co.kr/view/AKR20261211180000030"
+      "phrase": "G20서 시진핑과 다시 만난다",
+      "sentence": "도널드 트럼프 미국 대통령이 이달 15일(현지 시간) 주요 20개국(G20) 정상회의 일정을 마친 뒤 시진핑 중국 국가주석과 별도 만찬을 갖는다.…",
+      "articleCount": 69,
+      "link": "https://www.donga.com/news/Inter/article/all/20261213/135188862/1"
     },
     {
       "id": "industry",
       "name": "산업·기업",
-      "phrase": "인도 진출 30년만에 첫 연간 판매 90만대",
-      "sentence": "현대차와 기아가 인도 진출 30년 만에 처음으로 연간 판매 90만대를 돌파하며 역대 최다 판매 기록을 세웠다....",
-      "articleCount": 57,
-      "link": "https://www.yna.co.kr/view/AKR20261211175400003"
+      "phrase": "서울 상암서 운전석 비운 자율주행택시 달린다",
+      "sentence": "운전석을 비운 자율주행택시가 15일부터 서울 마포구 상암동에서 일반 시민을 태운다.",
+      "articleCount": 64,
+      "link": "https://www.donga.com/news/Society/article/all/20261213/135189646/1"
     },
     {
       "id": "oil",
       "name": "유가·에너지",
       "phrase": "서울 4주 연속 평균 1천800원대",
       "sentence": "전국 주유소 기름값이 30주 연속 하락했다.",
-      "articleCount": 48,
+      "articleCount": 49,
       "link": "https://www.yna.co.kr/view/AKR20261211105800003"
+    },
+    {
+      "id": "science",
+      "name": "우주·과학",
+      "phrase": "中연구진 中희토류 매장량 전 세계 90%",
+      "sentence": "중국의 희토류 매장량이 전 세계 매장량의 90%에 달한다는 중국 연구진의 연구 결과가 나왔다고 12일 홍콩 ...",
+      "articleCount": 39,
+      "link": "https://www.yna.co.kr/view/AKR20261212030600083"
     },
     {
       "id": "game",
       "name": "게임",
       "phrase": "유사한 명칭-게임방식 불법스포츠도박 사이트",
       "sentence": "체육진흥투표권 스포츠토토의 수탁사업자 한국스포츠레저가 스포츠토토와 유사한 명칭 및 게임 방식을 사용하는 불법스포츠도박 사이트에 대해 각별한 주의를 당부했다.…",
-      "articleCount": 44,
+      "articleCount": 35,
       "link": "https://www.chosun.com/sports/sports_general/2026/12/13/HFQTKNRSGIYTONRVHBRTMNRXGA/"
-    },
-    {
-      "id": "science",
-      "name": "우주·과학",
-      "phrase": "오늘 11살 연하 차정원과 부부 된다",
-      "sentence": "배우 하정우와 차정원이 오랜 인연 끝에 부부가 된다.",
-      "articleCount": 36,
-      "link": "https://www.nocutnews.co.kr/news/6620821"
     },
     {
       "id": "price",
       "name": "물가·고용",
       "phrase": "농축산 가격 안정이 물가 잡았다",
       "sentence": "국내 농산물 가격의 하향 안정세에 한국의 소비자 물가 상승률이 3개월 연속 둔화한 것으로 나타났다.",
-      "articleCount": 32,
+      "articleCount": 34,
       "link": "https://www.yna.co.kr/view/AKR20261212046700030"
     },
     {
@@ -424,7 +430,7 @@
       "name": "유통·소비",
       "phrase": "CDP 기후변화 평가서 2년 연속 A- 등급",
       "sentence": "GS리테일이 글로벌 환경정보 평가기관인 탄소정보공개프로젝트(CDP)의 2026년 기후변화 평가에서 ‘A-’ 등급을 획득했다고 13일 밝혔다.…",
-      "articleCount": 29,
+      "articleCount": 32,
       "link": "https://www.chosun.com/economy/market_trend/2026/12/13/G4YWMMZWG4ZGGM3FHEZTOM3DGI/"
     },
     {
@@ -436,44 +442,44 @@
       "link": "https://www.yna.co.kr/view/AKR20261213010400030"
     },
     {
-      "id": "telecom",
-      "name": "통신",
-      "phrase": "SKT 초개인화 AI 추천 기술",
-      "sentence": "SK텔레콤[017670]이 고객의 서비스 이용 이력이 부족한 상황에서도 개인의 취향을 파악해 맞춤형 상품을 추...",
-      "articleCount": 22,
-      "link": "https://www.yna.co.kr/view/AKR20261213014800017"
-    },
-    {
       "id": "crypto",
       "name": "가상자산",
       "phrase": "비트코인 3만달러 초반 하락도 가능",
       "sentence": "비트코인 가격이 과거 패턴을 고려할 경우 3만 달러 초반까지 하락할 수 있다는 진단이 나왔다.",
-      "articleCount": 20,
+      "articleCount": 25,
       "link": "https://www.yna.co.kr/view/AKR20261212024900009"
     },
     {
       "id": "rate",
       "name": "금리",
-      "phrase": "부동산이 키운 부익부 빈익빈",
-      "sentence": "최근 10년 동안 우리나라 순자산 상위 20% 가구의 자산 점유율이 60%에서 65.5%로 확대된 반면, 나머지 계층의 점유율은 일제히 하락한 것으로 나타났다.…",
-      "articleCount": 19,
-      "link": "https://www.nocutnews.co.kr/news/6620847"
+      "phrase": "부채비율 낮아져도 실질 부담 그대로",
+      "sentence": "이마트가 1조원 규모 영구채를 발행해 자회사 신세계프라퍼티의 부동산 자산을 사들이기로 하자 국내 신용평가 3사가 일제히 의견을 내놨다.…",
+      "articleCount": 23,
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681216"
+    },
+    {
+      "id": "telecom",
+      "name": "통신",
+      "phrase": "SKT 초개인화 AI 추천 기술",
+      "sentence": "SK텔레콤[017670]이 고객의 서비스 이용 이력이 부족한 상황에서도 개인의 취향을 파악해 맞춤형 상품을 추...",
+      "articleCount": 23,
+      "link": "https://www.yna.co.kr/view/AKR20261213014800017"
     },
     {
       "id": "labor",
       "name": "노동",
-      "phrase": "20대 정년 상향 찬성률 67%",
-      "sentence": "정년 60→65살, 70%가 지지…20대 ‘정년 상향’ 찬성률 67%",
-      "articleCount": 19,
-      "link": "https://www.hani.co.kr/arti/politics/assembly/1291578.html"
+      "phrase": "북한 국적자 24명 美 FBI 공개수배",
+      "sentence": "가상화폐 탈취 등 사이버 범죄 관련 혐의를 받는 북한 국적자 24명이 미국 연방수사국(FBI)의 공개수배 명단에 오른 것으로 파악됐다.12일 미국의소리(VOA)에…",
+      "articleCount": 20,
+      "link": "https://www.donga.com/news/Inter/article/all/20261212/135188048/1"
     },
     {
       "id": "fx",
       "name": "환율",
-      "phrase": "환율 공식 완전히 깨졌다",
-      "sentence": "달러인덱스 상승불구 원화값 227원↑ 반도체 호황·한미 금리차 축소 영향 내년 상반기 원·달러 비동조화 전망글로벌 달러 강세에도 원화 가치가 거침없이 오르고 있다…",
-      "articleCount": 5,
-      "link": "https://www.mk.co.kr/news/economy/12232792"
+      "phrase": "야간 외환거래 인센 검토",
+      "sentence": "정부가 해외 투자자들이 국내에 원화 현금계좌를 개설하지 않고도 환전·결제를 거쳐 국내 주식에 투자할 수 있는지 실거래를 통해 점검한다.…",
+      "articleCount": 7,
+      "link": "https://www.mt.co.kr/economy/2026/12/13/2026121310425523644"
     }
   ],
   "topicCatalog": [
