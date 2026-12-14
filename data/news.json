@@ -1,46 +1,48 @@
 {
-  "generatedAt": "2026-12-13T18:45:55+09:00",
+  "generatedAt": "2026-12-14T11:10:31+09:00",
   "categories": [
     {
       "id": "politics",
       "name": "정치",
       "items": [
         {
-          "title": "이 대통령, G20 참석차 미국·페루 순방길…트럼프와 정상회담 열릴까?",
-          "summary": "연합뉴스이재명 대통령이 주요 20개국(G20) 정상회의 참석 등을 위해 13일 미국과 페루 순방길에 올랐다.…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612131710001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-          "publishedAt": "2026-12-13T08:10:00+00:00",
-          "sourceCount": 4,
+          "title": "한미 국방장관 회담, 15일 워싱턴서 개최…전작권 전환 집중 논의",
+          "summary": "강신철 국방부 장관이 한미 국방장관 회담을 위해 14일부터 18일까지 미국을 방문한다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261214/135194412/1",
+          "publishedAt": "2026-12-14T01:31:24+00:00",
+          "sourceCount": 5,
           "otherSources": [
+            "SBS",
             "연합뉴스",
             "조선일보",
             "한겨레"
           ]
         },
         {
-          "title": "청와대 “한준호와 ‘청문회날 문자’ 오간 상대방, 청와대 관계자 누구도 아니다”",
-          "summary": "한 후보자 “사적으로 여론 전달해주는 인사”한준호 행정안전부 장관 후보자가 10일 국회 본회의장에서 자신의 인사청문회와 관련해 청와대 관계자로 추정되는 이와 문자를 주고받고 있다.…",
+          "title": "이 대통령 지지율 33.2%, 취임 후 최저…‘한준호 청문회 다음날’ 일간집계 20%대 첫 기록도",
+          "summary": "연합뉴스이재명 대통령의 국정 지지율이 3주 연속 하락해 취임 후 최저를 기록했다는 여론조사 결과가 14일 나왔다.리얼미터가 아시아경제 의뢰로 7~11일 전국 만 18세 이상 2515···…",
           "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612131813001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-          "publishedAt": "2026-12-13T09:13:00+00:00",
-          "sourceCount": 4,
+          "link": "https://www.khan.co.kr/article/202612140930001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+          "publishedAt": "2026-12-14T00:30:00+00:00",
+          "sourceCount": 5,
           "otherSources": [
             "SBS",
             "연합뉴스",
+            "조선일보",
             "한겨레"
           ]
         },
         {
-          "title": "李대통령 \"허위사실 기초한 선동행위, 엄벌해야 할 중대 사회악\"",
-          "summary": "이재명 대통령은 13일 \"허위사실에 기초한 선동행위는 반드시 엄벌해야 할 중대 사회악\"이라고 말했다.",
+          "title": "문체위, 강유정 장관후보자 청문보고서 與주도 채택…국힘 퇴장",
+          "summary": "국회 문화체육관광위원회는 14일 전체회의를 열어 강유정 문화체육관광부 후보자의 인사청문경과보고서를 더불어민주당...",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261213016200001",
-          "publishedAt": "2026-12-13T01:06:46+00:00",
+          "link": "https://www.yna.co.kr/view/AKR20261214061851001",
+          "publishedAt": "2026-12-14T01:45:03+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
-            "경향신문",
+            "조선일보",
             "한겨레"
           ]
         }
@@ -51,42 +53,41 @@
       "name": "경제",
       "items": [
         {
-          "title": "상위 20%, 전체 순자산 65.5% 차지… 부동산이 격차 키웠다",
-          "summary": "우리나라 순자산 상위 20%(5분위) 가구가 전체 가구 순자산의 65.5%를 차지하고 있는 것으로 나타났다.…",
-          "source": "서울신문",
-          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261214008001",
-          "publishedAt": "2026-12-13T09:05:40+00:00",
-          "sourceCount": 5,
-          "otherSources": [
-            "SBS",
-            "매일경제",
-            "연합뉴스",
-            "조선일보"
-          ]
-        },
-        {
-          "title": "가계부채 비율 목표 조기 달성… 하지만 GDP 증가 80%가 반도체",
-          "summary": "우리나라 명목 국내총생산(GDP) 대비 가계부채 비율이 3분기 말 80.4%로 하락해 정부의 2030년 목표 수준에 도달한 것으로 나타났다.…",
+          "title": "LG전자, 로봇 ‘피지컬 AI 안전’ 인증 획득",
+          "summary": "LG전자가 산업용 로봇에 적용하는 피지컬 인공지능(AI) 기술의 안전 인증을 획득했다. 로봇이 주변 환경을 인식하고 스스로 동작을 결정하는 AI 기술의 안전성을 글로벌 인증기관으로부터 인정받았다.…",
           "source": "조선일보",
-          "link": "https://www.chosun.com/economy/stock-finance/2026/12/13/MM4TMNJUGQ3WCZBUGE3WEMLEMM/",
-          "publishedAt": "2026-12-13T05:57:38+00:00",
+          "link": "https://www.chosun.com/economy/tech_it/2026/12/14/MZRDGYLBGU2GKZRXMIYTMNZXGA/",
+          "publishedAt": "2026-12-14T01:20:16+00:00",
           "sourceCount": 4,
           "otherSources": [
-            "SBS",
-            "아시아경제",
+            "동아일보",
+            "머니투데이",
             "연합뉴스"
           ]
         },
         {
-          "title": "택배비 4천 원 내려다 270만 원 결제…금감원 스미싱 주의보",
-          "summary": "택배 재배송비 4천 원을 내려다가 270만 원이 결제되고, 교통 범칙금 1만 5천 원을 내려다가 650만 원의 피해를 보는 등 스미싱 사기 사례…",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890638",
-          "publishedAt": "2026-12-13T06:22:00+00:00",
+          "title": "\"정년 늘리면 근로자·은퇴자 후생, 정부 재정건정성 모두 개선\"",
+          "summary": "정년을 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고 정부의 재정 부담도 줄어든다는 분석이 나왔다.…",
+          "source": "아시아경제",
+          "link": "https://view.asiae.co.kr/article/2026121409132530672",
+          "publishedAt": "2026-12-14T01:30:00+00:00",
+          "sourceCount": 4,
+          "otherSources": [
+            "경향신문",
+            "연합뉴스",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "서울 아파트 거래 4건 중 1건은 6억~9억 원대… 노원 절반 육박",
+          "summary": "지난달 서울에서 팔린 아파트 4채 중 1채 이상은 6억 원~ 9억 원 가격대인 것으로 집계됐다. 가격 변동도 중저가 구간은 크게 올랐지만 20억 원 이상 고가 구간 거래는 줄어들면 대조를 이뤘다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/economy/real_estate/2026/12/14/GYZTANBVGNSTSMLEMIZGEZRRMY/",
+          "publishedAt": "2026-12-14T01:13:11+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "연합뉴스",
-            "조선일보"
+            "SBS",
+            "연합뉴스"
           ]
         }
       ]
@@ -96,44 +97,42 @@
       "name": "사회",
       "items": [
         {
-          "title": "'3명 사상' 약수역 돌진 60대 운전자 quot;급발진 아닌듯hellip;죄송하다quot;",
-          "summary": "서울 중구 약수역 사거리에서 승용차 돌진으로 보행자 2명을 숨지게 한 60대 남성이 급발진을 주장했던 앞선 진술을 번복했다.…",
-          "source": "프레시안",
-          "link": "https://www.pressian.com/pages/articles/2026121316092150006&ref=rss",
-          "publishedAt": "2026-12-13T16:09:33+00:00",
-          "sourceCount": 7,
+          "title": "제주공항 군용기 무단 촬영…중국인 모자 체포",
+          "summary": "제주공항에서 공군 군용기 등을 무단으로 촬영한 혐의를 받는 중국인 2명이 경찰에 붙잡혔습니다. 이들은 제주에 무비자로 입국한 50대 여성과 10…",
+          "source": "SBS",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890940",
+          "publishedAt": "2026-12-13T21:41:00+00:00",
+          "sourceCount": 5,
           "otherSources": [
-            "SBS",
             "경향신문",
             "노컷뉴스",
-            "연합뉴스",
-            "조선일보",
-            "한겨레"
+            "매일경제",
+            "서울신문"
           ]
         },
         {
-          "title": "“왜 반말하고 비웃나” 술자리 시비 끝 흉기 난동…여성 2명 사망·1명 중상",
-          "summary": "새벽 시간 아파트에서 함께 술을 마시던 중 반말과 말투를 문제 삼아 시비를 벌이다 흉기를 휘둘러 여성 2명을 숨지게 하고 1명을 크게 다치게 한 50대 남성이 경찰에 붙잡혔다.…",
-          "source": "서울신문",
-          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261213500076",
-          "publishedAt": "2026-12-13T06:32:57+00:00",
+          "title": "모교에 둔기 들고 침입한 20대男 석방…입원조치 추진",
+          "summary": "서울 양천구의 한 고등학교에 둔기를 들고 침입한 20대 남성이 석방됐다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Society/article/all/20261214/135193773/1",
+          "publishedAt": "2026-12-14T00:31:56+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
             "연합뉴스",
-            "조선일보"
+            "한겨레"
           ]
         },
         {
-          "title": "한준호 \"스폰서·유흥업소 영상 의혹 사실무근\"",
-          "summary": "한준호 행정안전부 장관 후보자가 13일 자신을 둘러싼 '스폰서 의혹' 등에 대해 \"모두 사실무근\"이라며 허위사실을 퍼뜨린 데 대한 책임을 묻겠다고 밝혔다.…",
-          "source": "노컷뉴스",
-          "link": "https://www.nocutnews.co.kr/news/6620862",
-          "publishedAt": "2026-12-13T11:22:37+00:00",
+          "title": "조희대 탄핵심판 대리인에 이종석 전 헌재소장...‘경북고 선후배’ 사이",
+          "summary": "국민일보 속보 [속보] 조희대 탄핵심판 대리인에 이종석 전 헌재소장...‘경북고 선후배’ 사이",
+          "source": "국민일보",
+          "link": "https://www.kmib.co.kr/article/20261214500313",
+          "publishedAt": "2026-12-14T02:05:30+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "국민일보",
-            "조선일보"
+            "경향신문",
+            "매일경제"
           ]
         }
       ]
@@ -143,41 +142,43 @@
       "name": "국제",
       "items": [
         {
-          "title": "트럼프 “푸틴, G20 정상회의에 화상으로 참석”",
-          "summary": "트럼프 “푸틴, 줌 통해 회의 참여” 러시아 대표로는 라브로프 참석 우크라 배제에 유럽서도 반발미국에서 열리는 주요 20개국(G20) 정상회의에 불참하기로 했던 블라디미르 푸틴 러..",
+          "title": "레오 14세 교황, 추기경 7명 첫 지명…한국인은 빠졌다",
+          "summary": "레오 14세 교황이 즉위 후 처음으로 새 추기경 7명을 지명했다. 미국과 유럽, 아프리카 출신 성직자들이 명단에 이름을 올렸지만 한국인은 포함되지 않았다. 이에 따라 국내 교구에 ..",
           "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/world/12232807",
-          "publishedAt": "2026-12-13T02:08:05+00:00",
-          "sourceCount": 4,
+          "link": "https://www.mk.co.kr/news/world/12233218",
+          "publishedAt": "2026-12-13T13:37:56+00:00",
+          "sourceCount": 5,
           "otherSources": [
+            "SBS",
             "경향신문",
             "연합뉴스",
             "조선일보"
           ]
         },
         {
-          "title": "美 중간선거 마무리 수순… 하원 민주 260석·공화 175석 전망",
-          "summary": "미국 중간선거의 마지막 연방하원 결선투표 두 곳에서 공화당 후보들이 승리할 것으로 예측됐다. 결과가 확정되면 내년 1월 출범하는 하원의 의석은 민주당 260석, 공화당 175석이 된다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/international/international_general/2026/12/13/MI4TKZLCMUYTKODGMQ3TSYJSGE/",
-          "publishedAt": "2026-12-13T07:05:59+00:00",
+          "title": "트럼프 “이재명 대통령 만날 것...우리는 좋은 관계”",
+          "summary": "도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의를 앞두고 이재명 대통령과 만나겠다는 뜻을 밝혔다. 트럼프 대통령은 12일(현지시간) 백악관에서 플로리다로 출발하기 전 ..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/politics/12233232",
+          "publishedAt": "2026-12-13T21:12:22+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
-            "매일경제",
+            "동아일보",
             "연합뉴스"
           ]
         },
         {
-          "title": "캐나다·인도, 교역 95% 이상 관세 인하",
-          "summary": "캐나다와 인도가 양국 교역 대부분의 관세를 인하·철폐하는 포괄적경제동반자협정(CEPA)을 마무리했다. 12일(현지시간) AP통신 등에 따르면 마크 카니 캐나다 총리와 나렌드라 모디..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/world/12233000",
-          "publishedAt": "2026-12-13T08:14:57+00:00",
-          "sourceCount": 3,
+          "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다”",
+          "summary": "타스통신블라디미르 푸틴 러시아 대통령이 신형 대륙간탄도미사일(ICBM) ‘사르마트’를 실전 배치했다고 밝혔다.…",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612132226001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+          "publishedAt": "2026-12-13T13:26:00+00:00",
+          "sourceCount": 4,
           "otherSources": [
+            "SBS",
             "연합뉴스",
-            "한겨레"
+            "조선일보"
           ]
         }
       ]
@@ -187,11 +188,11 @@
       "name": "IT·과학",
       "items": [
         {
-          "title": "LG디스플레이, CES서 로봇 얼굴 디스플레이 전시...\"표정 변화 섬세\"",
-          "summary": "[지디넷코리아]LG디스플레이가 내년 1월 열리는 CES 2027에서 세계 최초로 휴머노이드 전용 '리얼 페이스 디스플레이'를 공개한다고 13일 밝혔다.…",
+          "title": "SKT, 포켓몬 도감 닮은 키즈폰 ‘파이리 에디션’ 출시",
+          "summary": "[지디넷코리아]SK텔레콤이 포켓몬 도감 테마를 입힌 어린이용 스마트폰 ‘ZEM폰 포켓몬 파이리 에디션’을 15일 출시한다.…",
           "source": "ZDNet코리아",
-          "link": "https://zdnet.co.kr/view/?no=20261213110630",
-          "publishedAt": "2026-12-13T02:29:37+00:00",
+          "link": "https://zdnet.co.kr/view/?no=20261214084857",
+          "publishedAt": "2026-12-13T23:48:57+00:00",
           "sourceCount": 3,
           "otherSources": [
             "아이뉴스24",
@@ -199,25 +200,24 @@
           ]
         },
         {
-          "title": "SKT, 글로벌 AI 학회서 '초개인화 AI 추천 기술' 경쟁력 입증",
-          "summary": "SK텔레콤(SKT)이 초개인화 인공지능(AI) 추천 기술에 관한 연구 성과를 세계적 권위의 AI 학회에서 잇따라 인정받으며 AI 기술 경쟁력을 입증했다.특히 세계적 학회에서 인정받은 AI 추천 기술들을 향후 차세대 상품·혜택 추천 서비스 전반으로 확대 적용해 고객이 필요로 하는 순간에 꼭 맞는 상품과 혜택을 먼저 제안하는 AI 기반 고객 경험 혁신을 가속화한다는 방침이다.…",
-          "source": "블로터",
-          "link": "https://www.bloter.net/news/articleView.html?idxno=681220",
-          "publishedAt": "2026-12-13T15:50:01+00:00",
+          "title": "11월 반도체 수출도, ICT 수출도 역대 최대",
+          "summary": "역대 최대 실적을 달성했다. 정보통신기술(ICT) 수출 역시 월간 사상 최대치를 찍었다. 반도체는 우리나라 전체 수출의 절반 이상을 차지했다.…",
+          "source": "테크M",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=158305",
+          "publishedAt": "2026-12-14T11:00:00+00:00",
           "sourceCount": 2,
           "otherSources": [
             "연합뉴스"
           ]
         },
         {
-          "title": "SK하이닉스, GSA 어워즈 '우수 아태 반도체 기업상' 2년 연속 수상",
-          "summary": "SK하이닉스는 지난 10일(현지시간) 미국 캘리포니아주 산타클라라에서 세계반도체연맹(GSA)이 개최한 'GSA 어워즈 2026'에서 '우수 아시아 태평양 반도체 기업상'을 수상했다고 13일 밝혔다.GSA는 300개 이상의 기업을 회원사로 둔 글",
+          "title": "카카오게임즈, 아이즈엔터와 챗봇 게임 15종 글로벌 공동 사업 협력",
+          "summary": "카카오게임즈는 아이즈엔터테인먼트와 챗봇 게임 15종에 대한 글로벌 공동 사업 계약을 체결했다고 14일 밝혔다.아이즈엔터테인먼트는 남궁훈 전 카카오 대표가 지난 2023년 11월 설립한 인공지능(AI) 기반 콘텐츠 기업이다.…",
           "source": "아이뉴스24",
-          "link": "https://www.inews24.com/view/2036747",
-          "publishedAt": "2026-12-13T01:20:12+00:00",
-          "sourceCount": 3,
+          "link": "https://www.inews24.com/view/2036926",
+          "publishedAt": "2026-12-14T01:50:50+00:00",
+          "sourceCount": 2,
           "otherSources": [
-            "ZDNet코리아",
             "연합뉴스"
           ]
         }
@@ -228,6 +228,28 @@
       "name": "가상화폐",
       "items": [
         {
+          "title": "비트코인, 9주 연속 하락 끊고 반등...극단적 공포 속 반등 신호",
+          "summary": "비트코인이 9주 연속 하락세를 마치고 상승세로 전화했다. 14일 코인마켓캡에 따르면 이날 오전 9시30분 기준 비트코인 가격은 전일 동시간 대비 0.18% 오른 6345만원을 기록했다.…",
+          "source": "테크M",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=158306",
+          "publishedAt": "2026-12-14T09:37:30+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "블록미디어"
+          ]
+        },
+        {
+          "title": "두나무·서울대병원, 가상자산 기부 활성화 협약",
+          "summary": "업비트 운영사 두나무가 서울대학교병원과 '디지털자산(가상자산)을 통한 기부문화 활성화 업무협약(MOU)'을 체결했다고 14일 밝혔다.…",
+          "source": "머니투데이",
+          "link": "https://www.mt.co.kr/stock/2026/12/14/2026121408413549519",
+          "publishedAt": "2026-12-14T01:04:22+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "아시아경제"
+          ]
+        },
+        {
           "title": "가상자산 수탁업체 KDAC, 장외거래 중개 나선다",
           "summary": "가상자산 수탁업체인 한국디지털자산수탁(KDAC)이 기존 가상자산 보관·관리 업무를 넘어 장외거래 중개에 나선다...",
           "source": "연합뉴스",
@@ -237,26 +259,6 @@
           "otherSources": [
             "SBS"
           ]
-        },
-        {
-          "title": "\"비트코인 3만달러 초반 하락도 가능\"",
-          "summary": "비트코인 가격이 과거 패턴을 고려할 경우 3만 달러 초반까지 하락할 수 있다는 진단이 나왔다.",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261212024900009",
-          "publishedAt": "2026-12-12T01:30:19+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "조선일보"
-          ]
-        },
-        {
-          "title": "‘양자 공포’에 휘청인 비트코인…내 지갑은 안전할까",
-          "summary": "국내외 디지털자산 시장의 흐름과 주요 이슈, 그 속에 담긴 이야기(談)를 전합니다.이달 초까지 8000만원대를 지키던 비트코인이 5일 장중 5695만원까지 곤두박질쳤습니다.…",
-          "source": "블로터",
-          "link": "https://www.bloter.net/news/articleView.html?idxno=681212",
-          "publishedAt": "2026-12-13T11:30:00+00:00",
-          "sourceCount": 1,
-          "otherSources": []
         }
       ]
     },
@@ -265,11 +267,23 @@
       "name": "문화·스포츠",
       "items": [
         {
-          "title": "‘가짜 번역가’ 논란 글항아리 대표 “AI 번역, 뼈아픈 오만···책 저자 재출간 허락”",
-          "summary": "인공지능(AI)을 활용해 번역한 사실을 은폐하고 가상의 인간 번역자를 내세워 논란이 된 출판사 글항아리 이은혜 대표가 13일 해당 도서 저자가 재출간을 허락해 다시 번역 중이라고 밝혔다.이 대표는 이날 페이스북 계정에 올린 글에서 “콜린 우다드의 책 은 저자가 재출간을 허락해 번역가가 현재 번역을 진행 중”이라고 전했다.<분···",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612131438001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
-          "publishedAt": "2026-12-13T05:38:00+00:00",
+          "title": "이강인 골대 불운…아틀레티코, 발렌시아와 2-2 비겨 4경기 무승",
+          "summary": "축구 국가대표 공격수 이강인이 뛰는 스페인 프로축구 아틀레티코 마드리드가 공식전 4경기 연속 무승의 늪에 빠졌...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261214000200007",
+          "publishedAt": "2026-12-13T15:10:34+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "동아일보",
+            "조선일보"
+          ]
+        },
+        {
+          "title": "배우 하정우-차정원, 비공개 결혼…“과분한 사랑, 깊은 감사의 마음”",
+          "summary": "배우 하정우(48·본명 김성훈)와 차정원(37·본명 차미영)이 13일 결혼식을 올린 가운데 소속사를 통해 감사 인사를 전했다.하정우 소속사 워크하우스컴퍼니와 차정원 소속사 사람엔터테인먼트 측은 이날 “오랜 인연을 함께 해온 하정우 배우와 차정원 배우가 오늘 서로를 반려자로 맞이해 평생을 함께하게 됐다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Culture/article/all/20261213/135192353/1",
+          "publishedAt": "2026-12-13T12:00:00+00:00",
           "sourceCount": 3,
           "otherSources": [
             "연합뉴스",
@@ -277,26 +291,14 @@
           ]
         },
         {
-          "title": "KIA 김도영, 연봉 8억원 계약…이정후 넘어 6년 차 최고액",
-          "summary": "프로야구 KIA 타이거즈 내야수 김도영이 KBO리그 역대 6년 차 최고 연봉에 사인했다.",
+          "title": "프로야구 kt, 내야수 김상수와 '2＋1년 최대 18억원' FA 계약",
+          "summary": "프로야구 kt wiz가 베테랑 내야수 김상수(36)와 최소한 2년 더 동행한다.",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261213032900007",
-          "publishedAt": "2026-12-13T05:35:24+00:00",
-          "sourceCount": 3,
-          "otherSources": [
-            "조선일보",
-            "한겨레"
-          ]
-        },
-        {
-          "title": "‘힙불교’ 열풍도 도로아미타불···불교 신자 20년 만에 반토막, 10명 중 7명 50세 이상",
-          "summary": "2024년 불교박람회 중 출가상담 부스에 긴 줄이 이어져있다.…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612131453001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
-          "publishedAt": "2026-12-13T05:53:00+00:00",
+          "link": "https://www.yna.co.kr/view/AKR20261214057800007",
+          "publishedAt": "2026-12-14T01:20:41+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "연합뉴스"
+            "한겨레"
           ]
         }
       ]
@@ -306,186 +308,186 @@
     {
       "id": "politics",
       "name": "정치",
-      "phrase": "G20 참석차 미국으로 출국",
-      "sentence": "이재명 대통령은 13일 미국 마이애미에서 열리는 주요 20개국(G20) 정상회의 참석차 서울공항을 통해...",
+      "phrase": "한준호 행안장관 후보 청문보고서 여당 주도 채택",
+      "sentence": "국회 행정안전위원회가 조금 전 한준호 행안부 장관 후보자에 대한 청문보고서를 채택했습니다.국회 행안위는 오늘 오전 전체회의를 열고 한 후보자에 …",
       "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20261213027800001"
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891419"
     },
     {
       "id": "world",
       "name": "국제정세",
-      "phrase": "美 G20 정상회의에 화상으로 참석",
-      "sentence": "블라디미르 푸틴 러시아 대통령이 오는 14일(현지시간)부터 이틀간 미국에서 열리는 주요 20개국(G20) 정상...",
-      "articleCount": 220,
-      "link": "https://www.yna.co.kr/view/AKR20261213021951009"
+      "phrase": "트럼프 이재명 대통령 만날 것",
+      "sentence": "도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의를 앞두고 이재명 대통령과 만날 예정이라고 밝혔...",
+      "articleCount": 250,
+      "link": "https://www.yna.co.kr/view/AKR20261214003351071"
     },
     {
       "id": "ai",
       "name": "AI·인공지능",
-      "phrase": "국내 AI반도체 설계기업 리벨리온에 지분 투자",
-      "sentence": "삼성전자가 국내 인공지능(AI) 반도체 설계 기업 리벨리온에 지분 투자를 검토하는 것으로 알려졌다.",
-      "articleCount": 201,
-      "link": "https://www.yna.co.kr/view/AKR20261213032100003"
-    },
-    {
-      "id": "sports",
-      "name": "스포츠",
-      "phrase": "이정후 넘어 6년 차 최고액",
-      "sentence": "프로야구 KIA 타이거즈 내야수 김도영이 KBO리그 역대 6년 차 최고 연봉에 사인했다.",
-      "articleCount": 180,
-      "link": "https://www.yna.co.kr/view/AKR20261213032900007"
+      "phrase": "LG전자 피지컬 AI 기술",
+      "sentence": "LG전자가 글로벌 전문 기관으로부터 피지컬 인공지능(AI) 안전 인증을 획득했다.",
+      "articleCount": 235,
+      "link": "https://www.yna.co.kr/view/AKR20261214035000003"
     },
     {
       "id": "education",
       "name": "교육",
-      "phrase": "대법원장 탄핵에 TK대학가 잇단 반발",
-      "sentence": "조희대 대법원장 탄핵 추진을 두고 전국 대학가 시국선언이 이어지는 상황에서 영남대 총학생회가 대구...",
-      "articleCount": 145,
-      "link": "https://www.yna.co.kr/view/AKR20261213030751053"
+      "phrase": "유승민 딸 교수채용 청탁 자체가 없었다",
+      "sentence": "국민의힘 유승민 전 의원은 14일 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정...",
+      "articleCount": 206,
+      "link": "https://www.yna.co.kr/view/AKR20261214022800001"
     },
     {
-      "id": "semiconductor",
-      "name": "반도체",
-      "phrase": "GSA 어워즈 아태 부문 2년 연속 수상",
-      "sentence": "SK하이닉스가 세계반도체연맹(GSA)이 선정하는 우수 아시아태평양 반도체 기업상을 2년 연속 받았다.",
-      "articleCount": 94,
-      "link": "https://www.yna.co.kr/view/AKR20261213011400003"
+      "id": "sports",
+      "name": "스포츠",
+      "phrase": "피츠패트릭-워드 우승",
+      "sentence": "김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 공동 주관하는 혼성 골프대회 ...",
+      "articleCount": 171,
+      "link": "https://www.yna.co.kr/view/AKR20261214009500007"
+    },
+    {
+      "id": "trade",
+      "name": "수출·관세",
+      "phrase": "美무역대표 바이든 정부",
+      "sentence": "제이미슨 그리어 미국 무역대표부(USTR) 대표는 13일(현지시간) 조 바이든 전 행정부의 대중국 반도체 ...",
+      "articleCount": 111,
+      "link": "https://www.yna.co.kr/view/AKR20261214000700071"
+    },
+    {
+      "id": "stock",
+      "name": "증시",
+      "phrase": "李대통령 한국 주식 너무 싸다",
+      "sentence": "연합뉴스 주요 20개국(G20) 정상회의 참석차 미국 마이애미를 방문 중인 이재명 대통령이 한국 주식시장이 지나치게 저평가 되고 있다며 글로벌 투자자들을 향해 국…",
+      "articleCount": 107,
+      "link": "https://www.kmib.co.kr/article/20261214500076"
     },
     {
       "id": "realestate",
       "name": "부동산",
       "phrase": "부동산이 격차 키웠다",
       "sentence": "우리나라 순자산 상위 20%(5분위) 가구가 전체 가구 순자산의 65.5%를 차지하고 있는 것으로 나타났다.…",
-      "articleCount": 93,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261214008001"
-    },
-    {
-      "id": "stock",
-      "name": "증시",
-      "phrase": "삼전닉스 시총 비중",
-      "sentence": "최근 삼성전자[005930]와 SK하이닉스[000660]의 주가가 급락하면서 두 종목의 코스피 내 시가총액 비...",
-      "articleCount": 80,
-      "link": "https://www.yna.co.kr/view/AKR20261212023700008"
-    },
-    {
-      "id": "industry",
-      "name": "산업·기업",
-      "phrase": "인도 진출 30년만에 첫 연간 판매 90만대",
-      "sentence": "현대차와 기아가 인도 진출 30년 만에 처음으로 연간 판매 90만대를 돌파하며 역대 최다 판매 기록을 세웠다....",
-      "articleCount": 72,
-      "link": "https://www.yna.co.kr/view/AKR20261211175400003"
-    },
-    {
-      "id": "trade",
-      "name": "수출·관세",
-      "phrase": "교역 95% 이상 관세 인하·철폐",
-      "sentence": "캐나다와 인도가 양국 교역의 95% 이상에 대한 관세를 인하·철폐하는 무역협정의 포괄적 협상을 마무리했다.",
-      "articleCount": 66,
-      "link": "https://www.yna.co.kr/view/AKR20261213010600072"
-    },
-    {
-      "id": "health",
-      "name": "건강·의료",
-      "phrase": "24일부터 병원 간 MRI 촬영 이력",
-      "sentence": "오는 24일부터 환자가 의료기관에서 자기공명영상(MRI) 촬영을 할 경우 촬영여부 등이 전산시스템에 등록돼 다른 의료기관에서도 확인을 할 수 있게 된다.오는 24…",
-      "articleCount": 59,
-      "link": "https://www.khan.co.kr/article/202612131022001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+      "articleCount": 106,
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261214008003"
     },
     {
       "id": "entertain",
       "name": "연예·문화",
-      "phrase": "기생충 보다 더 깊은 감동 ···이창동의",
-      "sentence": "이 영국 BBC의 ‘2026년 최고의 영화 26편’에 뽑혔다.…",
-      "articleCount": 57,
-      "link": "https://www.khan.co.kr/article/202612121555001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
+      "phrase": "배우 하정우·차정원 비공개 결혼식",
+      "sentence": "배우 하정우(본명 김성훈·48· 사진 왼쪽 )와 차정원(본명 차미영·37)이 부부의 연을 맺었다.",
+      "articleCount": 93,
+      "link": "https://www.kmib.co.kr/article/20261213501316"
+    },
+    {
+      "id": "semiconductor",
+      "name": "반도체",
+      "phrase": "내년 에이전틱 AI 로 DX 적자 돌파 모색",
+      "sentence": "서울 서초구 삼성전자 사옥에서 지난 5월 26일 삼성그룹 깃발이 바람에 펄럭이고 있다.",
+      "articleCount": 90,
+      "link": "https://www.kmib.co.kr/article/20261213501450"
+    },
+    {
+      "id": "health",
+      "name": "건강·의료",
+      "phrase": "모교에 둔기 들고 침입한 20대男 석방",
+      "sentence": "서울 양천구의 한 고등학교에 둔기를 들고 침입한 20대 남성이 석방됐다.…",
+      "articleCount": 89,
+      "link": "https://www.donga.com/news/Society/article/all/20261214/135193773/1"
+    },
+    {
+      "id": "industry",
+      "name": "산업·기업",
+      "phrase": "통합 대한항공 출범에 인천공항 터미널",
+      "sentence": "인천국제공항공사는 오는 17일 통합 대한항공 출범에 따라 체크인카운터 운영체계를 개편하고 안내시설을 재정비한다...",
+      "articleCount": 88,
+      "link": "https://www.yna.co.kr/view/AKR20261214039500065"
     },
     {
       "id": "oil",
       "name": "유가·에너지",
-      "phrase": "취약 계층 겨울나기 지원",
-      "sentence": "우리은행은 지난 11일 서민금융진흥원, 금융감독원 등 11개 금융기관과 함께 에너지 취약 계층을 지원하는 사회공헌 캠페인 ‘사랑의 온기나눔’에 참여했다고 밝혔다.…",
-      "articleCount": 53,
-      "link": "https://www.chosun.com/economy/stock-finance/2026/12/13/MIZWEMBVMI3DGZLBGQZDGNRVMU/"
-    },
-    {
-      "id": "price",
-      "name": "물가·고용",
-      "phrase": "국가보훈부 / 고용노동부",
-      "sentence": "국가보훈부 ◇과장급 전보 △보훈의료재활과장 조위융 △경기남부보훈지청장 이삼진 ■고용노동부 ◇과장급 전보 △국제협력담당관 신호철 △임금근로시간정책과장 구현경 △노동…",
-      "articleCount": 40,
-      "link": "https://www.mk.co.kr/news/society/12232967"
-    },
-    {
-      "id": "science",
-      "name": "우주·과학",
-      "phrase": "KAI 지분 1.4%p 축소",
-      "sentence": "미국 자산운용사 피델리티매니지먼트앤드리서치컴퍼니가 한국항공우주산업(KAI) 주식을 130만주 넘게 팔아 지분율을 1%p 이상 낮췄다.…",
-      "articleCount": 32,
-      "link": "https://www.bloter.net/news/articleView.html?idxno=681153"
-    },
-    {
-      "id": "climate",
-      "name": "환경·기후",
-      "phrase": "공연 한 번에 166억 수익",
-      "sentence": "그룹 방탄소년단(BTS)이 새 월드투어 '아리랑'(ARIRANG)으로 미국 빌보드에 이어 공연 전문지 폴스타의...",
-      "articleCount": 30,
-      "link": "https://www.yna.co.kr/view/AKR20261212038400005"
+      "phrase": "에너지난 이란 최대 쇼핑몰 가스 끊겼다",
+      "sentence": "겨울철 에너지난이 심화하는 이란에서 국내 최대 쇼핑몰에 대한 가스 공급이 중단됐다는 보도가 13일(현지시...",
+      "articleCount": 65,
+      "link": "https://www.yna.co.kr/view/AKR20261213047400108"
     },
     {
       "id": "retail",
       "name": "유통·소비",
-      "phrase": "평택 핵심 입지에 위치⋯ 직주근접성 뛰어나",
-      "sentence": "㈜한화 건설부문 제공 ㈜한화 건설부문은 경기도 평택시 세교동 725번지 일원 대단지 아파트 ‘한화포레나 지제역’ 잔여세대에 한해 선착순 분양에 돌입한다.…",
-      "articleCount": 29,
-      "link": "https://www.kmib.co.kr/article/20261213501270"
+      "phrase": "신선강화형 매장 연매출 1조원 넘어",
+      "sentence": "GS리테일이 운영하는 편의점 GS25는 '신선강화형 매장'의 올해 연간 매출이 1조원을 돌파했다고 14일 밝혔...",
+      "articleCount": 54,
+      "link": "https://www.yna.co.kr/view/AKR20261214020300030"
     },
     {
-      "id": "telecom",
-      "name": "통신",
-      "phrase": "SKT 초개인화 AI 추천 기술",
-      "sentence": "SK텔레콤[017670]이 고객의 서비스 이용 이력이 부족한 상황에서도 개인의 취향을 파악해 맞춤형 상품을 추...",
-      "articleCount": 25,
-      "link": "https://www.yna.co.kr/view/AKR20261213014800017"
+      "id": "price",
+      "name": "물가·고용",
+      "phrase": "정년 늘리면 근로자·은퇴자 후생",
+      "sentence": "정년을 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고 정부의 재정 부담도 줄어든다는 분석이 나왔다.…",
+      "articleCount": 51,
+      "link": "https://view.asiae.co.kr/article/2026121409132530672"
     },
     {
-      "id": "crypto",
-      "name": "가상자산",
-      "phrase": "가상자산 수탁업체 KDAC",
-      "sentence": "가상자산 수탁업체인 한국디지털자산수탁(KDAC)이 기존 가상자산 보관·관리 업무를 넘어 장외거래 중개에 나선다...",
-      "articleCount": 24,
-      "link": "https://www.yna.co.kr/view/AKR20261212045700002"
+      "id": "science",
+      "name": "우주·과학",
+      "phrase": "세계 3대 AI 학회 뉴립스 서 논문 8편 채택",
+      "sentence": "팀네이버는 세계 최고 권위의 인공지능(AI) 학회 '뉴립스 2026'에서 대규모 언어모델(LLM)과 AI 안전...",
+      "articleCount": 47,
+      "link": "https://www.yna.co.kr/view/AKR20261214041800017"
     },
     {
       "id": "rate",
       "name": "금리",
-      "phrase": "하지만 GDP 증가 80%가 반도체",
-      "sentence": "우리나라 명목 국내총생산(GDP) 대비 가계부채 비율이 3분기 말 80.4%로 하락해 정부의 2030년 목표 수준에 도달한 것으로 나타났다.…",
-      "articleCount": 21,
-      "link": "https://www.chosun.com/economy/stock-finance/2026/12/13/MM4TMNJUGQ3WCZBUGE3WEMLEMM/"
+      "phrase": "정년 65세로 늘리면 근로자·은퇴자 모두 이득",
+      "sentence": "연합뉴스은퇴 대비 저축 부담 줄어 소비 여력 증가세수 감소 폭 줄며 정부 재정부담도 줄어법정 정년을 현행 60세에서 65세로 연장하면 근로자와 은퇴자 모두 소비…",
+      "articleCount": 42,
+      "link": "https://www.khan.co.kr/article/202612140730001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+    },
+    {
+      "id": "crypto",
+      "name": "가상자산",
+      "phrase": "가상자산 기부 활성화 협약",
+      "sentence": "업비트 운영사 두나무가 서울대학교병원과 '디지털자산(가상자산)을 통한 기부문화 활성화 업무협약(MOU)'을 체결했다고 14일 밝혔다.…",
+      "articleCount": 38,
+      "link": "https://www.mt.co.kr/stock/2026/12/14/2026121408413549519"
+    },
+    {
+      "id": "climate",
+      "name": "환경·기후",
+      "phrase": "日 국립경기장 사상 첫 7회 콘서트",
+      "sentence": "그룹 방탄소년단(BTS)이 월드투어 '아리랑'(ARIRANG)의 마지막 일정으로 일본 대형 공연장인 도쿄 MU...",
+      "articleCount": 30,
+      "link": "https://www.yna.co.kr/view/AKR20261214015000005"
     },
     {
       "id": "game",
       "name": "게임",
-      "phrase": "신입사원에서 IT·게임 CEO 오른 80년대생",
-      "sentence": "신입사원에서 IT·게임 CEO 오른 80년대생…‘세대교체’ 확산될까",
-      "articleCount": 21,
-      "link": "https://www.hani.co.kr/arti/economy/it/1291806.html"
+      "phrase": "아이즈엔터 챗봇 게임 15종 글로벌 배급",
+      "sentence": "카카오게임즈[293490]는 아이즈엔터테인먼트와 챗봇 게임 15종에 대한 글로벌 공동 사업 계약을 체결했다고 ...",
+      "articleCount": 27,
+      "link": "https://www.yna.co.kr/view/AKR20261214055600017"
     },
     {
       "id": "labor",
       "name": "노동",
-      "phrase": "무단결근 노조원 징계 취소 간부 징계 뭉갰다",
-      "sentence": "서울시 산하 서울교통공사가 무단결근으로 파면·해임된 노동조합 간부들의 징계를 직권으로 취소한 인사·경영 간부들을 징계하라는 감사기관의 요구를 이행하지 않은 것으로…",
-      "articleCount": 20,
-      "link": "https://www.kmib.co.kr/article/20261213501308"
+      "phrase": "정년 65세로 늘리면 근로자·은퇴자 모두 이득",
+      "sentence": "법정 정년을 현행 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고 정부의 재정 부담도 줄어...",
+      "articleCount": 25,
+      "link": "https://www.yna.co.kr/view/AKR20261212049900002"
+    },
+    {
+      "id": "telecom",
+      "name": "통신",
+      "phrase": "포켓몬 테마 키즈폰 15일 출시",
+      "sentence": "SK텔레콤[017670]은 오는 15일 어린이용 스마트폰 'ZEM(잼)폰 포켓몬 파이리 에디션'을 출시한다고 ...",
+      "articleCount": 21,
+      "link": "https://www.yna.co.kr/view/AKR20261214037700017"
     },
     {
       "id": "fx",
       "name": "환율",
-      "phrase": "글로벌 AI 학회서 초개인화 AI 추천 기술",
-      "sentence": "SK텔레콤(SKT)이 초개인화 인공지능(AI) 추천 기술에 관한 연구 성과를 세계적 권위의 AI 학회에서 잇따라 인정받으며 AI 기술 경쟁력을 입증했다.특히 세계…",
-      "articleCount": 9,
-      "link": "https://www.bloter.net/news/articleView.html?idxno=681220"
+      "phrase": "이자이익 48조 넘긴 국내 은행",
+      "sentence": "은행권이 올해 1~3분기 50조원에 육박하는 이자이익을 거둬들였다.",
+      "articleCount": 11,
+      "link": "https://www.kmib.co.kr/article/20261213501551"
     }
   ],
   "topicCatalog": [
