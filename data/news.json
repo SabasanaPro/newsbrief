@@ -1,47 +1,48 @@
 {
-  "generatedAt": "2026-12-14T11:10:31+09:00",
+  "generatedAt": "2026-12-14T19:12:19+09:00",
   "categories": [
     {
       "id": "politics",
       "name": "정치",
       "items": [
         {
-          "title": "한미 국방장관 회담, 15일 워싱턴서 개최…전작권 전환 집중 논의",
-          "summary": "강신철 국방부 장관이 한미 국방장관 회담을 위해 14일부터 18일까지 미국을 방문한다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Inter/article/all/20261214/135194412/1",
-          "publishedAt": "2026-12-14T01:31:24+00:00",
-          "sourceCount": 5,
-          "otherSources": [
-            "SBS",
-            "연합뉴스",
-            "조선일보",
-            "한겨레"
-          ]
-        },
-        {
-          "title": "이 대통령 지지율 33.2%, 취임 후 최저…‘한준호 청문회 다음날’ 일간집계 20%대 첫 기록도",
-          "summary": "연합뉴스이재명 대통령의 국정 지지율이 3주 연속 하락해 취임 후 최저를 기록했다는 여론조사 결과가 14일 나왔다.리얼미터가 아시아경제 의뢰로 7~11일 전국 만 18세 이상 2515···…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612140930001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-          "publishedAt": "2026-12-14T00:30:00+00:00",
-          "sourceCount": 5,
-          "otherSources": [
-            "SBS",
-            "연합뉴스",
-            "조선일보",
-            "한겨레"
-          ]
-        },
-        {
-          "title": "문체위, 강유정 장관후보자 청문보고서 與주도 채택…국힘 퇴장",
-          "summary": "국회 문화체육관광위원회는 14일 전체회의를 열어 강유정 문화체육관광부 후보자의 인사청문경과보고서를 더불어민주당...",
+          "title": "李대통령, 순방중 한준호 행안장관·강유정 문체장관 임명 재가",
+          "summary": "주요 20개국(G20) 정상회의 참석차 미국을 방문 중인 이재명 대통령은 14일(현지시간) 한준호 ...",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261214061851001",
-          "publishedAt": "2026-12-14T01:45:03+00:00",
-          "sourceCount": 4,
+          "link": "https://www.yna.co.kr/view/AKR20261214107351001",
+          "publishedAt": "2026-12-14T05:54:19+00:00",
+          "sourceCount": 5,
           "otherSources": [
             "SBS",
+            "경향신문",
+            "동아일보",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "한준호 청문보고서 민주당 주도 채택…국민의힘 퇴장",
+          "summary": "오늘 오전 국회에서 한준호 행정안전부 장관 후보자의 인사청문 경과 보고서가 채택됐습니다.…",
+          "source": "SBS",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891722",
+          "publishedAt": "2026-12-14T05:00:00+00:00",
+          "sourceCount": 5,
+          "otherSources": [
+            "동아일보",
+            "연합뉴스",
+            "조선일보",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "국힘 외통위원, 홍익표 청문회 보이콧…“한준호 임명 철회하라”",
+          "summary": "국민의힘 소속 국회 외교통일위원들이 14일 홍익표 통일부 장관 후보자 인사청문회 일정을 전면 보이콧하겠다고 밝혔다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20261214/135197701/2",
+          "publishedAt": "2026-12-14T07:48:00+00:00",
+          "sourceCount": 5,
+          "otherSources": [
+            "SBS",
+            "연합뉴스",
             "조선일보",
             "한겨레"
           ]
@@ -53,41 +54,47 @@
       "name": "경제",
       "items": [
         {
-          "title": "LG전자, 로봇 ‘피지컬 AI 안전’ 인증 획득",
-          "summary": "LG전자가 산업용 로봇에 적용하는 피지컬 인공지능(AI) 기술의 안전 인증을 획득했다. 로봇이 주변 환경을 인식하고 스스로 동작을 결정하는 AI 기술의 안전성을 글로벌 인증기관으로부터 인정받았다.…",
+          "title": "한국은행, 13년 만에 실물 金 350㎏ 매입",
+          "summary": "한국은행은 14일 국내서 생산된 실물 금(金) 350㎏을 매입했다고 밝혔다.…",
           "source": "조선일보",
-          "link": "https://www.chosun.com/economy/tech_it/2026/12/14/MZRDGYLBGU2GKZRXMIYTMNZXGA/",
-          "publishedAt": "2026-12-14T01:20:16+00:00",
-          "sourceCount": 4,
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/14/MYYDQNRUGVRWMYTFMRSDAMBRGM/",
+          "publishedAt": "2026-12-14T09:00:00+00:00",
+          "sourceCount": 7,
           "otherSources": [
-            "동아일보",
+            "SBS",
+            "매일경제",
             "머니투데이",
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "\"정년 늘리면 근로자·은퇴자 후생, 정부 재정건정성 모두 개선\"",
-          "summary": "정년을 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고 정부의 재정 부담도 줄어든다는 분석이 나왔다.…",
-          "source": "아시아경제",
-          "link": "https://view.asiae.co.kr/article/2026121409132530672",
-          "publishedAt": "2026-12-14T01:30:00+00:00",
-          "sourceCount": 4,
-          "otherSources": [
-            "경향신문",
+            "아시아경제",
             "연합뉴스",
             "한겨레"
           ]
         },
         {
-          "title": "서울 아파트 거래 4건 중 1건은 6억~9억 원대… 노원 절반 육박",
-          "summary": "지난달 서울에서 팔린 아파트 4채 중 1채 이상은 6억 원~ 9억 원 가격대인 것으로 집계됐다. 가격 변동도 중저가 구간은 크게 올랐지만 20억 원 이상 고가 구간 거래는 줄어들면 대조를 이뤘다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/economy/real_estate/2026/12/14/GYZTANBVGNSTSMLEMIZGEZRRMY/",
-          "publishedAt": "2026-12-14T01:13:11+00:00",
-          "sourceCount": 3,
+          "title": "우리은행, 내일부터 신용대출 한도 1억→1000만원…총량관리 강화",
+          "summary": "우리은행이 신규 개인신용대출 한도를 연말까지 1000만원으로 축소한다. 최대 1억원이던 한도를 10분의 1로 줄이는 것이다.…",
+          "source": "머니투데이",
+          "link": "https://www.mt.co.kr/finance/2026/12/14/2026121417460435438",
+          "publishedAt": "2026-12-14T09:00:03+00:00",
+          "sourceCount": 5,
+          "otherSources": [
+            "동아일보",
+            "아시아경제",
+            "연합뉴스",
+            "조선일보"
+          ]
+        },
+        {
+          "title": "LH 사장 \"더 빚내서 집살 상황 아냐…대출규제 유지 필요\"",
+          "summary": "이성훈 한국토지주택공사(LH) 사장은 수도권 일부 지역의 집값 상승세가 지속되고 있는 만큼 대출 규제 기조...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261214128600003",
+          "publishedAt": "2026-12-14T07:00:00+00:00",
+          "sourceCount": 5,
           "otherSources": [
             "SBS",
-            "연합뉴스"
+            "동아일보",
+            "조선일보",
+            "한겨레"
           ]
         }
       ]
@@ -97,42 +104,48 @@
       "name": "사회",
       "items": [
         {
-          "title": "제주공항 군용기 무단 촬영…중국인 모자 체포",
-          "summary": "제주공항에서 공군 군용기 등을 무단으로 촬영한 혐의를 받는 중국인 2명이 경찰에 붙잡혔습니다. 이들은 제주에 무비자로 입국한 50대 여성과 10…",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890940",
-          "publishedAt": "2026-12-13T21:41:00+00:00",
-          "sourceCount": 5,
+          "title": "헌재, ‘조희대 탄핵심판’ 본격 심리 돌입⋯ 29일 첫 변론기일",
+          "summary": "헌재는 이날 첫 정식 재판관회의를 열고 조희대 대법원장 탄핵심판 사건의 본격적인 심리에 착수했다.…",
+          "source": "국민일보",
+          "link": "https://www.kmib.co.kr/article/20261214501733",
+          "publishedAt": "2026-12-15T09:56:24+00:00",
+          "sourceCount": 8,
           "otherSources": [
+            "SBS",
             "경향신문",
             "노컷뉴스",
             "매일경제",
-            "서울신문"
+            "서울신문",
+            "조선일보"
           ]
         },
         {
-          "title": "모교에 둔기 들고 침입한 20대男 석방…입원조치 추진",
-          "summary": "서울 양천구의 한 고등학교에 둔기를 들고 침입한 20대 남성이 석방됐다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Society/article/all/20261214/135193773/1",
-          "publishedAt": "2026-12-14T00:31:56+00:00",
-          "sourceCount": 4,
+          "title": "1호선 의정부~창동역 양방향 운행 정지···방학역 부근 사다리차 전도",
+          "summary": "코레일 “다른 교통수단 이용해달라”이삿짐 사다리차 넘어진 탓···인명피해는 없어수도권 지하철 1호선 방학역과 창동역 사이에서 고가사다리차가 넘어져 14일 의정부역~창동역 양방향 열차 운행이 중단됐다.한국철도공사(코레일)는 이날 오후 5시32분 재난안전문자를 통해 “경원선 창동역~방학역 사이에서 사다리차가 전도돼 창동역~의정부역 구간의 전동열차 운행을 중단했···",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202612141739001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "publishedAt": "2026-12-14T08:39:00+00:00",
+          "sourceCount": 6,
           "otherSources": [
-            "SBS",
+            "노컷뉴스",
+            "동아일보",
+            "매일경제",
             "연합뉴스",
-            "한겨레"
+            "조선일보"
           ]
         },
         {
-          "title": "조희대 탄핵심판 대리인에 이종석 전 헌재소장...‘경북고 선후배’ 사이",
-          "summary": "국민일보 속보 [속보] 조희대 탄핵심판 대리인에 이종석 전 헌재소장...‘경북고 선후배’ 사이",
-          "source": "국민일보",
-          "link": "https://www.kmib.co.kr/article/20261214500313",
-          "publishedAt": "2026-12-14T02:05:30+00:00",
-          "sourceCount": 3,
+          "title": "함께 술마신 직장 동료 차도로 밀어 살해한 50대 구속",
+          "summary": "술자리를 함께한 직장 동료를 차도로 밀어 차에 치여 숨지게 한 혐의를 받는 50대 남성이 구속됐다. 광주 서부경찰서는 살인 혐의로 A씨를 구속했다고 14일 밝혔다.…",
+          "source": "서울신문",
+          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261214500288",
+          "publishedAt": "2026-12-14T10:01:19+00:00",
+          "sourceCount": 5,
           "otherSources": [
-            "경향신문",
-            "매일경제"
+            "국민일보",
+            "동아일보",
+            "연합뉴스",
+            "오마이뉴스"
           ]
         }
       ]
@@ -142,43 +155,41 @@
       "name": "국제",
       "items": [
         {
-          "title": "레오 14세 교황, 추기경 7명 첫 지명…한국인은 빠졌다",
-          "summary": "레오 14세 교황이 즉위 후 처음으로 새 추기경 7명을 지명했다. 미국과 유럽, 아프리카 출신 성직자들이 명단에 이름을 올렸지만 한국인은 포함되지 않았다. 이에 따라 국내 교구에 ..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/world/12233218",
-          "publishedAt": "2026-12-13T13:37:56+00:00",
-          "sourceCount": 5,
-          "otherSources": [
-            "SBS",
-            "경향신문",
-            "연합뉴스",
-            "조선일보"
-          ]
-        },
-        {
-          "title": "트럼프 “이재명 대통령 만날 것...우리는 좋은 관계”",
-          "summary": "도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의를 앞두고 이재명 대통령과 만나겠다는 뜻을 밝혔다. 트럼프 대통령은 12일(현지시간) 백악관에서 플로리다로 출발하기 전 ..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/politics/12233232",
-          "publishedAt": "2026-12-13T21:12:22+00:00",
+          "title": "트럼프, 이스라엘 새 총리와 마러라고 회동… 對이란 공습 분수령",
+          "summary": "도널드 트럼프 미국 대통령이 가디 아이젠코트 신임 이스라엘 총리를 이달 하순 플로리다주 마러라고 자택으로 불러 첫 회담을 연다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/international/international_general/2026/12/14/GRSWCNBVGQ3TANLCMRRGENBUGQ/",
+          "publishedAt": "2026-12-13T22:36:04+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
-            "동아일보",
+            "연합뉴스",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "中 간쑤성 5.8 지진에 최소 39명 사망…폭설에 고립자 구조 난항",
+          "summary": "방미 시진핑 “인명 피해 최소화”14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 최소 39명이 사망했다. 중국 중국 지진대망은 이날 오전 5시 13분(현지시간) 간..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/world/12233951",
+          "publishedAt": "2026-12-14T08:54:24+00:00",
+          "sourceCount": 4,
+          "otherSources": [
+            "SBS",
+            "경향신문",
             "연합뉴스"
           ]
         },
         {
-          "title": "푸틴 “신형 ICBM 사르마트 실전 배치…유럽과 전쟁시 격퇴 준비 돼 있다”",
-          "summary": "타스통신블라디미르 푸틴 러시아 대통령이 신형 대륙간탄도미사일(ICBM) ‘사르마트’를 실전 배치했다고 밝혔다.…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202612132226001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
-          "publishedAt": "2026-12-13T13:26:00+00:00",
-          "sourceCount": 4,
+          "title": "\"AI 거품 터지면 韓·대만 최대 타격\"",
+          "summary": "인공지능(AI) 분야에 쏠린 막대한 투자가 거품 붕괴로 이어질 경우 한국과 대만이 가장 큰 타격을 받을 것이라는 분석이 나왔다. 블룸버그는 13일(현지시간) 내년 세계 경제가 직면..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/world/12233863",
+          "publishedAt": "2026-12-14T08:28:25+00:00",
+          "sourceCount": 3,
           "otherSources": [
             "SBS",
-            "연합뉴스",
-            "조선일보"
+            "연합뉴스"
           ]
         }
       ]
@@ -188,34 +199,35 @@
       "name": "IT·과학",
       "items": [
         {
-          "title": "SKT, 포켓몬 도감 닮은 키즈폰 ‘파이리 에디션’ 출시",
-          "summary": "[지디넷코리아]SK텔레콤이 포켓몬 도감 테마를 입힌 어린이용 스마트폰 ‘ZEM폰 포켓몬 파이리 에디션’을 15일 출시한다.…",
+          "title": "SKT는 전화, KT는 TV, 카카오는 카톡…'모두의 AI' 시대 열린다",
+          "summary": "SK텔레콤과 KT, 카카오가 대국민 인공지능(AI) 서비스 '모두의 AI'를 공개했다. SK텔레콤은 전화와 문자를 활용한 AI 서비스로 접근성을 높였다.…",
+          "source": "아이뉴스24",
+          "link": "https://www.inews24.com/view/2037181",
+          "publishedAt": "2026-12-14T07:35:37+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "연합뉴스",
+            "테크M"
+          ]
+        },
+        {
+          "title": "스마일게이트 퓨처랩, '비버롹스 2026' 현장 프로그램 공개",
+          "summary": "[지디넷코리아]스마일게이트 퓨처랩이 인디게임 축제에 버추얼 아티스트 공연과 인기 게임 지식재산권(IP) 팝업 스토어, 크리에이터 참여 프로그램을 더해 인디게임 문화 접점을 확대한다.스마일게이트 퓨처랩(이사장 권혁빈)은 인디게임 축제 '비버롹스 2026'에서 선보일 현장 무대 및 팝업 프로그램을 14일 공개했다.오는 19일 메인 무대에는 버추얼 보이그룹 미라클(MY:RAKL)이 오른다.…",
           "source": "ZDNet코리아",
-          "link": "https://zdnet.co.kr/view/?no=20261214084857",
-          "publishedAt": "2026-12-13T23:48:57+00:00",
+          "link": "https://zdnet.co.kr/view/?no=20261214165159",
+          "publishedAt": "2026-12-14T08:15:01+00:00",
           "sourceCount": 3,
           "otherSources": [
             "아이뉴스24",
-            "연합뉴스"
+            "테크M"
           ]
         },
         {
-          "title": "11월 반도체 수출도, ICT 수출도 역대 최대",
-          "summary": "역대 최대 실적을 달성했다. 정보통신기술(ICT) 수출 역시 월간 사상 최대치를 찍었다. 반도체는 우리나라 전체 수출의 절반 이상을 차지했다.…",
+          "title": "라인게임즈, 카카오게임즈서 270억원 투자 유치...'창세기전' IP 대작 추진 등 '협업 강화'",
+          "summary": "라인게임즈와 카카오게임즈가 양사간 협력의 범주를 넓히며 PC∙콘솔 게임 신작을 통한 성공적인 글로벌 시장 공략을 위한 협업에 나선다.14일 라인게임즈에 따르면 이사회를 열고 카카오게임즈를 대상으로 약 270억원 규모의 제3자배성 유상증자를 결의했다고 공시했다.…",
           "source": "테크M",
-          "link": "https://www.techm.kr/news/articleView.html?idxno=158305",
-          "publishedAt": "2026-12-14T11:00:00+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "카카오게임즈, 아이즈엔터와 챗봇 게임 15종 글로벌 공동 사업 협력",
-          "summary": "카카오게임즈는 아이즈엔터테인먼트와 챗봇 게임 15종에 대한 글로벌 공동 사업 계약을 체결했다고 14일 밝혔다.아이즈엔터테인먼트는 남궁훈 전 카카오 대표가 지난 2023년 11월 설립한 인공지능(AI) 기반 콘텐츠 기업이다.…",
-          "source": "아이뉴스24",
-          "link": "https://www.inews24.com/view/2036926",
-          "publishedAt": "2026-12-14T01:50:50+00:00",
+          "link": "https://www.techm.kr/news/articleView.html?idxno=158340",
+          "publishedAt": "2026-12-14T17:13:52+00:00",
           "sourceCount": 2,
           "otherSources": [
             "연합뉴스"
@@ -228,37 +240,31 @@
       "name": "가상화폐",
       "items": [
         {
-          "title": "비트코인, 9주 연속 하락 끊고 반등...극단적 공포 속 반등 신호",
-          "summary": "비트코인이 9주 연속 하락세를 마치고 상승세로 전화했다. 14일 코인마켓캡에 따르면 이날 오전 9시30분 기준 비트코인 가격은 전일 동시간 대비 0.18% 오른 6345만원을 기록했다.…",
+          "title": "\"가상자산거래소 지분 20% 제한 초과분 강제매각 근거 없다\"",
+          "summary": "가상자산 거래소 대주주의 지분율을 20%로 제한하는 디지털자산기본법이 도입되더라도 금융당국이 초과 지분의 매각을 강제하기 어려울 수 있다는 법률적 해석이 나왔다.…",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=681341",
+          "publishedAt": "2026-12-14T17:15:57+00:00",
+          "sourceCount": 1,
+          "otherSources": []
+        },
+        {
+          "title": "\"AI에 이더리움 무너지면 재산 90% 증발\"…비탈릭 \"그래도 안 판다\"",
+          "summary": "이더리움 공동창시자 비탈릭 부테린이 인공지능(AI)에 의한 암호체계 붕괴 가능성을 언급하며 이더리움에 대한 강한 신뢰를 드러냈다.…",
           "source": "테크M",
-          "link": "https://www.techm.kr/news/articleView.html?idxno=158306",
-          "publishedAt": "2026-12-14T09:37:30+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "블록미디어"
-          ]
+          "link": "https://www.techm.kr/news/articleView.html?idxno=158313",
+          "publishedAt": "2026-12-14T11:05:28+00:00",
+          "sourceCount": 1,
+          "otherSources": []
         },
         {
-          "title": "두나무·서울대병원, 가상자산 기부 활성화 협약",
-          "summary": "업비트 운영사 두나무가 서울대학교병원과 '디지털자산(가상자산)을 통한 기부문화 활성화 업무협약(MOU)'을 체결했다고 14일 밝혔다.…",
-          "source": "머니투데이",
-          "link": "https://www.mt.co.kr/stock/2026/12/14/2026121408413549519",
-          "publishedAt": "2026-12-14T01:04:22+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "아시아경제"
-          ]
-        },
-        {
-          "title": "가상자산 수탁업체 KDAC, 장외거래 중개 나선다",
-          "summary": "가상자산 수탁업체인 한국디지털자산수탁(KDAC)이 기존 가상자산 보관·관리 업무를 넘어 장외거래 중개에 나선다...",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261212045700002",
-          "publishedAt": "2026-12-13T03:00:04+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "SBS"
-          ]
+          "title": "코스피 1.32% 반등⋯비트코인 4만7000달러대·ETF 2600억원 순유출",
+          "summary": "[블록미디어 양원모 기자] 14일 코스피는 지난주 급락에 따른 저가 매수세가 유입되며 1%대 상승 마감했다.…",
+          "source": "블록미디어",
+          "link": "https://www.blockmedia.co.kr/archives/1178777?utm_source=general&utm_medium=rss",
+          "publishedAt": "2026-12-14T09:48:30+00:00",
+          "sourceCount": 1,
+          "otherSources": []
         }
       ]
     },
@@ -267,38 +273,39 @@
       "name": "문화·스포츠",
       "items": [
         {
-          "title": "이강인 골대 불운…아틀레티코, 발렌시아와 2-2 비겨 4경기 무승",
-          "summary": "축구 국가대표 공격수 이강인이 뛰는 스페인 프로축구 아틀레티코 마드리드가 공식전 4경기 연속 무승의 늪에 빠졌...",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261214000200007",
-          "publishedAt": "2026-12-13T15:10:34+00:00",
+          "title": "손흥민, 10년 연속 한국 빛낸 스포츠 선수 1위…김도영 4위",
+          "summary": "미국 메이저리그사커(MLS)에서 활약 중인 손흥민(LA FC)이 10년 연속 한국을 빛낸 스포츠 선수 1위에 선정됐다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Sports/article/all/20261214/135196975/1",
+          "publishedAt": "2026-12-14T06:55:29+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "동아일보",
+            "연합뉴스",
             "조선일보"
           ]
         },
         {
-          "title": "배우 하정우-차정원, 비공개 결혼…“과분한 사랑, 깊은 감사의 마음”",
-          "summary": "배우 하정우(48·본명 김성훈)와 차정원(37·본명 차미영)이 13일 결혼식을 올린 가운데 소속사를 통해 감사 인사를 전했다.하정우 소속사 워크하우스컴퍼니와 차정원 소속사 사람엔터테인먼트 측은 이날 “오랜 인연을 함께 해온 하정우 배우와 차정원 배우가 오늘 서로를 반려자로 맞이해 평생을 함께하게 됐다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Culture/article/all/20261213/135192353/1",
-          "publishedAt": "2026-12-13T12:00:00+00:00",
+          "title": "김민수 1골 1도움…레인저스, 하이버니언 3-1 꺾고 리그컵 우승",
+          "summary": "'멀티 공격포인트'를 달성한 차세대 축구 국가대표 공격 자원인 김민수(20)가 스코틀랜드 프로축구 레인저스 입...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20261214023400007",
+          "publishedAt": "2026-12-13T23:36:44+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "연합뉴스",
+            "동아일보",
             "한겨레"
           ]
         },
         {
-          "title": "프로야구 kt, 내야수 김상수와 '2＋1년 최대 18억원' FA 계약",
-          "summary": "프로야구 kt wiz가 베테랑 내야수 김상수(36)와 최소한 2년 더 동행한다.",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261214057800007",
-          "publishedAt": "2026-12-14T01:20:41+00:00",
-          "sourceCount": 2,
+          "title": "김주형-유해란, PGA·LPGA 혼성 대회 8위…우승은 피츠패트릭-워드",
+          "summary": "한국 남녀 골프 간판 김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 공동 주관하는 혼성 이벤트 대회를 최종 순위 공동 8위로 마무리했다.김주형-유해란은 14일(한국 시간) 미국 플로리다주 네이플스의 티뷰론 골프클럽(파72)에서 열린 그랜트 손턴 인비테이셔널(총상금 410만 달러) 3라운드에서 버디 8개와 보기 1개를 묶어 7언더파 65타를 기록했다.최종 합계 21언더파 195타를 친 이들은 라이언 제라드-노예림(이상 미국·21언더파 195타)과 같은 공동 8위를 작성했다.이 대회에서 한국 선수끼리 팀을 구성해 참가한 것은 이번이 처음이었다.이번 대회는 총 16개 팀이 출전했다.전날 8타를 줄이며 단독 선두로 올라섰던 앨릭스 피츠패트릭-로티 워드(이상 잉글랜드)가 이날까지 흐름을 이었고, 최종 합계 28언더파 188타로 우승을 차지했다.‘디펜딩 챔피언’ 앤드루 노백-로런 코글린(이상 미국)은 최종 합계 15언더파 201타로 해리스 잉글리시-",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Sports/article/all/20261214/135193324/1",
+          "publishedAt": "2026-12-13T23:17:00+00:00",
+          "sourceCount": 3,
           "otherSources": [
-            "한겨레"
+            "연합뉴스",
+            "조선일보"
           ]
         }
       ]
@@ -306,188 +313,188 @@
   ],
   "topics": [
     {
+      "id": "ai",
+      "name": "AI·인공지능",
+      "phrase": "AI 거품 터지면 1.7조달러 손실",
+      "sentence": "인공지능(AI)에 쏟아붓는 막대한 투자가 거품으로 꺼져버리는 최악 시나리오가 펼쳐지면 한국과 대만이 최대 피해...",
+      "articleCount": 250,
+      "link": "https://www.yna.co.kr/view/AKR20261214136400009"
+    },
+    {
       "id": "politics",
       "name": "정치",
-      "phrase": "한준호 행안장관 후보 청문보고서 여당 주도 채택",
-      "sentence": "국회 행정안전위원회가 조금 전 한준호 행안부 장관 후보자에 대한 청문보고서를 채택했습니다.국회 행안위는 오늘 오전 전체회의를 열고 한 후보자에 …",
+      "phrase": "한준호 임명에 외통위 홍익표 청문회 파행",
+      "sentence": "국회 외교통일위원회 소속 국민의힘 의원들은 14일 이재명 대통령의 한준호 행정안전부 장관 임명에 반발해...",
       "articleCount": 250,
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891419"
+      "link": "https://www.yna.co.kr/view/AKR20261214139600001"
     },
     {
       "id": "world",
       "name": "국제정세",
-      "phrase": "트럼프 이재명 대통령 만날 것",
-      "sentence": "도널드 트럼프 미국 대통령이 주요 20개국(G20) 정상회의를 앞두고 이재명 대통령과 만날 예정이라고 밝혔...",
+      "phrase": "中간쑤성 5.8 지진에 최소 39명 사망",
+      "sentence": "14일 오전 중국 서북부 간쑤성에서 규모 5.8의 지진이 발생해 최소 39명이 사망한 것으로 확인됐...",
       "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20261214003351071"
-    },
-    {
-      "id": "ai",
-      "name": "AI·인공지능",
-      "phrase": "LG전자 피지컬 AI 기술",
-      "sentence": "LG전자가 글로벌 전문 기관으로부터 피지컬 인공지능(AI) 안전 인증을 획득했다.",
-      "articleCount": 235,
-      "link": "https://www.yna.co.kr/view/AKR20261214035000003"
+      "link": "https://www.yna.co.kr/view/AKR20261214027052083"
     },
     {
       "id": "education",
       "name": "교육",
-      "phrase": "유승민 딸 교수채용 청탁 자체가 없었다",
-      "sentence": "국민의힘 유승민 전 의원은 14일 감사원이 지난해 국립 인천대학교가 자신의 딸 유담 씨를 교수로 채용하는 과정...",
-      "articleCount": 206,
-      "link": "https://www.yna.co.kr/view/AKR20261214022800001"
+      "phrase": "리트 만점자 2024년 수능 시험지 확보",
+      "sentence": "이진우 인스타그램 캡처 고범석 서울경찰청장은 법학적성시험(리트·LEET)과 대학수학능력시험에서 부정행위를 했다는 의혹이 제기된 리트 만점자 고(故) 이진우씨의 수…",
+      "articleCount": 204,
+      "link": "https://www.kmib.co.kr/article/20261214501715"
     },
     {
       "id": "sports",
       "name": "스포츠",
-      "phrase": "피츠패트릭-워드 우승",
-      "sentence": "김주형과 유해란이 미국프로골프(PGA) 투어와 미국여자프로골프(LPGA) 투어가 공동 주관하는 혼성 골프대회 ...",
-      "articleCount": 171,
-      "link": "https://www.yna.co.kr/view/AKR20261214009500007"
-    },
-    {
-      "id": "trade",
-      "name": "수출·관세",
-      "phrase": "美무역대표 바이든 정부",
-      "sentence": "제이미슨 그리어 미국 무역대표부(USTR) 대표는 13일(현지시간) 조 바이든 전 행정부의 대중국 반도체 ...",
-      "articleCount": 111,
-      "link": "https://www.yna.co.kr/view/AKR20261214000700071"
+      "phrase": "10년 연속 한국을 빛낸 스포츠 스타 1위",
+      "sentence": "미국 메이저리그 사커(MLS) 로스엔젤레스(LA) FC에서 활약하는 한국 축구대표팀의 '주장' 손흥민이 10년...",
+      "articleCount": 162,
+      "link": "https://www.yna.co.kr/view/AKR20261214111100007"
     },
     {
       "id": "stock",
       "name": "증시",
-      "phrase": "李대통령 한국 주식 너무 싸다",
-      "sentence": "연합뉴스 주요 20개국(G20) 정상회의 참석차 미국 마이애미를 방문 중인 이재명 대통령이 한국 주식시장이 지나치게 저평가 되고 있다며 글로벌 투자자들을 향해 국…",
-      "articleCount": 107,
-      "link": "https://www.kmib.co.kr/article/20261214500076"
+      "phrase": "국내 생산 금 350kg 매입",
+      "sentence": "서울 한국금거래소 종로본점에 진열된 금 제품 모습.",
+      "articleCount": 117,
+      "link": "https://www.kmib.co.kr/article/20261214501625"
+    },
+    {
+      "id": "trade",
+      "name": "수출·관세",
+      "phrase": "EU 지도부 만나 무역마찰 대화로 해결해야",
+      "sentence": "시진핑 중국 국가주석이 유럽연합(EU) 지도부를 만나 중국과 유럽은 경쟁보다 협력이 많고 이견보다 공통점이 많다며 경제·무역 갈등을 대화와 협상으로 해결하자고 말…",
+      "articleCount": 111,
+      "link": "https://www.chosun.com/international/international_general/2026/12/14/GU4GGOJVMI2GCZJTMM4TMZRYMU/"
     },
     {
       "id": "realestate",
       "name": "부동산",
-      "phrase": "부동산이 격차 키웠다",
-      "sentence": "우리나라 순자산 상위 20%(5분위) 가구가 전체 가구 순자산의 65.5%를 차지하고 있는 것으로 나타났다.…",
-      "articleCount": 106,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261214008003"
-    },
-    {
-      "id": "entertain",
-      "name": "연예·문화",
-      "phrase": "배우 하정우·차정원 비공개 결혼식",
-      "sentence": "배우 하정우(본명 김성훈·48· 사진 왼쪽 )와 차정원(본명 차미영·37)이 부부의 연을 맺었다.",
-      "articleCount": 93,
-      "link": "https://www.kmib.co.kr/article/20261213501316"
-    },
-    {
-      "id": "semiconductor",
-      "name": "반도체",
-      "phrase": "내년 에이전틱 AI 로 DX 적자 돌파 모색",
-      "sentence": "서울 서초구 삼성전자 사옥에서 지난 5월 26일 삼성그룹 깃발이 바람에 펄럭이고 있다.",
-      "articleCount": 90,
-      "link": "https://www.kmib.co.kr/article/20261213501450"
+      "phrase": "LH 사장 더 빚내서 집살 상황 아냐",
+      "sentence": "이성훈 한국토지주택공사(LH) 사장은 수도권 일부 지역의 집값 상승세가 지속되고 있는 만큼 대출 규제 기조...",
+      "articleCount": 107,
+      "link": "https://www.yna.co.kr/view/AKR20261214128600003"
     },
     {
       "id": "health",
       "name": "건강·의료",
-      "phrase": "모교에 둔기 들고 침입한 20대男 석방",
-      "sentence": "서울 양천구의 한 고등학교에 둔기를 들고 침입한 20대 남성이 석방됐다.…",
-      "articleCount": 89,
-      "link": "https://www.donga.com/news/Society/article/all/20261214/135193773/1"
+      "phrase": "마지막 출근 날 직장동료 차도로 밀어 숨지게",
+      "sentence": "국민일보DB 60대 직장 동료가 마지막 출근을 한 날 회식을 마친 이 동료를 차도로 밀어 차에 치여 숨지게 한 50대 남성이 구속됐다.…",
+      "articleCount": 105,
+      "link": "https://www.kmib.co.kr/article/20261214501740"
     },
     {
       "id": "industry",
       "name": "산업·기업",
-      "phrase": "통합 대한항공 출범에 인천공항 터미널",
-      "sentence": "인천국제공항공사는 오는 17일 통합 대한항공 출범에 따라 체크인카운터 운영체계를 개편하고 안내시설을 재정비한다...",
-      "articleCount": 88,
-      "link": "https://www.yna.co.kr/view/AKR20261214039500065"
+      "phrase": "현대해상",
+      "sentence": "◇ 사장 선임▲ 대표이사 이석현 ▲ ＣＳＯ 정경선 ◇ 부사장 선임▲ ＣＰＣ전략부문장 이석영 ▲ 기업보험부문장 홍령 ◇ 상무 선임▲ ＣＭ사업본부장 곽종수 ▲ 강서지…",
+      "articleCount": 103,
+      "link": "https://view.asiae.co.kr/article/2026121416010963901"
     },
     {
-      "id": "oil",
-      "name": "유가·에너지",
-      "phrase": "에너지난 이란 최대 쇼핑몰 가스 끊겼다",
-      "sentence": "겨울철 에너지난이 심화하는 이란에서 국내 최대 쇼핑몰에 대한 가스 공급이 중단됐다는 보도가 13일(현지시...",
-      "articleCount": 65,
-      "link": "https://www.yna.co.kr/view/AKR20261213047400108"
+      "id": "semiconductor",
+      "name": "반도체",
+      "phrase": "피지컬 AI 반도체 기업 딥엑스 에 200억원",
+      "sentence": "한국수출입은행은 국내 온디바이스 인공지능(AI) 반도체 전문기업 딥엑스(DEEPX)에 200억원을 직접 투자한...",
+      "articleCount": 101,
+      "link": "https://www.yna.co.kr/view/AKR20261214097800002"
     },
     {
-      "id": "retail",
-      "name": "유통·소비",
-      "phrase": "신선강화형 매장 연매출 1조원 넘어",
-      "sentence": "GS리테일이 운영하는 편의점 GS25는 '신선강화형 매장'의 올해 연간 매출이 1조원을 돌파했다고 14일 밝혔...",
-      "articleCount": 54,
-      "link": "https://www.yna.co.kr/view/AKR20261214020300030"
+      "id": "entertain",
+      "name": "연예·문화",
+      "phrase": "가디언 올해 최고 영화 5위",
+      "sentence": "이창동 감독의 영화 '가능한 사랑'이 13일(현지시간) 영국 일간 가디언이 뽑은 올해 최고의 영화 5위에 선정...",
+      "articleCount": 87,
+      "link": "https://www.yna.co.kr/view/AKR20261214155100009"
     },
     {
       "id": "price",
       "name": "물가·고용",
-      "phrase": "정년 늘리면 근로자·은퇴자 후생",
-      "sentence": "정년을 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고 정부의 재정 부담도 줄어든다는 분석이 나왔다.…",
-      "articleCount": 51,
-      "link": "https://view.asiae.co.kr/article/2026121409132530672"
-    },
-    {
-      "id": "science",
-      "name": "우주·과학",
-      "phrase": "세계 3대 AI 학회 뉴립스 서 논문 8편 채택",
-      "sentence": "팀네이버는 세계 최고 권위의 인공지능(AI) 학회 '뉴립스 2026'에서 대규모 언어모델(LLM)과 AI 안전...",
-      "articleCount": 47,
-      "link": "https://www.yna.co.kr/view/AKR20261214041800017"
-    },
-    {
-      "id": "rate",
-      "name": "금리",
-      "phrase": "정년 65세로 늘리면 근로자·은퇴자 모두 이득",
-      "sentence": "연합뉴스은퇴 대비 저축 부담 줄어 소비 여력 증가세수 감소 폭 줄며 정부 재정부담도 줄어법정 정년을 현행 60세에서 65세로 연장하면 근로자와 은퇴자 모두 소비…",
-      "articleCount": 42,
-      "link": "https://www.khan.co.kr/article/202612140730001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
-    },
-    {
-      "id": "crypto",
-      "name": "가상자산",
-      "phrase": "가상자산 기부 활성화 협약",
-      "sentence": "업비트 운영사 두나무가 서울대학교병원과 '디지털자산(가상자산)을 통한 기부문화 활성화 업무협약(MOU)'을 체결했다고 14일 밝혔다.…",
-      "articleCount": 38,
-      "link": "https://www.mt.co.kr/stock/2026/12/14/2026121408413549519"
-    },
-    {
-      "id": "climate",
-      "name": "환경·기후",
-      "phrase": "日 국립경기장 사상 첫 7회 콘서트",
-      "sentence": "그룹 방탄소년단(BTS)이 월드투어 '아리랑'(ARIRANG)의 마지막 일정으로 일본 대형 공연장인 도쿄 MU...",
-      "articleCount": 30,
-      "link": "https://www.yna.co.kr/view/AKR20261214015000005"
+      "phrase": "청년 일자리 빼앗을 것",
+      "sentence": "경제계는 더불어민주당의 법정 정년연장 입법 추진에 우려를 표하며 \"청년 일자리를 빼앗고 노동시장의 이중구조를 ...",
+      "articleCount": 66,
+      "link": "https://www.yna.co.kr/view/AKR20261214074100003"
     },
     {
       "id": "game",
       "name": "게임",
-      "phrase": "아이즈엔터 챗봇 게임 15종 글로벌 배급",
-      "sentence": "카카오게임즈[293490]는 아이즈엔터테인먼트와 챗봇 게임 15종에 대한 글로벌 공동 사업 계약을 체결했다고 ...",
-      "articleCount": 27,
-      "link": "https://www.yna.co.kr/view/AKR20261214055600017"
+      "phrase": "비버롹스 2026 현장 프로그램 공개",
+      "sentence": "[지디넷코리아]스마일게이트 퓨처랩이 인디게임 축제에 버추얼 아티스트 공연과 인기 게임 지식재산권(IP) 팝업 스토어, 크리에이터 참여 프로그램을 더해 인디게임 문…",
+      "articleCount": 62,
+      "link": "https://zdnet.co.kr/view/?no=20261214165159"
     },
     {
-      "id": "labor",
-      "name": "노동",
-      "phrase": "정년 65세로 늘리면 근로자·은퇴자 모두 이득",
-      "sentence": "법정 정년을 현행 60세에서 65세로 늘리면 근로자와 은퇴자 모두 소비 여력이 커지고 정부의 재정 부담도 줄어...",
-      "articleCount": 25,
-      "link": "https://www.yna.co.kr/view/AKR20261212049900002"
+      "id": "oil",
+      "name": "유가·에너지",
+      "phrase": "에너지 부문 사이버공격 배후 러 지목",
+      "sentence": "영국이 지난 6월 발생한 에너지 부문에 대한 사이버 공격의 배후로 러시아 정보기관을 지목하고 제재를 발표했다...",
+      "articleCount": 61,
+      "link": "https://www.yna.co.kr/view/AKR20261214166000085"
     },
     {
       "id": "telecom",
       "name": "통신",
-      "phrase": "포켓몬 테마 키즈폰 15일 출시",
-      "sentence": "SK텔레콤[017670]은 오는 15일 어린이용 스마트폰 'ZEM(잼)폰 포켓몬 파이리 에디션'을 출시한다고 ...",
-      "articleCount": 21,
-      "link": "https://www.yna.co.kr/view/AKR20261214037700017"
+      "phrase": "SKT·KT·카카오",
+      "sentence": "정부의 대국민 인공지능(AI) 서비스 사업 '모두의 AI'(모두아이)에 참여한 SK텔레콤[017670]과 KT...",
+      "articleCount": 51,
+      "link": "https://www.yna.co.kr/view/AKR20261214086051017"
+    },
+    {
+      "id": "retail",
+      "name": "유통·소비",
+      "phrase": "석유 점검회의서 업계에 가격 안정 당부",
+      "sentence": "산업통상부는 14일 13차 석유 최고가격 시행과 관련해 정유업계, 석유유통협회, 주유소협회와 연쇄 점검 회의를...",
+      "articleCount": 51,
+      "link": "https://www.yna.co.kr/view/AKR20261214021700003"
+    },
+    {
+      "id": "rate",
+      "name": "금리",
+      "phrase": "국내 생산 금 350㎏ 첫 매입",
+      "sentence": "한국은행은 국내에서 생산된 금 350㎏을 처음 매입했다고 14일 밝혔다.",
+      "articleCount": 44,
+      "link": "https://www.yna.co.kr/view/AKR20261214158900002"
+    },
+    {
+      "id": "labor",
+      "name": "노동",
+      "phrase": "마지막 출근 날 직장동료 차도로 밀어 숨지게",
+      "sentence": "국민일보DB 60대 직장 동료가 마지막 출근을 한 날 회식을 마친 이 동료를 차도로 밀어 차에 치여 숨지게 한 50대 남성이 구속됐다.…",
+      "articleCount": 42,
+      "link": "https://www.kmib.co.kr/article/20261214501740"
+    },
+    {
+      "id": "science",
+      "name": "우주·과학",
+      "phrase": "고비사막에 비밀 핵시설 정황⋯ 최대 2100기",
+      "sentence": "AP연합뉴스 중국이 사막 한가운데 비밀 핵연료 시설을 조성하는 등 최대 2100기의 핵탄두를 만들 수 있는 핵물질을 확보했다는 분석이 나왔다.…",
+      "articleCount": 39,
+      "link": "https://www.kmib.co.kr/article/20261214501714"
+    },
+    {
+      "id": "climate",
+      "name": "환경·기후",
+      "phrase": "충남서 한파·폭염 땐 가까운 우체국으로",
+      "sentence": "충남지역 주민들이 가까운 우체국에서 한파와 무더위를 피할 수 있게 된다.",
+      "articleCount": 38,
+      "link": "https://www.yna.co.kr/view/AKR20261214138300063"
+    },
+    {
+      "id": "crypto",
+      "name": "가상자산",
+      "phrase": "가상자산 보유액 60% 이상 차지",
+      "sentence": "국내 가상자산 시장에서 40·50대가 전체 개인 투자자 보유액의 60% 이상을 차지했다.…",
+      "articleCount": 30,
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20261214500230"
     },
     {
       "id": "fx",
       "name": "환율",
-      "phrase": "이자이익 48조 넘긴 국내 은행",
-      "sentence": "은행권이 올해 1~3분기 50조원에 육박하는 이자이익을 거둬들였다.",
-      "articleCount": 11,
-      "link": "https://www.kmib.co.kr/article/20261213501551"
+      "phrase": "미국 기술주 반등·연말 달러 매도에 하락",
+      "sentence": "원/달러 환율은 미국 기술주 반등으로 위험선호 심리가 되살아난 가운데 수출업체들의 연말 달러 매도 물량까지 가...",
+      "articleCount": 20,
+      "link": "https://www.yna.co.kr/view/AKR20261214132800002"
     }
   ],
   "topicCatalog": [
