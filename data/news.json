@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:35:48+09:00",
+  "generatedAt": "2026-12-20T01:58:30+09:00",
   "categories": [
     {
       "id": "politics",
@@ -33,15 +33,14 @@
           ]
         },
         {
-          "title": "李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"",
-          "summary": "이재명 대통령과 도널드 트럼프 미국 대통령이 18일(현...",
+          "title": "李대통령 핵잠·원자력 논의가속 당부…靑 \"내년초 실무협의 진전\"",
+          "summary": "이재명 대통령과 도널드 트럼프 미국 대통령은 18일(현지시간) 정상회담을 갖고 핵추진잠수함 등 안보...",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261219012252001",
-          "publishedAt": "2026-12-18T23:53:45+00:00",
-          "sourceCount": 4,
+          "link": "https://www.yna.co.kr/view/AKR20261219044800001",
+          "publishedAt": "2026-12-19T06:21:46+00:00",
+          "sourceCount": 3,
           "otherSources": [
             "SBS",
-            "조선일보",
             "한겨레"
           ]
         }
@@ -79,14 +78,14 @@
           ]
         },
         {
-          "title": "주유소 기름값 31주째 하락…서울 5주 연속 평균 1천800원대",
-          "summary": "13일 서울 시내 주유소 모습전국 주유소 기름값이 31주 연속 하락했습니다.서울 휘발유 평균 가격은 5주 연속 1천800원대를 기…",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900538",
-          "publishedAt": "2026-12-19T00:14:00+00:00",
+          "title": "트럼프 “적자 지속 땐 주한미군 철수” 李 “우리 스스로 방어”",
+          "summary": "이재명 대통령은 18일(현지시각) 미국 플로리다주 마러라고 리조트에서 도널드 트럼프 미국 대통령과 정상회담을 갖고 전시작전권 전환·방위비 분담금 문제 등 안보 문제를 논의했다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/economy/economy_general/2026/12/19/MUZWCNJUG44GMZBVG44WEMJRGA/",
+          "publishedAt": "2026-12-19T04:42:42+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "한겨레"
+            "매일경제"
           ]
         }
       ]
@@ -312,23 +311,23 @@
       "name": "스포츠",
       "phrase": "트럼프에 맞춤형 황금빛 드라이버 선물",
       "sentence": "이재명 대통령은 18일(현지시간) 미국 플로리다주 웨스트팜비치 마러라고 리조트에서 열린 4차 한미 정상회담을 기념해 도널드 트럼프 미국 대통령에게 특별히 맞춤형으…",
-      "articleCount": 246,
+      "articleCount": 238,
       "link": "https://www.seoul.co.kr/news/newsView.php?id=20261219500021"
     },
     {
       "id": "ai",
       "name": "AI·인공지능",
-      "phrase": "프롬프트 입력한 활성 이용자는 63만명",
-      "sentence": "과학기술정보통신부는 지난 15일 출시된 ‘모두의 인공지능(AI)’의 일평균 전체 이용자와 활성 이용자 수가 각각 203만3000명, 63만1000명으로 집계됐다고…",
-      "articleCount": 228,
-      "link": "https://www.chosun.com/economy/tech_it/2026/12/18/GI3GCZBVG5SWIYZVG5STOOJWHA/"
+      "phrase": "모두의 AI 하루 203만명씩 찾았다",
+      "sentence": "정부의 대국민 인공지능(AI) 서비스 '모두의 AI'가 출시 이후 사흘간 하루 평균 200만명 이상의 이용자를...",
+      "articleCount": 237,
+      "link": "https://www.yna.co.kr/view/AKR20261218116500017"
     },
     {
       "id": "education",
       "name": "교육",
       "phrase": "고려대·서울대 이어 연세대도 대법원장 탄핵규탄",
       "sentence": "고려대 학생총회에서 조희대 대법원장 탄핵소추 규탄안이 의결된 데 이어 연세대에서도 학생총회가 열린다.",
-      "articleCount": 173,
+      "articleCount": 171,
       "link": "https://www.yna.co.kr/view/AKR20261219001100004"
     },
     {
@@ -336,7 +335,7 @@
       "name": "연예·문화",
       "phrase": "아역 출신 유명 배우",
       "sentence": "중국에서 아역 배우로 데뷔해 차세대 연기파 유망주로 꼽히던 배우 룽쯔산이 성폭행 혐의로 경찰에 체포됐다.…",
-      "articleCount": 173,
+      "articleCount": 166,
       "link": "https://www.seoul.co.kr/news/newsView.php?id=20261218500280"
     },
     {
@@ -344,7 +343,7 @@
       "name": "수출·관세",
       "phrase": "트럼프 무역적자 미해결시 주한미군 철수",
       "sentence": "도널드 트럼프 미국 대통령은 18일(현지시간) 한국에 대해 \"오랫동안 미국으로부터 공짜 군사 지원을 받고 ...",
-      "articleCount": 117,
+      "articleCount": 118,
       "link": "https://www.yna.co.kr/view/AKR20261219014452071"
     },
     {
@@ -352,7 +351,7 @@
       "name": "반도체",
       "phrase": "글로벌 인력감축 공식화",
       "sentence": "미국의 반도체 기업 퀄컴이 전 세계 인력 감축을 공식화했다.",
-      "articleCount": 91,
+      "articleCount": 95,
       "link": "https://www.yna.co.kr/view/AKR20261219027500009"
     },
     {
@@ -360,31 +359,31 @@
       "name": "증시",
       "phrase": "AI 낙관 부활에 나스닥 주간 5.5%↑",
       "sentence": "뉴욕증시가 인공지능(AI) 낙관론에 힘입어 18일(현지시간) 사흘 연속 오르며 한 주간 나스닥종합지수는 5.5...",
-      "articleCount": 75,
+      "articleCount": 74,
       "link": "https://www.yna.co.kr/view/AKR20261219027300009"
-    },
-    {
-      "id": "rate",
-      "name": "금리",
-      "phrase": "정부·여당에 지방 이전 공개 토론 촉구",
-      "sentence": "한국은행 노동조합은 19일 정부와 여당을 향해 \"다음 주 중앙은행 지방 이전을 발표하기 전에 노조와 공개 토론...",
-      "articleCount": 73,
-      "link": "https://www.yna.co.kr/view/AKR20261219050600002"
     },
     {
       "id": "industry",
       "name": "산업·기업",
       "phrase": "현대차 새만금 9조원 투자 첫발⋯AI",
       "sentence": "18일 정부세종청사에서 열린 현대차그룹 AIDC 투자협약식에 한성숙(가운데) 국무총리와 장재훈 현대차그룹 부회장, 문성요 새만금개발청장.…",
-      "articleCount": 71,
+      "articleCount": 70,
       "link": "https://www.kmib.co.kr/article/20261218500399"
+    },
+    {
+      "id": "rate",
+      "name": "금리",
+      "phrase": "정부·여당에 지방 이전 공개 토론 촉구",
+      "sentence": "한국은행 노동조합은 19일 정부와 여당을 향해 \"다음 주 중앙은행 지방 이전을 발표하기 전에 노조와 공개 토론...",
+      "articleCount": 69,
+      "link": "https://www.yna.co.kr/view/AKR20261219050600002"
     },
     {
       "id": "oil",
       "name": "유가·에너지",
       "phrase": "서울 5주 연속 평균 1천800원대",
       "sentence": "전국 주유소 기름값이 31주 연속 하락했다.",
-      "articleCount": 68,
+      "articleCount": 67,
       "link": "https://www.yna.co.kr/view/AKR20261218153700003"
     },
     {
@@ -392,7 +391,7 @@
       "name": "건강·의료",
       "phrase": "건강 이상으로 팬사인회 불참",
       "sentence": "그룹 리센느 원이가 건강상 이유로 예정된 팬사인회에 불참한다.…",
-      "articleCount": 67,
+      "articleCount": 66,
       "link": "https://www.donga.com/news/Culture/article/all/20261219/135230214/1"
     },
     {
@@ -400,7 +399,7 @@
       "name": "게임",
       "phrase": "트럼프에 황금빛 드라이버 와 골프공 선물",
       "sentence": "뉴시스 이재명 대통령은 네번째 한 · 미정상회담을 기념해 도널드 트럼프 미국 대통령에게 황금빛 드라이버와 골프공 등 국산 골프용품을 선물했다.…",
-      "articleCount": 55,
+      "articleCount": 63,
       "link": "https://www.kmib.co.kr/article/20261219500070"
     },
     {
@@ -412,22 +411,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261219059200082"
     },
     {
-      "id": "realestate",
-      "name": "부동산",
-      "phrase": "집값 하락에도⋯ 서울·경기 토허구역 6개월 연장",
-      "sentence": "정부가 서울 전역과 경기 12개 지역의 토지거래허가구역(토허구역) 지정 기간을 6개월 연장한다.…",
-      "articleCount": 49,
-      "link": "https://www.kmib.co.kr/article/20261218500519"
-    },
-    {
-      "id": "price",
-      "name": "물가·고용",
-      "phrase": "뉴욕연은 총재 AI 붐 탓 인플레",
-      "sentence": "존 윌리엄스 뉴욕 연방준비은행(연은) 총재가 인공지능(AI) 붐이 고물가를 자극한다며 추가 긴축 가능성을 시사...",
-      "articleCount": 48,
-      "link": "https://www.yna.co.kr/view/AKR20261219018400009"
-    },
-    {
       "id": "retail",
       "name": "유통·소비",
       "phrase": "현대홈쇼핑지주 흡수합병",
@@ -436,11 +419,27 @@
       "link": "https://www.donga.com/news/Economy/article/all/20261218/135227710/1"
     },
     {
+      "id": "realestate",
+      "name": "부동산",
+      "phrase": "집값 하락에도⋯ 서울·경기 토허구역 6개월 연장",
+      "sentence": "정부가 서울 전역과 경기 12개 지역의 토지거래허가구역(토허구역) 지정 기간을 6개월 연장한다.…",
+      "articleCount": 47,
+      "link": "https://www.kmib.co.kr/article/20261218500519"
+    },
+    {
+      "id": "price",
+      "name": "물가·고용",
+      "phrase": "뉴욕연은 총재 AI 붐 탓 인플레",
+      "sentence": "존 윌리엄스 뉴욕 연방준비은행(연은) 총재가 인공지능(AI) 붐이 고물가를 자극한다며 추가 긴축 가능성을 시사...",
+      "articleCount": 46,
+      "link": "https://www.yna.co.kr/view/AKR20261219018400009"
+    },
+    {
       "id": "labor",
       "name": "노동",
       "phrase": "인천 덕적도 공사장서 배관 떨어져 50대",
       "sentence": "위키피디아인천 옹진군 덕적도 체육시설 건립 공사 현장에서 배관에 맞은 50대 노동자가 숨져 경찰이 수사에 나섰다.19일 인천소방본부와 인천 제물포경찰서 등에 따르…",
-      "articleCount": 44,
+      "articleCount": 43,
       "link": "https://www.khan.co.kr/article/202612191716001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
     },
     {
@@ -472,7 +471,7 @@
       "name": "통신",
       "phrase": "배스 37점 폭격에도 KT에 101-90 역전승",
       "sentence": "[OSEN=정승우 기자] 아셈 마레이가 무려 23개의 리바운드를 잡아내면서 트리플더블을 작성했다.…",
-      "articleCount": 10,
+      "articleCount": 11,
       "link": "https://www.chosun.com/sports/basketball/2026/12/19/GE3DGYLEMQ2TCMRQGYZTKNDEGA/"
     }
   ],
