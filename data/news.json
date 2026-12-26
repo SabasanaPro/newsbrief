@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:38:52+09:00",
+  "generatedAt": "2026-12-27T02:38:39+09:00",
   "categories": [
     {
       "id": "politics",
@@ -56,22 +56,11 @@
           "source": "조선일보",
           "link": "https://www.chosun.com/economy/stock-finance/2026/12/26/GY3WMOJWGFQTQNBRHAZTQODEGI/",
           "publishedAt": "2026-12-26T09:00:01+00:00",
-          "sourceCount": 3,
+          "sourceCount": 4,
           "otherSources": [
             "SBS",
+            "아시아경제",
             "연합뉴스"
-          ]
-        },
-        {
-          "title": "주유소 기름값 32주째 하락…서울 휘발윳값 1천850원대 진입",
-          "summary": "전국 주유소 기름값이 32주 연속 하락했다. 서울 휘발유 평균 가격은 1천850원대에 진입했다.",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261225041800003",
-          "publishedAt": "2026-12-25T23:05:00+00:00",
-          "sourceCount": 3,
-          "otherSources": [
-            "SBS",
-            "조선일보"
           ]
         },
         {
@@ -84,6 +73,17 @@
           "otherSources": [
             "머니투데이"
           ]
+        },
+        {
+          "title": "주유소 기름값 32주째↓…서울 휘발유 1천850원대 진입",
+          "summary": "주유소전국 주유소 기름값이 32주 연속 하락했습니다.서울 휘발유 평균 가격은 1천850원대에 진입했습니다.오늘 한국석유공사 유가정…",
+          "source": "SBS",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910280",
+          "publishedAt": "2026-12-26T00:35:00+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "조선일보"
+          ]
         }
       ]
     },
@@ -92,16 +92,16 @@
       "name": "사회",
       "items": [
         {
-          "title": "어린 자녀 두 명 태운 채 만취 운전…택시 들이받고 결국",
-          "summary": "술을 마시고 어린 자녀를 태운 채 운전대를 잡았다가 사고를 낸 30대 여성이 경찰에 입건됐습니다.경찰과 소방에 따르면 오늘 새벽 0시 45분쯤 …",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910474",
-          "publishedAt": "2026-12-26T11:48:00+00:00",
+          "title": "어린 자녀 2명 태우고 음주운전한 30대 女…택시 들이받고 전도",
+          "summary": "술을 마시고 어린 자녀를 태운 채 운전대를 잡았다가 사고를 낸 30대 여성이 입건됐다.…",
+          "source": "서울신문",
+          "link": "https://www.seoul.co.kr/news/newsView.php?id=20261226500021",
+          "publishedAt": "2026-12-26T06:05:00+00:00",
           "sourceCount": 6,
           "otherSources": [
+            "SBS",
             "경향신문",
             "매일경제",
-            "서울신문",
             "연합뉴스",
             "조선일보"
           ]
@@ -154,18 +154,6 @@
           ]
         },
         {
-          "title": "48시간 성탄절 휴전 끝나자마자 키이우에 미사일 공격",
-          "summary": "러시아와 우크라이나의 48시간 성탄절 휴전이 종료된 지 약 1시간 만에 우크라이나 수도 키이우에 미사일 공격이 가해졌다고AFP통신이 전했습니다.…",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910381",
-          "publishedAt": "2026-12-26T03:28:00+00:00",
-          "sourceCount": 3,
-          "otherSources": [
-            "매일경제",
-            "연합뉴스"
-          ]
-        },
-        {
           "title": "“100년 만에 독일 추월”…영국, 2044년 유럽 최대 경제국 되나",
           "summary": "독일, 제조업 부진·고령화 늪에 뒷걸음 영국보다 빠른 인구 고령화 영향 한몫 “인도 5년 내 獨 제치고 세계 3위 경제대국”영국이 독일을 제치고 2044년 유럽 최대 경제국으로 등..",
           "source": "매일경제",
@@ -175,6 +163,18 @@
           "otherSources": [
             "SBS",
             "연합뉴스"
+          ]
+        },
+        {
+          "title": "목소리까지 AI 학습에…독일 성우들, 넷플릭스에 반발",
+          "summary": "인공지능(AI)이 인간의 목소리를 대체할 수 있다는 우려 속에 독일 성우들과 넷플릭스 간 갈등이 불거졌다.26일(현지 시간) 영국 BBC 방송에 따르면 넷플릭스는 올해 초 독일 성우들의 음성 녹음 자료를 AI 학습에 활용할 수 있도록 계약 조건을 변경했다.독일은 외국 영화와 드라마 대부분을 자국어로 더빙한다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Inter/article/all/20261226/135269269/1",
+          "publishedAt": "2026-12-26T09:29:08+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "연합뉴스",
+            "한겨레"
           ]
         }
       ]
@@ -296,7 +296,7 @@
       "name": "정치",
       "phrase": "국힘에 필버 철회 요청",
       "sentence": "이재명 대통령은 26일 국민의힘에 연장이 시급한 일몰법안에 대한 필리버스터(무제한 토론) 방침을 철회해줄 것을...",
-      "articleCount": 250,
+      "articleCount": 243,
       "link": "https://www.yna.co.kr/view/AKR20261226028452001"
     },
     {
@@ -304,7 +304,7 @@
       "name": "국제정세",
       "phrase": "성탄절 48시간 휴전 끝나자마자 키이우 미사일",
       "sentence": "러시아와 우크라이나의 48시간 성탄절 휴전이 종료된 지 약 1시간 만에 우크라이나 수도 키이우에 미사일 공격이...",
-      "articleCount": 199,
+      "articleCount": 197,
       "link": "https://www.yna.co.kr/view/AKR20261226009600009"
     },
     {
@@ -312,7 +312,7 @@
       "name": "AI·인공지능",
       "phrase": "AI 해킹에 뚫린 관세청⋯여행자 86만명",
       "sentence": "연합뉴스 인공지능(AI)을 이용한 해킹 공격으로 관세청의 여행자 휴대품 세관신고 웹에서 최근 5년치에 해당하는 약 86만명의 개인정보가 빠져나간 것으로 파악됐다.…",
-      "articleCount": 170,
+      "articleCount": 165,
       "link": "https://www.kmib.co.kr/article/20261225500216"
     },
     {
@@ -320,7 +320,7 @@
       "name": "교육",
       "phrase": "동국대 학생총회",
       "sentence": "동국대 학생들이 26일 학생총회를 열고 국회의 조희대 대법원장 탄핵소추에 대한 규탄 결의안을 공식 채택했다.",
-      "articleCount": 142,
+      "articleCount": 138,
       "link": "https://www.yna.co.kr/view/AKR20261226052300004"
     },
     {
@@ -336,7 +336,7 @@
       "name": "연예·문화",
       "phrase": "유기동물 보호소에 또 2000만원",
       "sentence": "배우 장나라가 연말을 맞아 유기동물 보호소에 2000만원을 기부하며 따뜻한 나눔을 이어갔다.",
-      "articleCount": 84,
+      "articleCount": 86,
       "link": "https://www.mk.co.kr/news/society/12243180"
     },
     {
@@ -352,7 +352,7 @@
       "name": "건강·의료",
       "phrase": "성탄절 전날 성남시의료원서 흉기 들고 배회한",
       "sentence": "경기 성남시의료원에서 흉기를 들고 배회하던 60대 남성이 경찰에 붙잡혔다.성남수정경찰서는 공공장소 흉기소지 혐의로 A 씨를 붙잡아 조사 중이라고 26일 밝혔다.그…",
-      "articleCount": 67,
+      "articleCount": 64,
       "link": "https://www.donga.com/news/Society/article/all/20261226/135269077/1"
     },
     {
@@ -360,24 +360,24 @@
       "name": "수출·관세",
       "phrase": "美 칩수출통제법",
       "sentence": "미국 의회가 통과시킨 대(對)중국 반도체 수출통제 강화법이 미국과 중국 간의 인공지능(AI) 기술 격차를 ...",
-      "articleCount": 62,
+      "articleCount": 61,
       "link": "https://www.yna.co.kr/view/AKR20261226003800071"
-    },
-    {
-      "id": "stock",
-      "name": "증시",
-      "phrase": "코스피 외국인 비중 8개월만에 최저",
-      "sentence": "이달 들어 외국인이 국내 주식을 연일 내다 팔면서 코스피 시장에서 외국인 보유 비중이 8개월 만에 가장 낮은 ...",
-      "articleCount": 59,
-      "link": "https://www.yna.co.kr/view/AKR20261225019100008"
     },
     {
       "id": "semiconductor",
       "name": "반도체",
       "phrase": "신용융자잔고 15거래일 연속 증가",
       "sentence": "인공지능(AI) 관련주 투자심리 위축으로 외국인의 주식 '팔자'가 지속되는 속에 반도체 이외 업종으로 순환매가...",
-      "articleCount": 54,
+      "articleCount": 55,
       "link": "https://www.yna.co.kr/view/AKR20261225017700008"
+    },
+    {
+      "id": "stock",
+      "name": "증시",
+      "phrase": "코스피 외국인 비중 8개월만에 최저",
+      "sentence": "이달 들어 외국인이 국내 주식을 연일 내다 팔면서 코스피 시장에서 외국인 보유 비중이 8개월 만에 가장 낮은 ...",
+      "articleCount": 54,
+      "link": "https://www.yna.co.kr/view/AKR20261225019100008"
     },
     {
       "id": "price",
@@ -400,7 +400,7 @@
       "name": "유가·에너지",
       "phrase": "서울 휘발윳값 1천850원대 진입",
       "sentence": "전국 주유소 기름값이 32주 연속 하락했다.",
-      "articleCount": 40,
+      "articleCount": 38,
       "link": "https://www.yna.co.kr/view/AKR20261225041800003"
     },
     {
@@ -416,7 +416,7 @@
       "name": "유통·소비",
       "phrase": "편의점서 의식 잃은 외국인",
       "sentence": "크리스마스 저녁 편의점에서 의식을 잃고 쓰러진 외국인 여성이 점주의 신속한 대처 덕에 목숨을 구했습니다.BGF리테일에 따르면, 어제 저녁 7시쯤…",
-      "articleCount": 31,
+      "articleCount": 32,
       "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910361"
     },
     {
@@ -424,24 +424,24 @@
       "name": "우주·과학",
       "phrase": "자국 최장 우주 체류 기록 경신",
       "sentence": "중국의 우주비행사 주양주(朱楊柱)가 중국인 우주 체류 기간 기록을 경신했다고 중국신문망이 26일 보도했다.",
-      "articleCount": 26,
+      "articleCount": 23,
       "link": "https://www.yna.co.kr/view/AKR20261226022400009"
-    },
-    {
-      "id": "crypto",
-      "name": "가상자산",
-      "phrase": "AI로 얼굴 훔쳐 영상통화",
-      "sentence": "북한 해커들이 최근 미국의 인공지능(AI) 서비스를 동원해 특정인의 얼굴로 위장한 뒤 개인 신상정보와 기업 기밀을 빼내고 거액의 가상화폐를 탈취해온 것으로 드러났…",
-      "articleCount": 19,
-      "link": "https://www.nocutnews.co.kr/news/6627380"
     },
     {
       "id": "labor",
       "name": "노동",
       "phrase": "공공기관 지방이전 관련 공개토론회 요청",
       "sentence": "예금보험공사 노동조합은 26일 정부의 2차 공공기관 지방 이전 계획과 관련해 이전 대상 기관 등이 참여하는 공...",
-      "articleCount": 19,
+      "articleCount": 20,
       "link": "https://www.yna.co.kr/view/AKR20261226044200002"
+    },
+    {
+      "id": "crypto",
+      "name": "가상자산",
+      "phrase": "AI로 얼굴 훔쳐 영상통화",
+      "sentence": "북한 해커들이 최근 미국의 인공지능(AI) 서비스를 동원해 특정인의 얼굴로 위장한 뒤 개인 신상정보와 기업 기밀을 빼내고 거액의 가상화폐를 탈취해온 것으로 드러났…",
+      "articleCount": 17,
+      "link": "https://www.nocutnews.co.kr/news/6627380"
     },
     {
       "id": "game",
@@ -472,7 +472,7 @@
       "name": "환율",
       "phrase": "설도윤 뮤지컬 전용 대극장·펀드 갖춰지면",
       "sentence": "한국 초연 25주년을 맞은 이 작품은 뮤지컬 산업화의 초석을 놓았다는 평가를 받는다.…",
-      "articleCount": 6,
+      "articleCount": 5,
       "link": "https://www.kmib.co.kr/article/20261225500356"
     }
   ],
