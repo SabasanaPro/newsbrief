@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:10:00+09:00",
+  "generatedAt": "2027-01-01T03:40:11+09:00",
   "categories": [
     {
       "id": "politics",
@@ -108,23 +108,25 @@
           "source": "매일경제",
           "link": "https://www.mk.co.kr/news/society/12246989",
           "publishedAt": "2026-12-31T06:38:56+00:00",
-          "sourceCount": 6,
+          "sourceCount": 7,
           "otherSources": [
             "SBS",
             "동아일보",
             "연합뉴스",
             "조선일보",
+            "프레시안",
             "한겨레"
           ]
         },
         {
-          "title": "‘캄보디아 구금’ 경주시 공무원 등 한국인 2명 석방⋯18일만",
-          "summary": "경주시 제공 캄보디아 현지에 구금됐던 경북 경주시 소속 공무원과 계절근로자 유치 협력업체 통역사 등 한국인 2명이 구금 18일 만에 석방됐다.…",
-          "source": "국민일보",
-          "link": "https://www.kmib.co.kr/article/20261231501896",
-          "publishedAt": "2026-12-31T12:33:53+00:00",
-          "sourceCount": 5,
+          "title": "경주시 공무원 캄보디아 구금 18일 만에 석방hellip;끝나지 않은 lsquo;계절근로자 송출 의혹rsquo;",
+          "summary": "캄보디아 계절근로자 도입 과정에서 현지 사법당국에 구금됐던 경북 경주시 공무원과 민간 협력업체 소속 통역사가 18일 만에 풀려났다.…",
+          "source": "프레시안",
+          "link": "https://www.pressian.com/pages/articles/2026123122221107666&ref=rss",
+          "publishedAt": "2026-12-31T22:22:23+00:00",
+          "sourceCount": 6,
           "otherSources": [
+            "국민일보",
             "동아일보",
             "매일경제",
             "연합뉴스",
@@ -254,11 +256,11 @@
           "otherSources": []
         },
         {
-          "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
-          "summary": "[멕시코=심영재 특파원] 리플이 미국 연방 신탁은행 인가를 획득하면서 엑스알피(XRP)의 연방준비제도(Fed·연준) 결제망 진입 가능성에 관심이 쏠리고 있다.…",
+          "title": "이란 공습 우려에 다우 710p 하락…비트코인 4만9000달러 방어",
+          "summary": "[멕시코=심영재 특파원] 2026년 마지막 거래일인 31일(현지시각) 뉴욕증시가 미국의 이란 추가 공습 가능성과 국제유가 급등 여파로 나흘 연속 하락세를 이어갔다.…",
           "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
-          "publishedAt": "2026-12-31T17:26:53+00:00",
+          "link": "https://www.blockmedia.co.kr/archives/1185811?utm_source=general&utm_medium=rss",
+          "publishedAt": "2026-12-31T18:18:06+00:00",
           "sourceCount": 1,
           "otherSources": []
         }
@@ -336,7 +338,7 @@
       "name": "교육",
       "phrase": "청와대 학생총회 저지 공문 허위 글 유포",
       "sentence": "청와대가 각 대학 총장에게 학생총회 저지를 요청하는 공문을 보냈다는 허위 글을 사회관계망서비스(SNS)에 올린...",
-      "articleCount": 163,
+      "articleCount": 165,
       "link": "https://www.yna.co.kr/view/AKR20261231134700061"
     },
     {
@@ -344,7 +346,7 @@
       "name": "연예·문화",
       "phrase": "문체부 스포츠·공연 복합형 돔구장 후보지로 선정",
       "sentence": "문화체육관광부 '스포츠·공연 복합형 돔구장' 후보지로 부산 북항과 인천 문학경기장 일원 부지가 선정됐다.",
-      "articleCount": 129,
+      "articleCount": 128,
       "link": "https://www.yna.co.kr/view/AKR20261231052551007"
     },
     {
@@ -352,7 +354,7 @@
       "name": "스포츠",
       "phrase": "골프장 캐디피도 카드·간편결제로",
       "sentence": "현금 지급이 관행이던 골프장 캐디피를 신용카드나 간편결제 등으로도 지급할 수 있도록 결제수단 다양화를 유도하는...",
-      "articleCount": 124,
+      "articleCount": 122,
       "link": "https://www.yna.co.kr/view/AKR20261231030200002"
     },
     {
@@ -360,7 +362,7 @@
       "name": "물가·고용",
       "phrase": "지난해 소비자물가 2.7% 상승",
       "sentence": "정부, 새해 2.4%로 둔화 전망2026년 한 해 동안 소비자물가가 2.7% 뛰며 3년 만에 가장 높은 상승률을 기록했다.…",
-      "articleCount": 112,
+      "articleCount": 114,
       "link": "https://www.khan.co.kr/article/202612312055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
     },
     {
@@ -384,7 +386,7 @@
       "name": "유가·에너지",
       "phrase": "휘발유 최고가격제 1월 1일부로 해제",
       "sentence": "정부는 최근 국제유가 안정 흐름을 고려해 그간 휘발유에 적용해온 최고가격을 내년 1월1일부로 해제하기로 결정했...",
-      "articleCount": 99,
+      "articleCount": 100,
       "link": "https://www.yna.co.kr/view/AKR20261231135400003"
     },
     {
@@ -408,7 +410,7 @@
       "name": "건강·의료",
       "phrase": "월세는 2배 ⋯ 스페인",
       "sentence": "스페인 마드리드 그란비아 거리에서 지난 13일 세입자 노조와 교육노조 등의 단체가 대규모 연대 집회를 열고 있다.…",
-      "articleCount": 81,
+      "articleCount": 82,
       "link": "https://www.kmib.co.kr/article/20261231501720"
     },
     {
@@ -416,7 +418,7 @@
       "name": "반도체",
       "phrase": "삼성·SK하이닉스 중국 공장 장비반입 미국",
       "sentence": "삼성전자와 SK하이닉스가 중국 반도체 공장에 미국산 장비를 들여오는 데 필요한 연간 허가를 연내 갱신하기 어려...",
-      "articleCount": 79,
+      "articleCount": 80,
       "link": "https://www.yna.co.kr/view/AKR20261231123500003"
     },
     {
