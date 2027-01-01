@@ -1,49 +1,46 @@
 {
-  "generatedAt": "2027-01-01T12:13:12+09:00",
+  "generatedAt": "2027-01-02T03:30:54+09:00",
   "categories": [
     {
       "id": "politics",
       "name": "정치",
       "items": [
         {
+          "title": "김민석 새해 첫 행사에 친청계 불참…金 “탄핵으로 헌정 세울 것”",
+          "summary": "더불어민주당 김민석 대표가 2027년 새해 첫날 열린 중앙당사 신년인사회에서 조희대 대법원장 탄핵심판 완수와 당 쇄신, 민생·경제 성과 창출을 최우선 과제로 내걸었다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20270101/135301734/1",
+          "publishedAt": "2027-01-01T01:23:00+00:00",
+          "sourceCount": 5,
+          "otherSources": [
+            "SBS",
+            "경향신문",
+            "조선일보",
+            "한겨레"
+          ]
+        },
+        {
           "title": "이 대통령, 새해 첫날 현충원 참배…\"양극화 해결에 총력\"",
           "summary": "이재명 대통령이 새해 첫 일정으로 현충원을 방문해 참배했습니다. 이 대통령은 신년사를 통해 양극화 완화를 올해 최우선 과제로 내세웠습니다.보도에…",
           "source": "SBS",
           "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919445",
-          "publishedAt": "2027-01-01T02:39:00+00:00",
-          "sourceCount": 5,
+          "publishedAt": "2027-01-01T05:23:00+00:00",
+          "sourceCount": 4,
           "otherSources": [
             "경향신문",
-            "연합뉴스",
-            "조선일보",
+            "동아일보",
             "한겨레"
           ]
         },
         {
-          "title": "김민석, 새해 첫인사로 “조희대 탄핵으로 민주주의 바로 세울 것”",
-          "summary": "연합뉴스김민석 더불어민주당 대표는 1일 “조희대 대법원장 탄핵으로 민주주의와 헌정 질서를 바로 세우겠다”고 말했다.…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202701011031001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-          "publishedAt": "2027-01-01T01:31:00+00:00",
-          "sourceCount": 5,
+          "title": "김정은, 쿠바에 축전 “적대세력 맞서 자주권 수호를”",
+          "summary": "새해 첫날인 1일 김정은 북한 국무위원장이 지난달 28일 미국의 공습을 받은 쿠바에 보낸 축전에서 “적대세력에 맞서 자주권을 수호하자”고 밝혔다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Politics/article/all/20270101/135304526/2",
+          "publishedAt": "2027-01-01T16:40:00+00:00",
+          "sourceCount": 3,
           "otherSources": [
             "SBS",
-            "연합뉴스",
-            "조선일보",
-            "한겨레"
-          ]
-        },
-        {
-          "title": "합참 작전본부장에 첫 해군…최초 여성 사단장도 나왔다",
-          "summary": "우리 군의 작전을 지휘하는 합동참모본부 작전본부장에 곽광섭 현 해군작전사령관이 해군 장성으로는 처음 보임됐습니다.또, 김진희 육군 소장이 전북 …",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918712",
-          "publishedAt": "2026-12-31T12:02:00+00:00",
-          "sourceCount": 5,
-          "otherSources": [
-            "경향신문",
-            "서울신문",
-            "조선일보",
             "한겨레"
           ]
         }
@@ -59,37 +56,37 @@
           "source": "조선일보",
           "link": "https://www.chosun.com/economy/economy_general/2027/01/01/G5QTMYZSMY3WCYJRMFSTIODDGE/",
           "publishedAt": "2027-01-01T01:07:41+00:00",
-          "sourceCount": 5,
+          "sourceCount": 6,
           "otherSources": [
             "SBS",
+            "동아일보",
             "머니투데이",
             "연합뉴스",
             "한겨레"
           ]
         },
         {
-          "title": "박정원 두산 회장 \"적기 투자와 실행으로 AI 시대 성장 공고히\"",
-          "summary": "박정원 두산그룹 회장이 \"적기 투자와 차질 없는 실행으로 AI(인공지능) 시대 성장 기반을 공고히 하자\"고 말했다.…",
-          "source": "머니투데이",
-          "link": "https://www.mt.co.kr/industry/2027/01/01/2027010110542692415",
-          "publishedAt": "2027-01-01T02:10:50+00:00",
+          "title": "박정원 두산 회장 “적기 투자·실행으로 AI 시대 성장기반 공고히하자”",
+          "summary": "박정원 두산그룹 회장이 “적기 투자와 차질 없는 실행으로 인공지능(AI) 시대 성장 기반을 공고히 하자”고 밝혔다.…",
+          "source": "서울신문",
+          "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500052",
+          "publishedAt": "2027-01-01T01:30:36+00:00",
           "sourceCount": 4,
           "otherSources": [
             "경향신문",
-            "서울신문",
+            "머니투데이",
             "조선일보"
           ]
         },
         {
-          "title": "12월 수출 1413억달러…월 기준 최고 기록",
-          "summary": "지난해 한국 수출이 1조2000억달러에 달하는 실적을 냈다.산업통상부는 지난해 수출액이 1조1931억달러로 2025년과 비교해 68.2% 증가했다고 1일 밝혔다.…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202701010904001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news",
-          "publishedAt": "2027-01-01T00:04:00+00:00",
-          "sourceCount": 4,
+          "title": "테슬라 또 가격 인상…4999만원짜리 모델Y는 그대로, 왜?",
+          "summary": "테슬라코리아가 새해 첫날부터 전기 세단 '모델3'와 전기 스포츠유틸리티차량(SUV) '모델Y'의 국내 판매 가격을 최대 170만원 인상했다.…",
+          "source": "머니투데이",
+          "link": "https://www.mt.co.kr/industry/2027/01/01/2027010121532590233",
+          "publishedAt": "2027-01-01T13:26:26+00:00",
+          "sourceCount": 3,
           "otherSources": [
-            "머니투데이",
-            "아시아경제",
+            "동아일보",
             "연합뉴스"
           ]
         }
@@ -100,45 +97,47 @@
       "name": "사회",
       "items": [
         {
-          "title": "결별 요구한 동거녀 살해한 30대 긴급체포",
-          "summary": "교제 폭력 이력은 없어동거녀를 흉기로 살해한 30대 남성이 경찰에 붙잡혔다. 경기 일산동부경찰서는 살인 혐의로 30대 남성 A씨를 붙잡아 조사 중이라고 1일 밝혔다. A씨는 지난달..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/society/12247672",
-          "publishedAt": "2027-01-01T02:48:40+00:00",
+          "title": "“점심 200인분 쏠게요” 김장훈, 기름 닦으러 제주도로 날아갔다",
+          "summary": "가수 김장훈이 1일 자신의 SNS에 제주 해안 기름 제거 작업에 참여하기 위해 제주로 출발한다는 글과 함께 공항에서 찍은 사진을 올렸다.…",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202701011748001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "publishedAt": "2027-01-01T08:48:00+00:00",
+          "sourceCount": 6,
+          "otherSources": [
+            "SBS",
+            "노컷뉴스",
+            "동아일보",
+            "매일경제",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "결별 요구한 여자친구 살해 혐의… 30대 남성 긴급체포",
+          "summary": "국민일보 제작 이미지 동거하던 여자친구가 결별을 요구하자 살해한 혐의를 받는 30대 남성이 경찰에 붙잡혔다.…",
+          "source": "국민일보",
+          "link": "https://www.kmib.co.kr/article/20270101500194",
+          "publishedAt": "2027-01-01T04:29:32+00:00",
           "sourceCount": 6,
           "otherSources": [
             "SBS",
             "경향신문",
-            "서울신문",
+            "매일경제",
             "연합뉴스",
             "조선일보"
           ]
         },
         {
-          "title": "익산서 외국인 여성 2명 둔기 피습⋯1명 사망·용의자도 숨져",
-          "summary": "국민일보DB 전북 익산의 한 주택에서 20대 외국인 여성 2명이 둔기에 맞아 1명이 숨지고 1명이 크게 다쳤다.…",
-          "source": "국민일보",
-          "link": "https://www.kmib.co.kr/article/20270101500133",
-          "publishedAt": "2027-01-01T02:07:23+00:00",
+          "title": "제주 한림항 어선 화재 4시간만 진압…인명피해 없어",
+          "summary": "새해 첫 날 제주 한림항에서 발생한 어선 화재가 4시간여 만에 인명피해 없이 진압됐다. 1일 제주해양경찰서와 제주소방안전본부에 따르면 이날 오후 2시28분께 제주시 한림항에서 발생..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/society/12247730",
+          "publishedAt": "2027-01-01T06:56:32+00:00",
           "sourceCount": 5,
-          "otherSources": [
-            "SBS",
-            "경향신문",
-            "매일경제",
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "서울대 구글 메일 이용자 개인정보 유출…대학가 해킹 '비상'",
-          "summary": "최근 서울대학교 구글 이메일을 이용하는 학내 구성원들의 개인정보가 유출된 것으로 확인됐다.",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270101035300004",
-          "publishedAt": "2027-01-01T02:20:54+00:00",
-          "sourceCount": 4,
           "otherSources": [
             "경향신문",
             "국민일보",
-            "서울신문"
+            "노컷뉴스",
+            "연합뉴스"
           ]
         }
       ]
@@ -148,41 +147,43 @@
       "name": "국제",
       "items": [
         {
-          "title": "트럼프, 캐나다 車 관세 35%로 올리기로…\"한국도 흑자국\" 거론",
-          "summary": "도널드 트럼프 미국 대통령이 캐나다에 대한 승용차 관세를 35%로 올리고, 자동차 부품에도 같은 세율을 부...",
+          "title": "침묵 깬 쿠바 실권자 라울 카스트로 \"모든 난관 극복할 수 있어\"",
+          "summary": "쿠바 정권의 실질적 일인자이자 쿠바 혁명의 설계자 중 한 명인 라울 카스트로 전 쿠바...",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270101015351071",
-          "publishedAt": "2026-12-31T23:51:27+00:00",
-          "sourceCount": 4,
+          "link": "https://www.yna.co.kr/view/AKR20270101059552009",
+          "publishedAt": "2027-01-01T16:08:21+00:00",
+          "sourceCount": 5,
           "otherSources": [
-            "SBS",
             "경향신문",
+            "매일경제",
+            "서울신문",
             "조선일보"
           ]
         },
         {
-          "title": "트럼프 “이란 폭격 재개 아직 결정 안 해”",
-          "summary": "AFP연합뉴스도널드 트럼프 미국 대통령이 이란에 대한 대규모 폭격을 재개할지 아직 결정하지 않았다고 밝혔다.…",
+          "title": "인도령 카슈미르 눈사태 사망자 65명 넘어···추가 폭설 예보",
+          "summary": "31일(현지시간) 눈사태로 고립된 인도령 카슈미르의 다와르 마을에 주민들이 모여 있다.…",
           "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202701010843001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
-          "publishedAt": "2026-12-31T23:43:00+00:00",
-          "sourceCount": 4,
+          "link": "https://www.khan.co.kr/article/202701011437001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
+          "publishedAt": "2027-01-01T05:37:00+00:00",
+          "sourceCount": 5,
           "otherSources": [
             "SBS",
-            "연합뉴스",
-            "한겨레"
+            "동아일보",
+            "매일경제",
+            "연합뉴스"
           ]
         },
         {
-          "title": "폴란드 “30년전 국경 내놓으란 러시아, 우크라 핵탄두부터 반환하라”",
-          "summary": "러시아 외무장관 나토 억지 요구하자 부다페스트 양해각서 이전 복귀 응수 “회수 핵탄두 1800기 내놓는게 먼저”폴란드 외무장관이 러시아가 1994년으로 돌아가 우크라이나에 수천 기..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/world/12247668",
-          "publishedAt": "2027-01-01T02:25:39+00:00",
+          "title": "새해 첫날 가자지구 공습에 15명 사망…아이젠코트 취임 후 최다",
+          "summary": "새해 첫날인 1일(현지시간) 가자지구에서 이스라엘군의 공습과 총격으로 어린이 2명을 포함해 15명이 숨졌...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20270101069500108",
+          "publishedAt": "2027-01-01T13:08:18+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "경향신문",
-            "연합뉴스"
+            "SBS",
+            "동아일보"
           ]
         }
       ]
@@ -192,36 +193,37 @@
       "name": "IT·과학",
       "items": [
         {
-          "title": "정재헌 SKT 대표 \"따뜻한 패기로 통신 혁신·AI 사업화\"",
-          "summary": "정재헌 SK텔레콤 대표는 \"전 구성원이 '따뜻한 패기'를 갖고 원팀(One Team)으로 뭉쳐, AI가 여는 새로운 기회를 통신 혁신과 AI 사업화 결실로 이어가자\"고 말했다.정 대표는 1일 신년사를 통해 올해 경영 방향으로 △통신 영역의 AI",
-          "source": "아이뉴스24",
-          "link": "https://www.inews24.com/view/9994342",
-          "publishedAt": "2027-01-01T01:49:37+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "배경훈 부총리 \"세계적 AI 강국으로 확고히 자리매김할 것\"",
-          "summary": "배경훈 부총리 겸 과학기술정보통신부 장관은 1일 신년사를 통해 \"대한민국이 세계적인 인공지능(AI) 강국으로 확고히 자리매김할 수 있도록 하겠다\"고 밝혔다.배 부총리는 \"AI는 이제 하나의 기술을 넘어 산업 전반의 혁신을 이",
-          "source": "아이뉴스24",
-          "link": "https://www.inews24.com/view/9994344",
-          "publishedAt": "2027-01-01T01:50:52+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "배경훈 부총리 \"AI 강국 굳힌다…프론티어 AI 개발 착수”",
-          "summary": "[지디넷코리아]배경훈 부총리 겸 과학기술정보통신부 장관이 새해 독자 AI 모델의 경쟁력을 끌어올리고 세계 최고 수준의 기술력을 겨루는 프론티어 AI 개발에 본격적으로 나서겠다고 밝혔다.배 부총리는 1일 신년사를 통해 “대한민국이 세계적인 AI 강국으로 확고히 자리매김할 수 있도록 하겠다”며 “지난해 개발·공개한 세계적 수준의 독자 AI 모델의 경쟁력을 한층 더 높이는 한편, 글로벌 선도 모델과 어깨를 나란히 할 프론티어 AI 개발에도 본격 착수하겠다”고 말했다.지난해 대규모 GPU 확보와 AI 데이터센터 특별법 제정, 독자 AI 모델 개발을 통해 AI 강국으로 도약할 기반을 마련했다면 새해에는 이를 경제성장과 국민이 체감할 수 있는 성과로 연결하겠다는 구상이다.배 부총리는 “우리만의 독자 AI 모델을 개발하고 성능을 고도화하여 대한민국이 AI 3강의 역량을 갖추고 있음을 세계에 보여주었다”며 “과학기술과 AI가 대한민국 경제의 새로운 성장동력이 되고, 국민의 일상에 실질적인 변화를 가져올 수 있도록 하겠다”고 강조했다.배 부총리는 “AI는 이제 하나의 기술을 넘어 산업 전반의 혁신을 이끌고 국가의 미래 경쟁력을 좌우하는 핵심 자산”이라고 진단했다.AI 인프라 확보를 위해 AI 데이터센터 특별법 시행을 계기로 데이터센터의 신속한 구축과 안정적인 운영을 지원하고 민간 투자를 촉진하겠다고 밝혔다.피지컬 AI 분야에서는 핵심기술 국산화와 산업 현장 실증을 본격화해 세계 1강에 도전한다.AI 확산에 따른 보안 위협에도 대응한다.…",
+          "title": "정재헌 SKT CEO \"통신·AI 결합이 경쟁력…사업화 확대\"",
+          "summary": "[지디넷코리아]정재헌 SK텔레콤 최고경영자(CEO)가 새해 통신 사업 전반에 인공지능(AI)을 접목하고 AI 사업화를 확대하겠다고 밝혔다.정재헌 CEO는 1일 신년사를 통해 \"고객이 체감할 때까지 상품·서비스부터 마케팅, 네트워크까지 새롭게 바꾸자\"고 말했다.정 CEO는 지난해를 이용자 신뢰를 되찾고 실적 회복의 기반을 다진 한 해로 평가했다.…",
           "source": "ZDNet코리아",
-          "link": "https://zdnet.co.kr/view/?no=20261231182209",
-          "publishedAt": "2026-12-31T15:01:02+00:00",
+          "link": "https://zdnet.co.kr/view/?no=20270101103823",
+          "publishedAt": "2027-01-01T02:55:11+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "아이뉴스24",
+            "연합뉴스"
+          ]
+        },
+        {
+          "title": "김성수 SK브로드밴드 사장 \"AI로 일하는 방식·사업 구조 혁신\"",
+          "summary": "[지디넷코리아]김성수 SK브로드밴드 사장이 새해 인공지능(AI)으로 일하는 방식과 사업 구조를 바꾸고 미래 성장동력 발굴에 나서겠다고 밝혔다.김성수 사장은 1일 신년사를 통해 \"창립 30주년의 저력 위에 과감한 혁신을 더해, 새로운 30년을 여는 'New 브로드밴드'를 만들자\"고 말했다.김 사장은 지난해 어려운 경영 환경에서도 역대 최고 재무 성과를 거두고 중대재해·대형 장애·보안사고가 한 건도 없는 '3제로(Zero)'를 달성한 점을 높이 평가했다.…",
+          "source": "ZDNet코리아",
+          "link": "https://zdnet.co.kr/view/?no=20270101110329",
+          "publishedAt": "2027-01-01T02:55:28+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "테크M"
+            "연합뉴스"
+          ]
+        },
+        {
+          "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+          "summary": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.…",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20270101000046",
+          "publishedAt": "2027-01-01T01:02:36+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "ZDNet코리아"
           ]
         }
       ]
@@ -230,17 +232,6 @@
       "id": "crypto",
       "name": "가상화폐",
       "items": [
-        {
-          "title": "경찰, 빗썸 ‘코인 불법 대여’ 의혹 수사…관계자 피의자 조사",
-          "summary": "국내 가상자산 거래소 빗썸이 대부업 등록 없이 코인 대여 사업을 했다는 의혹에 대해 경찰이 수사에 나섰다.…",
-          "source": "서울신문",
-          "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500031",
-          "publishedAt": "2027-01-01T00:39:32+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "조선일보"
-          ]
-        },
         {
           "title": "작년 43% 떨어진 비트코인…새해엔 1억원 다시 넘을까",
           "summary": "지난해 43%가량 떨어진 비트코인이 새해에는 반등해 투자자들의 손실을 줄여줄 수 있을지 관심이 쏠린다.",
@@ -253,11 +244,20 @@
           ]
         },
         {
-          "title": "세금은 2년뒤, 거래정보는 지금부터...가상자산 과세 인프라 본격 가동",
-          "summary": "가상자산 소득에 대한 과세 시행이 오는 2029년으로 유예된 가운데 시장에는 거래정보 관리 체계가 본격적으로 도입됐다.…",
-          "source": "테크M",
-          "link": "https://www.techm.kr/news/articleView.html?idxno=158836",
-          "publishedAt": "2027-01-01T09:00:00+00:00",
+          "title": "“비트코인 4월을 기대하라” MVRV가 가리키는 가격은?",
+          "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 2026년에 이미 저점을 찍었으며 본격적인 회복은 2027년 4월부터 시작된다는 분석이 나왔다.…",
+          "source": "블록미디어",
+          "link": "https://www.blockmedia.co.kr/archives/1185989?utm_source=general&utm_medium=rss",
+          "publishedAt": "2027-01-01T13:24:28+00:00",
+          "sourceCount": 1,
+          "otherSources": []
+        },
+        {
+          "title": "비트코인 2027년 전망, 1만~14만달러…극단적 약세론 극복이 과제",
+          "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 올해 어떤 움직임을 보일 것인가? 양자 패닉 이후 형성된 극단적 약세론자들은 1만달러 주장을 서슴지 않는다.…",
+          "source": "블록미디어",
+          "link": "https://www.blockmedia.co.kr/archives/1185979?utm_source=general&utm_medium=rss",
+          "publishedAt": "2027-01-01T12:21:34+00:00",
           "sourceCount": 1,
           "otherSources": []
         }
@@ -268,36 +268,36 @@
       "name": "문화·스포츠",
       "items": [
         {
-          "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
-          "summary": "영화 '어벤져스: 둠스데이'(이하 '둠스데이')가 개봉 17일 차인 1일 관객 수 500만명을 넘어섰다.",
+          "title": "프로농구 DB, 21점 열세 뒤집고 4연패 탈출…알바노 36점",
+          "summary": "프로농구 원주 DB가 20점 넘는 열세를 뒤집는 대역전승으로 연패를 끊어내며 2027년을 기분 좋게 시작했다.",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270101026000005",
-          "publishedAt": "2027-01-01T00:12:14+00:00",
+          "link": "https://www.yna.co.kr/view/AKR20270101053151007",
+          "publishedAt": "2027-01-01T09:10:35+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "경향신문"
+            "조선일보"
           ]
         },
         {
-          "title": "강유정 문체부 장관 신년사 “‘대체불가 문화강국’으로 나아가겠다”",
-          "summary": "연합뉴스강유정 문화체육관광부 장관은 1일 신년사에서 “사람을 가장 먼저 생각하는 문화 정책으로 ‘대체불가 문화강국’ 대한민국을 향해 나아가겠다”고 밝혔다.강 장관은 “세계 무대에서 빛을 발하고 있는 대한민국 문화의 성과와 결실이 일부에 머무르지 않고 문화예술 현장과 국민 모두에게 고르게 닿을 수 있게 하겠다”며 “문화가 성장하···…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202701011057001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
-          "publishedAt": "2027-01-01T01:57:00+00:00",
+          "title": "‘EPL 최연소 득점’ 다우먼, 17세 생일에 아스널과 프로 계약",
+          "summary": "잉글랜드 프로축구 프리미어리그(EPL) 최연소 득점 기록을 세운 유망주 맥스 다우먼이 17세 생일에 소속팀 아스널과 첫 프로 계약을 체결했다.아스널은 2026년 마지막 날인 12월31일(현지 시간) 다우먼과 프로 계약을 맺었다고 발표했다.이날은 2009년생 다우먼의 만 17세 생이었다.구단은 계약 기간에 대해선 구체적으로 밝히지 않으면서 ‘장기’라고 설명했다.BBC 등 현지 매체는 다우먼의 계약 기간이 2029년 6월까지며, 2031년까지 2년 연장 옵션이 포함돼 있다고 전했다.8세에 아스널 유소년 아카데미에 입단한 다우먼은 13세에 아스널 18세 이하(U-18) 팀에서 뛰며 재능을 인정받았다.14세에는 유소년 리그 역사상 최연소 득점자로 이름을 알리기도 했다.측면 공격 자원인 다우먼은 아스널 1군에도 조기 호출돼 공식전 25경기에서 3골을 넣었다.또 EPL 최연소 득점(16세73일)과 최연소 선발 출전 및 우승(16세 44일)을 달성하고, 유럽축구연맹(UEFA) 챔피",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Sports/article/all/20270101/135302570/1",
+          "publishedAt": "2027-01-01T05:58:48+00:00",
           "sourceCount": 2,
           "otherSources": [
             "연합뉴스"
           ]
         },
         {
-          "title": "가수 비, 미얀마 공연 논란에 \"정치적 목적없는 민간 문화 행사\"",
-          "summary": "가수 비(본명 정지훈)가 내전 중인 미얀마에서 새해맞이 공연에 출연한 것을 두고 논란이 일자 \"정치적 목적이 ...",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270101028500005",
-          "publishedAt": "2027-01-01T01:08:19+00:00",
+          "title": "있지 류진, 접촉사고로 ‘고딩형사’ 무대인사 불참…“크게 다치진 않아”",
+          "summary": "영화 에서 우등생 ‘설아’ 역을 맡은 그룹 있지(ITZY)의 류진.…",
+          "source": "경향신문",
+          "link": "https://www.khan.co.kr/article/202701011338001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=culture_news",
+          "publishedAt": "2027-01-01T04:38:00+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "경향신문"
+            "연합뉴스"
           ]
         }
       ]
@@ -307,186 +307,186 @@
     {
       "id": "ai",
       "name": "AI·인공지능",
-      "phrase": "두산 박정원 적기 투자로 AI 시대 성장 기반",
-      "sentence": "박정원 두산그룹 회장은 1일 신년사에서 \"적기 투자와 차질 없는 실행으로 AI(인공지능) 시대 성장 기반을 공...",
+      "phrase": "구글·AI 계정 20여개 빌려줘",
+      "sentence": "인공지능(AI)을 이용해 세무사 시험에서 부정행위를 저질렀다고 자백한 수석 합격자 ‘세무냥이’ 한원석(34)씨가 여자친구와 가족으로부터 구글·AI 계정 20여개를…",
       "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20270101031700003"
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500146"
     },
     {
       "id": "politics",
       "name": "정치",
       "phrase": "새해 첫날 현충원 참배",
-      "sentence": "이재명 대통령이 새해 첫 일정으로 현충원을 방문해 참배했습니다.",
+      "sentence": "이재명 대통령은 1일 국립서울현충원을 참배하는 것으로 2027년 새해 공식 일정을 시작했다.",
       "articleCount": 250,
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919445"
+      "link": "https://www.yna.co.kr/view/AKR20270101021900001"
     },
     {
       "id": "world",
       "name": "국제정세",
-      "phrase": "카타르·오만 긴급 중재",
-      "sentence": "미국이 다시 이란에 대규모 공습을 검토하고 있다는 보도가 나온 상황에서 트럼프 미국 대통령은 아직 결정을 내리지 않았다고 밝혔습니다.",
+      "phrase": "이란 대규모 폭격 재개 여부에 아직 결정 안해",
+      "sentence": "도널드 트럼프 미국 대통령은 이란에 대규모 폭격을 재개할지 여부와 관련해 \"아직 결정을 내리지 않았다\"고 ...",
       "articleCount": 250,
-      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919080"
-    },
-    {
-      "id": "trade",
-      "name": "수출·관세",
-      "phrase": "캐나다 車 관세 35%로 올리기로",
-      "sentence": "도널드 트럼프 미국 대통령이 캐나다에 대한 승용차 관세를 35%로 올리고, 자동차 부품에도 같은 세율을 부...",
-      "articleCount": 127,
-      "link": "https://www.yna.co.kr/view/AKR20270101015351071"
-    },
-    {
-      "id": "education",
-      "name": "교육",
-      "phrase": "탄핵 철회 않으면 8일 2차 총궐기",
-      "sentence": "한수빈 기자조희대 대법원장 탄핵소추에 반발해 집단행동을 주도하고 있는 대학생들이···…",
-      "articleCount": 115,
-      "link": "https://www.khan.co.kr/article/202612312033015/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
+      "link": "https://www.yna.co.kr/view/AKR20270101005500071"
     },
     {
       "id": "sports",
       "name": "스포츠",
-      "phrase": "대전보다 66억 덜 쓰고 K리그 제패",
-      "sentence": "프로축구 FC서울이 '연봉 지출 1위' 대전하나시티즌보다 66억원이나 덜 쓰고 2026시즌 K리그1 우승을 차...",
-      "articleCount": 115,
-      "link": "https://www.yna.co.kr/view/AKR20261231039800007"
+      "phrase": "3세대 옵티머스 로봇 공개 원격 조종 없었다",
+      "sentence": "미국 캘리포니아주 팰로앨토 테슬라 기술본부의 야외 축구장.",
+      "articleCount": 157,
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500116"
+    },
+    {
+      "id": "trade",
+      "name": "수출·관세",
+      "phrase": "작년 수출 1조2천억달러·세계 4위 반열",
+      "sentence": "지난해 한국 수출이 1조2천억달러에 육박하는 실적을 내며 역대 최대 기록을 달성했다.",
+      "articleCount": 139,
+      "link": "https://www.yna.co.kr/view/AKR20270101023953003"
     },
     {
       "id": "entertain",
       "name": "연예·문화",
-      "phrase": "미얀마 공연 논란에 정치적 목적없는 민간 문화",
-      "sentence": "가수 비(본명 정지훈)가 내전 중인 미얀마에서 새해맞이 공연에 출연한 것을 두고 논란이 일자 \"정치적 목적이 ...",
-      "articleCount": 112,
-      "link": "https://www.yna.co.kr/view/AKR20270101028500005"
+      "phrase": "가수 김장훈 기름 닦으로 제주도 출발",
+      "sentence": "가수 김장훈이 제주 해안가 대규모 폐유 유입 사태 해결을 위해 방제 작업에 동참한다고 밝혔다.…",
+      "articleCount": 122,
+      "link": "https://www.donga.com/news/Society/article/all/20270101/135303447/1"
     },
     {
-      "id": "realestate",
-      "name": "부동산",
-      "phrase": "홍지선 국토장관 주택공급 전격전",
-      "sentence": "홍지선 국토교통부 장관은 새해 공공과 민간의 공급역량을 총동원해 주택 공급에 속도를 내며 주거 안정에 힘쓰겠다...",
-      "articleCount": 109,
-      "link": "https://www.yna.co.kr/view/AKR20270101023300003"
+      "id": "education",
+      "name": "교육",
+      "phrase": "대학가 해킹 비상",
+      "sentence": "최근 서울대학교 구글 이메일을 이용하는 학내 구성원들의 개인정보가 유출된 것으로 확인됐다.",
+      "articleCount": 119,
+      "link": "https://www.yna.co.kr/view/AKR20270101035300004"
     },
     {
       "id": "oil",
       "name": "유가·에너지",
-      "phrase": "휘발유 최고가격 1일부터 해제",
-      "sentence": "정부가 내년 1월 1일 자로 휘발유에 적용하던 최고 가격을 해제한다.",
-      "articleCount": 99,
-      "link": "https://www.chosun.com/economy/economy_general/2026/12/31/GVRGGOBXHE3GGYZYGZQTGNZUGE/"
-    },
-    {
-      "id": "stock",
-      "name": "증시",
-      "phrase": "세계부자 1위는? 머스크 웃고",
-      "sentence": "왼쪽부터 일론 머스트 테슬라 CEO, 젠슨 황 엔비디아 CEO, 이재용 삼성전자 회장 .AFP로이터연합뉴스 세계 최고 부자는 일론 머스크 테슬라·스페이스X 최고경…",
-      "articleCount": 94,
-      "link": "https://www.kmib.co.kr/article/20270101500103"
+      "phrase": "휘발유 최고가격제 1월 1일부로 해제",
+      "sentence": "정부는 최근 국제유가 안정 흐름을 고려해 그간 휘발유에 적용해온 최고가격을 내년 1월1일부로 해제하기로...",
+      "articleCount": 116,
+      "link": "https://www.yna.co.kr/view/AKR20261231135451003"
     },
     {
       "id": "semiconductor",
       "name": "반도체",
-      "phrase": "박정원 두산 회장 적기 투자·실행으로 AI",
-      "sentence": "박정원 두산그룹 회장이 “적기 투자와 차질 없는 실행으로 인공지능(AI) 시대 성장 기반을 공고히 하자”고 밝혔다.…",
-      "articleCount": 90,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500052"
+      "phrase": "노태문 삼성전자 사장",
+      "sentence": "노태문 삼성전자 대표이사 사장이 1일 한국전자정보통신산업진흥회(KEA) 신임 회장에 취임했다.",
+      "articleCount": 102,
+      "link": "https://www.yna.co.kr/view/AKR20270101030600003"
     },
     {
       "id": "industry",
       "name": "산업·기업",
-      "phrase": "카니 캐나다산 자동차 관세 35% 인상",
-      "sentence": "타스통신마크 카니 캐나다 총리가 도널드 트럼프 미국 대통령의 캐나다산 자동차 관세 인상 예고에 강하게 반발하며 대응을 경고했다.카니 총리는 지난달 31일(현지시간…",
-      "articleCount": 81,
-      "link": "https://www.khan.co.kr/article/202701011212001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world"
-    },
-    {
-      "id": "price",
-      "name": "물가·고용",
-      "phrase": "지난해 소비자물가 2.7% 상승",
-      "sentence": "정부, 새해 2.4%로 둔화 전망2026년 한 해 동안 소비자물가가 2.7% 뛰며 3년 만에 가장 높은 상승률을 기록했다.…",
-      "articleCount": 79,
-      "link": "https://www.khan.co.kr/article/202612312055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=economy_news"
+      "phrase": "캐나다 車관세 35%로 인상",
+      "sentence": "도널드 트럼프 미국 대통령이 캐나다에 대한 자동차 관세를 35%로 올린다고 31일(현지시간) 발표했다.",
+      "articleCount": 97,
+      "link": "https://www.yna.co.kr/view/AKR20270101015300071"
     },
     {
       "id": "health",
       "name": "건강·의료",
-      "phrase": "삼척서 일가족 3명 일산화탄소 중독 의심",
-      "sentence": "새해를 앞두고 한자리에 모여 고기를 구워 먹은 일가족이 일산화탄소(CO) 중독 의심 증세를 보여 병원으로 옮겨...",
-      "articleCount": 73,
-      "link": "https://www.yna.co.kr/view/AKR20270101012700062"
+      "phrase": "올해도 서울아산병원에 1억",
+      "sentence": "배우 김우빈 씨(38·사진)가 2027년 새해를 맞아 서울아산병원에 1억 원을 기부했다고 소속사 에이엠엔터테인먼트가 1일 밝혔다.…",
+      "articleCount": 96,
+      "link": "https://www.donga.com/news/People/article/all/20270101/135304283/2"
     },
     {
-      "id": "rate",
-      "name": "금리",
-      "phrase": "한은·예보 등 6개 기관 노조 광화문 집결",
-      "sentence": "한국은행과 예금보험공사 등 6개 기관 노동조합이 정부의 지방 이전 추진에 반발해 서울 광화문에서 대규모...",
-      "articleCount": 49,
-      "link": "https://www.yna.co.kr/view/AKR20261231079551002"
+      "id": "realestate",
+      "name": "부동산",
+      "phrase": "익산서 외국인 여성 2명 둔기 피습⋯1명",
+      "sentence": "국민일보DB 전북 익산의 한 주택에서 20대 외국인 여성 2명이 둔기에 맞아 1명이 숨지고 1명이 크게 다쳤다.…",
+      "articleCount": 92,
+      "link": "https://www.kmib.co.kr/article/20270101500133"
     },
     {
-      "id": "crypto",
-      "name": "가상자산",
-      "phrase": "빗썸 코인 불법 대여 의혹 수사",
-      "sentence": "국내 가상자산 거래소 빗썸이 대부업 등록 없이 코인 대여 사업을 했다는 의혹에 대해 경찰이 수사에 나섰다.…",
-      "articleCount": 34,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500031"
+      "id": "stock",
+      "name": "증시",
+      "phrase": "세계 부자 1위 머스크",
+      "sentence": "일론 머스크 테슬라·스페이스X 최고경영자(CEO)가 세계 최고 부자 자리를 지켰다.",
+      "articleCount": 74,
+      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500100"
+    },
+    {
+      "id": "price",
+      "name": "물가·고용",
+      "phrase": "작년 물가상승률 2.7%",
+      "sentence": "2026년 소비자물가가 3년 만에 가장 큰 폭으로 올랐다.",
+      "articleCount": 69,
+      "link": "https://www.mk.co.kr/news/economy/12247184"
     },
     {
       "id": "science",
       "name": "우주·과학",
-      "phrase": "오태석 우주청장 2027년 대체불가 우주항공",
-      "sentence": "오태석 우주항공청장이 2027년 새해를 맞아 \"대한민국이 '대체 불가 우주항공 강국'으로 도약할 수 있도록 최...",
-      "articleCount": 34,
-      "link": "https://www.yna.co.kr/view/AKR20261231132800017"
+      "phrase": "스페이스X 이어 스타클라우드 우주 데이터센터",
+      "sentence": "미국 정부가 스페이스X에 이어 스타트업 스타클라우드의 대규모 우주 인공지능(AI) 데이터센터도 승인해...",
+      "articleCount": 46,
+      "link": "https://www.yna.co.kr/view/AKR20270101004900091"
+    },
+    {
+      "id": "rate",
+      "name": "금리",
+      "phrase": "11년만의 최대 강세 유로·엔 약세속 원화 반등",
+      "sentence": "미국 달러화 가치가 작년 한 해 9.3% 오르며 2015년 이후 가장 큰 폭으로 상승했다.",
+      "articleCount": 45,
+      "link": "https://www.mk.co.kr/news/world/12247813"
     },
     {
       "id": "climate",
       "name": "환경·기후",
-      "phrase": "김성환 재생에너지 대보급 속도",
-      "sentence": "김성환 기후에너지환경부 장관은 올해 재생에너지 대보급에 속도를 내고, 내연차 전환지원금 확대 등을 통해 신차 10대 중 3대를 전기차로 전환하겠다고 밝혔다.…",
+      "phrase": "거실서 숯불구이⋯ 삼척서 일가족 3명",
+      "sentence": "새해를 맞아 삼척의 한 주택 거실에서 숯불 구이를 해 먹은 일가족 3명이 일산화탄소(CO) 중독 의심 증세로 병원으로 이송됐다.…",
+      "articleCount": 34,
+      "link": "https://www.kmib.co.kr/article/20270101500020"
+    },
+    {
+      "id": "telecom",
+      "name": "통신",
+      "phrase": "서울역 진입하던 KTX",
+      "sentence": "(서울=연합뉴스) 김채린 기자 강민지 고운선 수습기자 = 새해 첫날인 1일 오후 9시 26분께 서울역으로 진입하던 KTX 열차가 선로에 무단 진...",
       "articleCount": 33,
-      "link": "https://view.asiae.co.kr/article/2027010109332689479"
+      "link": "https://www.yna.co.kr/view/AKR20270101070100004"
     },
     {
       "id": "retail",
       "name": "유통·소비",
       "phrase": "롯데百 연말 카운트다운에 5만명",
       "sentence": "롯데백화점은 작년 12월 31일 서울 중구 롯데백화점 본점 일대에서 개최한 연말 카운트다운 행사 '더 카운트다...",
-      "articleCount": 31,
+      "articleCount": 30,
       "link": "https://www.yna.co.kr/view/AKR20270101019051030"
+    },
+    {
+      "id": "crypto",
+      "name": "가상자산",
+      "phrase": "작년 43% 떨어진 비트코인",
+      "sentence": "지난해 43%가량 떨어진 비트코인이 새해에는 반등해 투자자들의 손실을 줄여줄 수 있을지 관심이 쏠린다.",
+      "articleCount": 25,
+      "link": "https://www.yna.co.kr/view/AKR20261229168000002"
     },
     {
       "id": "labor",
       "name": "노동",
       "phrase": "김영훈 정년 연장 미룰 수 없어",
       "sentence": "김영훈 고용노동부 장관은 1일 국회의 법정 정년 연장 입법 논의를 적극적으로 지원하고 상생 고용 방안을 만들겠...",
-      "articleCount": 30,
+      "articleCount": 23,
       "link": "https://www.yna.co.kr/view/AKR20261231108500530"
-    },
-    {
-      "id": "telecom",
-      "name": "통신",
-      "phrase": "정재헌 SKT 사장 통신 AX 전환",
-      "sentence": "정재헌 SK텔레콤[017670](SKT) 사장(CEO)은 올해 통신 사업을 인공지능(AI)으로 전환하고, AI...",
-      "articleCount": 28,
-      "link": "https://www.yna.co.kr/view/AKR20270101035000017"
-    },
-    {
-      "id": "game",
-      "name": "게임",
-      "phrase": "올해도 4300 ∼ 9000선 롤러코스피⋯",
-      "sentence": "‘싸지만 서두르지 말라.’ 국내 주요 증권사가 전망하는 2027년 증시 대응 방법이다.",
-      "articleCount": 25,
-      "link": "https://www.kmib.co.kr/article/20261231501728"
     },
     {
       "id": "fx",
       "name": "환율",
       "phrase": "유로·엔 약세 속 원화는 반등",
       "sentence": "미국 달러화 가치가 작년 한해 9.3% 오르며 2015년 이후 가장 큰 폭으로 상승했다.",
-      "articleCount": 14,
+      "articleCount": 20,
       "link": "https://www.yna.co.kr/view/AKR20270101015400009"
+    },
+    {
+      "id": "game",
+      "name": "게임",
+      "phrase": "손동준 기자의 교회 아재] 운전석에선 보이지",
+      "sentence": "AI 생성 이미지 지난 주말 아이를 태우고 아내를 데리러 가는 길.",
+      "articleCount": 20,
+      "link": "https://www.kmib.co.kr/article/20270101500347"
     }
   ],
   "topicCatalog": [
