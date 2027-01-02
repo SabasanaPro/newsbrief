@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-03T02:05:21+09:00",
+  "generatedAt": "2027-01-03T03:18:07+09:00",
   "categories": [
     {
       "id": "politics",
@@ -54,25 +54,26 @@
           "source": "SBS",
           "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920401",
           "publishedAt": "2027-01-02T08:11:00+00:00",
-          "sourceCount": 7,
+          "sourceCount": 8,
           "otherSources": [
             "경향신문",
+            "동아일보",
             "매일경제",
             "머니투데이",
             "서울신문",
-            "아시아경제",
-            "조선일보"
+            "아시아경제"
           ]
         },
         {
-          "title": "이재용, 삼성 사장단과 신년 만찬…새해 첫 경영 행보",
-          "summary": "이재용 삼성전자 회장이 2일 삼성그룹 계열사 사장단과 신년 만찬을 가지고 올해 경영 행보를 시작했다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/economy/tech_it/2027/01/02/MJRTMZBWMU2WCOBSGJRDQMJSGM/",
-          "publishedAt": "2027-01-02T13:54:42+00:00",
-          "sourceCount": 2,
+          "title": "이재용 회장, 삼성 사장단 50여명과 신년 만찬…새해 첫 경영 구상",
+          "summary": "이재용 삼성전자 회장이 2일 삼성 계열사 사장단과 신년 만찬을 했다.이 회장은 이 자리에서 신년 사업 전략을 논의할 것으로 보인다.이 회장과 삼성 사장단은 이날 오후 6시부터 서울 서초구 삼성전자 서초사옥에서 신년 만찬을 진행했다.만찬은 통상 2시간에서 2시간30분 가량 진행한다.이날 만찬에는 전영현 삼성전자 디바이스솔루션(DS) 부문장 부회장, 노태문 디바이스경험(DX) 부문장 사장, 최주선 삼성SDI 사장, 장덕현 삼성전기 사장, 이청 삼성디스플레이 사장 등 사장단 50여명이 참석한 것으로 전해졌다.이들은 경영 현황과 올해 추진할 사업별 핵심 전략 등의 내용이 담긴 영상을 시청한 것으로 알려졌다.삼성은 지난 2014년까지 고(故) 이건희 삼성 선대 회장의 생일인 1월9일에 맞춰 신년 사장단 만찬을 실시해 왔다.그러나 이 선대회장의 와병으로 2015~2016년에는 1월 중순에 열리는 신임 임원 만찬에 사장단도 함께 참석하는 방식으로 축소된 바 있다.그러다 지난 202",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Economy/article/all/20270102/135305456/1",
+          "publishedAt": "2027-01-02T10:05:46+00:00",
+          "sourceCount": 3,
           "otherSources": [
-            "머니투데이"
+            "머니투데이",
+            "조선일보"
           ]
         },
         {
@@ -98,9 +99,22 @@
           "source": "노컷뉴스",
           "link": "https://www.nocutnews.co.kr/news/6630208",
           "publishedAt": "2027-01-02T15:56:35+00:00",
-          "sourceCount": 3,
+          "sourceCount": 4,
           "otherSources": [
             "SBS",
+            "동아일보",
+            "연합뉴스"
+          ]
+        },
+        {
+          "title": "대구 서구 섬유공장서 화재…대응 2단계 발령",
+          "summary": "어젯밤 9시 50분쯤 대구 서구 중리동의 한 섬유공장에서 화재가 발생했습니다.소방당국은 화재 발생 20여 분만에 대응 1단계를 발령했고, 인근으…",
+          "source": "SBS",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920561",
+          "publishedAt": "2027-01-02T15:33:00+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "동아일보",
             "연합뉴스"
           ]
         },
@@ -115,17 +129,6 @@
             "SBS",
             "매일경제"
           ]
-        },
-        {
-          "title": "'체감 영하 32도 강추위' 설악산서 동상·낙상사고 잇따라",
-          "summary": "새해 첫 주말인 2일 설악산의 체감온도가 영하 32.3도까지 떨어지는 등 강원지역에 매서운 한파가 기승을 부리고 있는 가운데 설악산에서는 동상과 낙상 사고가 잇따랐다.…",
-          "source": "노컷뉴스",
-          "link": "https://www.nocutnews.co.kr/news/6630221",
-          "publishedAt": "2027-01-02T17:59:47+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "조선일보"
-          ]
         }
       ]
     },
@@ -133,6 +136,20 @@
       "id": "world",
       "name": "국제",
       "items": [
+        {
+          "title": "美·이스라엘 이란 공습… “최고 지도자 모즈타바 표적”",
+          "summary": "미국과 이스라엘이 새해 첫날 이란에 대한 대규모 군사 작전을 재개했다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/international/international_general/2027/01/02/GE4DAYLEME3GCYLBGFRTCMRVGE/",
+          "publishedAt": "2027-01-02T00:46:39+00:00",
+          "sourceCount": 5,
+          "otherSources": [
+            "SBS",
+            "매일경제",
+            "연합뉴스",
+            "한겨레"
+          ]
+        },
         {
           "title": "이란 “18개월 영아 등 최소 97명 사망, 389명 부상”",
           "summary": "이란 보건부는 2일(현지시간) 미국·이스라엘의 공습으로 이날 하루 동안 최소 97명이 숨지고 389명이 다쳤다고 엑스(X)를 통해 밝혔다.…",
@@ -148,29 +165,16 @@
           ]
         },
         {
-          "title": "'모든 폭탄의 어머니' 투하…단 1발로 '초토화'",
-          "summary": "호르무즈 해협의 이란 해군 요충지에는 미군이 가진 것 중 핵폭탄을 빼고 가장 강력한 폭탄이 떨어졌습니다.…",
-          "source": "SBS",
-          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920439",
-          "publishedAt": "2027-01-02T12:20:00+00:00",
-          "sourceCount": 4,
-          "otherSources": [
-            "연합뉴스",
-            "조선일보",
-            "한겨레"
-          ]
-        },
-        {
-          "title": "이란 대통령 “침략자들에 파괴적으로 대응할 것”",
-          "summary": "마수드 페제시키안 이란 대통령이 미국과 이스라엘의 공습 재개에 강력한 보복을 예고했다. 로이터통신 등에 따르면 페제시키안 대통령은 2일(현지시간) 국영매체를 통해 발표한 성명에서 ..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/world/12248013",
-          "publishedAt": "2027-01-02T06:38:02+00:00",
+          "title": "美 ‘모든 폭탄의 어머니’ 투하… 트럼프 “이란 공격 끝나려면 멀었다”",
+          "summary": "미국이 1일(현지 시각) 이란을 공습하며 ‘모든 폭탄의 어머니’로 불리는 초대형 비핵 폭탄을 투하했다. 미국 CNN은 당국자를 인용해 미군이 비핵 폭탄 GBU-43/B을 투입했다고 보도했다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/international/international_general/2027/01/02/HBQTIM3DGNTGCOBYHAYTKYTFGE/",
+          "publishedAt": "2027-01-02T02:13:18+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
             "연합뉴스",
-            "조선일보"
+            "한겨레"
           ]
         }
       ]
@@ -179,6 +183,17 @@
       "id": "tech",
       "name": "IT·과학",
       "items": [
+        {
+          "title": "곽노정 SK하이닉스 사장 “AI가 세상을 바꾸는 속도보다 변화 빨라야”",
+          "summary": "곽노정 SK하이닉스 사장이 AI 시대 기술 주도권을 지키기 위해 변화와 실행의 속도를 높일 것을 주문했다.…",
+          "source": "전자신문",
+          "link": "https://www.etnews.com/20270102000025",
+          "publishedAt": "2027-01-02T02:02:42+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "연합뉴스"
+          ]
+        },
         {
           "title": "인공지능의 질주, 차세대 비만치료제…올해의 과학 발견은?",
           "summary": "",
@@ -193,15 +208,6 @@
           "summary": "",
           "source": "한겨레",
           "link": "https://www.hani.co.kr/arti/science/future/1294634.html",
-          "publishedAt": null,
-          "sourceCount": 1,
-          "otherSources": []
-        },
-        {
-          "title": "새해 첫날 서울 영하 14도 ‘꽁꽁’…서해안·제주에는 폭설",
-          "summary": "",
-          "source": "한겨레",
-          "link": "https://www.hani.co.kr/arti/science/science_general/1294604.html",
           "publishedAt": null,
           "sourceCount": 1,
           "otherSources": []
@@ -246,24 +252,14 @@
       "name": "문화·스포츠",
       "items": [
         {
-          "title": "박지수 부상으로 올스타 페스티벌 불참…박소희 대체 발탁",
-          "summary": "박지수(KB스타즈)가 부상으로 여자프로농구 올스타 페스티벌에 불참한다. 대신 팬 투표 21위에 오른 박소희(하나은행)가 대체 선수로 합류한다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/sports/basketball/2027/01/02/GUZDMZBRMZSGINZZHAZGEYZSGE/",
-          "publishedAt": "2027-01-02T07:13:47+00:00",
-          "sourceCount": 2,
+          "title": "‘어깨 부상’ KB 박지수, 올스타전 출전 불발…박소희 대체 선발",
+          "summary": "여자프로농구 청주 KB국민은행의 대들보 박지수가 어깨 부상 여파로 올스타전에 나서지 못하게 됐다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Sports/article/all/20270102/135305153/1",
+          "publishedAt": "2027-01-02T03:33:19+00:00",
+          "sourceCount": 3,
           "otherSources": [
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "'슈퍼 루키' 이주영 결승 득점…프로농구 가스공사, 4연승 질주",
-          "summary": "프로농구 대구 한국가스공사가 파죽의 4연승을 내달리며 선두권에 더욱 가까워졌다.",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270102059000007",
-          "publishedAt": "2027-01-02T07:35:31+00:00",
-          "sourceCount": 2,
-          "otherSources": [
+            "연합뉴스",
             "조선일보"
           ]
         },
@@ -273,9 +269,21 @@
           "source": "연합뉴스",
           "link": "https://www.yna.co.kr/view/AKR20270102045400007",
           "publishedAt": "2027-01-02T04:46:13+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "동아일보",
+            "조선일보"
+          ]
+        },
+        {
+          "title": "강유림·이해란 42점 합작…여자농구 삼성생명, BNK 꺾고 공동 선두",
+          "summary": "여자농구 용인 삼성생명이 42점을 합작한 강유림과 이해란 ‘쌍포’ 활약 속에 부산 BNK를 꺾고 공동 선두가 됐다.삼성생명은 2일 용인체육관에서 열린 KB스타뱅킹 2026-27 여자프로농구 정규리그 홈 경기에서 BNK를 70-60으로 제압했다.시즌 10승(8패) 고지를 밟은 삼성생명은 청주 KB스타즈와 공동 선두를 형성했다.BNK는 시즌 10패(8승)째를 당했다.…",
+          "source": "동아일보",
+          "link": "https://www.donga.com/news/Sports/article/all/20270102/135305436/1",
+          "publishedAt": "2027-01-02T09:40:41+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "조선일보"
+            "연합뉴스"
           ]
         }
       ]
@@ -287,63 +295,63 @@
       "name": "정치",
       "phrase": "이란 대통령 침략자들에 파괴적으로 대응",
       "sentence": "마수드 페제시키안 이란 대통령은 2일(현지시간) 이란 공격을 재개한 미국과 이스라엘에 보복 대응을 예고했다.",
-      "articleCount": 240,
+      "articleCount": 250,
       "link": "https://www.yna.co.kr/view/AKR20270102056100109"
     },
     {
       "id": "world",
       "name": "국제정세",
-      "phrase": "트럼프 현대전서 유례 찾기 힘든 규모로 이란",
-      "sentence": "도널드 트럼프 미국 대통령이 새해 첫날 대이란 군사 공격 재개를 공식 확인했다.…",
-      "articleCount": 225,
-      "link": "https://www.chosun.com/international/international_general/2027/01/02/MY3TQNZYMJTGGMTDGM3GIZBXME/"
+      "phrase": "트럼프 모즈타바 하메네이 사망",
+      "sentence": "도널드 트럼프 미국 대통령은 2일(현지시간) 미국의 이란에 대한 군사공격 재개로 인해 이란 최고지도자 모즈...",
+      "articleCount": 250,
+      "link": "https://www.yna.co.kr/view/AKR20270103002900071"
     },
     {
       "id": "sports",
       "name": "스포츠",
-      "phrase": "정장 한 벌에 팔린 사이 영",
-      "sentence": "미국프로야구 메이저리그(MLB) 역사에는 돈이나 선수 대신 정장 한 벌, 저녁 식사, 살아있는 칠면조가 오간 ...",
-      "articleCount": 138,
-      "link": "https://www.yna.co.kr/view/AKR20270102045400007"
+      "phrase": "여자농구 삼성생명",
+      "sentence": "여자프로농구 용인 삼성생명이 안방에서 부산 BNK를 잡고 공동 선두로 도약했다.",
+      "articleCount": 147,
+      "link": "https://www.yna.co.kr/view/AKR20270102057251007"
     },
     {
       "id": "ai",
       "name": "AI·인공지능",
-      "phrase": "애인·가족에게 AI계정 20여개 빌려 부정행위",
-      "sentence": "세무사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 수석 합격자 한모(34)씨가 여자친구와 가족으로부터...",
-      "articleCount": 110,
-      "link": "https://www.yna.co.kr/view/AKR20270101055500004"
+      "phrase": "SK 곽노정 CEO AI가 세상 바꾸는",
+      "sentence": "SK하이닉스[000660]의 곽노정 대표이사(CEO)가 시장 변동과 불확실성이 더욱 커지는 상황에서 변화의 속...",
+      "articleCount": 118,
+      "link": "https://www.yna.co.kr/view/AKR20270102022600003"
     },
     {
       "id": "oil",
       "name": "유가·에너지",
       "phrase": "정부 국제유가 급등시 휘발유 최고가격제 재도입",
       "sentence": "정부가 미국과 이스라엘의 이란 공습 재개로 국제유가가 급등해 국내 휘발유 가격이 가파르게 오를 경우 휘발유 최...",
-      "articleCount": 106,
+      "articleCount": 117,
       "link": "https://www.yna.co.kr/view/AKR20270102058252003"
-    },
-    {
-      "id": "education",
-      "name": "교육",
-      "phrase": "고려대도 주민등록번호 등 교수·교직원 개인정보",
-      "sentence": "고려대학교에서 외부인의 불법 접근으로 교직원 등의 각종 개인정보가 유출된 사실이 2일 확인됐다.",
-      "articleCount": 85,
-      "link": "https://www.yna.co.kr/view/AKR20270102073000004"
     },
     {
       "id": "entertain",
       "name": "연예·문화",
       "phrase": "박보영·공명 연상연하 커플 탄생",
       "sentence": "배우 박보영(36)과 공명(32)이 교제 중이다.",
-      "articleCount": 78,
+      "articleCount": 103,
       "link": "https://www.yna.co.kr/view/AKR20270102043000005"
+    },
+    {
+      "id": "education",
+      "name": "교육",
+      "phrase": "고려대도 주민등록번호 등 교수·교직원 개인정보",
+      "sentence": "고려대학교에서 외부인의 불법 접근으로 교직원 등의 각종 개인정보가 유출된 사실이 2일 확인됐다.",
+      "articleCount": 101,
+      "link": "https://www.yna.co.kr/view/AKR20270102073000004"
     },
     {
       "id": "telecom",
       "name": "통신",
       "phrase": "서울역 진입하던 KTX",
       "sentence": "2026년 9월27일 서울역 승강장에 귀경 행렬이 이어지고 있다.",
-      "articleCount": 72,
+      "articleCount": 68,
       "link": "https://www.khan.co.kr/article/202701012316001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
     },
     {
@@ -351,7 +359,7 @@
       "name": "수출·관세",
       "phrase": "정부 국제유가 급등시 휘발유 최고가격제 재도입",
       "sentence": "산업통상부는 2일 '자원 수급상황 점검회의'를 긴급 개최하고 미국과 이스라엘의 이란 공습 재개가 국내 원유, ...",
-      "articleCount": 56,
+      "articleCount": 62,
       "link": "https://www.yna.co.kr/view/AKR20270102058251003"
     },
     {
@@ -359,7 +367,7 @@
       "name": "건강·의료",
       "phrase": "체감 영하 32도 강추위 설악산서",
       "sentence": "새해 첫 주말인 2일 설악산의 체감온도가 영하 32.3도까지 떨어지는 등 강원지역에 매서운 한파가 기승을 부리고 있는 가운데 설악산에서는 동상과 낙상 사고가 잇따…",
-      "articleCount": 48,
+      "articleCount": 59,
       "link": "https://www.nocutnews.co.kr/news/6630221"
     },
     {
@@ -367,7 +375,7 @@
       "name": "산업·기업",
       "phrase": "볼보코리아 고객 개인정보 해킹 유출 가능성",
       "sentence": "볼보자동차코리아가 해킹으로 일부 고객의 개인정보가 유출됐을 가능성이 있는 것으로 파악돼 조사에 나섰다.",
-      "articleCount": 47,
+      "articleCount": 50,
       "link": "https://www.yna.co.kr/view/AKR20270101064500003"
     },
     {
@@ -375,23 +383,23 @@
       "name": "부동산",
       "phrase": "중국 헝다 부동산 결국 파산",
       "sentence": "중국 부동산 위기를 상징하는 헝다(恒大·에버그란데) 그룹의 핵심 자회사가 파산했다.",
-      "articleCount": 37,
+      "articleCount": 45,
       "link": "https://www.chosun.com/international/international_general/2027/01/02/MUZWMMRSMEYTMNBUMI2GEOLBG4/"
     },
     {
       "id": "semiconductor",
       "name": "반도체",
-      "phrase": "삼성 사장단과 신년 만찬",
-      "sentence": "이재용 삼성전자 회장이 2일 삼성그룹 계열사 사장단과 신년 만찬을 가지고 올해 경영 행보를 시작했다.…",
-      "articleCount": 36,
-      "link": "https://www.chosun.com/economy/tech_it/2027/01/02/MJRTMZBWMU2WCOBSGJRDQMJSGM/"
+      "phrase": "삼성 사장단 50여명과 신년 만찬",
+      "sentence": "이재용 삼성전자 회장이 2일 삼성 계열사 사장단과 신년 만찬을 했다.이 회장은 이 자리에서 신년 사업 전략을 논의할 것으로 보인다.이 회장과 삼성 사장단은 이날…",
+      "articleCount": 42,
+      "link": "https://www.donga.com/news/Economy/article/all/20270102/135305456/1"
     },
     {
       "id": "stock",
       "name": "증시",
       "phrase": "자사주 소각 대신 현금배당",
       "sentence": "더블유게임즈가 미국 나스닥 상장 자회사 더블다운인터액티브(DDI)의 완전자회사화를 추진하면서 주주환원 정책도 바꾼다.…",
-      "articleCount": 36,
+      "articleCount": 38,
       "link": "https://www.bloter.net/news/articleView.html?idxno=682877"
     },
     {
@@ -399,16 +407,24 @@
       "name": "물가·고용",
       "phrase": "청년고용법안 등 일몰법안 8건",
       "sentence": "청년고용법안 등 일몰법안 8건, 처리 무산 위기 처했다",
-      "articleCount": 30,
+      "articleCount": 34,
       "link": "https://www.hani.co.kr/arti/politics/politics_general/1294567.html"
     },
     {
       "id": "science",
       "name": "우주·과학",
-      "phrase": "지구바라기 천리안위성 2기",
-      "sentence": "‘지구바라기’ 천리안위성 2기, 서로를 포착한 순간",
-      "articleCount": 23,
-      "link": "https://www.hani.co.kr/arti/science/science_general/1294157.html"
+      "phrase": "트럼프 이란 전쟁기계 파괴까지 작전 계속",
+      "sentence": "“미군은 이란의 전쟁 기계(Iran‘s war machine)를 파괴할 때까지 계속할 것이며, 오래 걸리지 않을 것이다(it won’t be long).”미국과…",
+      "articleCount": 30,
+      "link": "https://www.donga.com/news/Inter/article/all/20270102/135305647/1"
+    },
+    {
+      "id": "climate",
+      "name": "환경·기후",
+      "phrase": "방탄소년단 RM",
+      "sentence": "그룹 방탄소년단(BTS) RM이 영어로 소통해 달라는 일부 해외 팬들에게 소신을 밝혔다.RM은 지난 1일 팬 소통 플랫폼 위버스에서 라이브 방송을 진행하며 팬들에…",
+      "articleCount": 21,
+      "link": "https://www.donga.com/news/Culture/article/all/20270102/135305275/1"
     },
     {
       "id": "rate",
@@ -423,7 +439,7 @@
       "name": "가상자산",
       "phrase": "군사목표 달성까지 계속 공격 비트코인 46K",
       "sentence": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령이 이란에 대한 군사작전을 “모든 목표가 달성될 때까지 이어가겠다”고 밝혔다.…",
-      "articleCount": 19,
+      "articleCount": 18,
       "link": "https://www.blockmedia.co.kr/archives/1186212?utm_source=general&utm_medium=rss"
     },
     {
@@ -431,23 +447,15 @@
       "name": "유통·소비",
       "phrase": "인플루언서와 손 잡은 유통업계",
       "sentence": "취향 좇는 팔로어가 고객...인플루언서와 손 잡은 유통업계",
-      "articleCount": 16,
+      "articleCount": 18,
       "link": "https://www.hani.co.kr/arti/economy/consumer/1294629.html"
-    },
-    {
-      "id": "climate",
-      "name": "환경·기후",
-      "phrase": "세계 태양광 21% 늘어 원전 추월",
-      "sentence": "세계 태양광 21% 늘어 원전 추월…재생에너지, 석탄도 추월할까?",
-      "articleCount": 16,
-      "link": "https://www.hani.co.kr/arti/science/science_general/1294525.html"
     },
     {
       "id": "game",
       "name": "게임",
       "phrase": "소셜카지노 노린 까닭",
       "sentence": "글로벌 소셜카지노 시장이 줄어드는데도 국내 게임사들의 인수는 이어지고 있다.",
-      "articleCount": 10,
+      "articleCount": 13,
       "link": "https://www.bloter.net/news/articleView.html?idxno=682927"
     },
     {
@@ -455,7 +463,7 @@
       "name": "노동",
       "phrase": "한은·예보 등 6곳 노조 강제이전 철회하라",
       "sentence": "한은·예보 등 6곳 노조 “강제이전 철회하라”…광화문서 공동 집회",
-      "articleCount": 10,
+      "articleCount": 11,
       "link": "https://www.hani.co.kr/arti/economy/finance/1294520.html"
     },
     {
