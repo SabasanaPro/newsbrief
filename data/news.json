@@ -1,43 +1,45 @@
 {
-  "generatedAt": "2027-01-02T11:54:45+09:00",
+  "generatedAt": "2027-01-03T02:05:21+09:00",
   "categories": [
     {
       "id": "politics",
       "name": "정치",
       "items": [
         {
-          "title": "北김정은 기록영화서도 '강릉 침투사건'·'조국통일' 내용 삭제",
-          "summary": "북한 방송이 김정은 국무위원장 기록영화에서 '강릉 침투 사건' 관련 내용을 들어내고 '조국통일'이 언급된 부분...",
+          "title": "탄핵소추단, 曺측 '직무정지 가처분 검토'에 \"노골적 시간 끌기\"",
+          "summary": "더불어민주당이 주도하는 국회 조희대 대법원장 탄핵소추위원단은 2일 조 대법원장 측이 직무정지 효력정지 가처분 ...",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270101064100504",
-          "publishedAt": "2027-01-01T21:01:00+00:00",
-          "sourceCount": 3,
+          "link": "https://www.yna.co.kr/view/AKR20270102049700001",
+          "publishedAt": "2027-01-02T05:56:27+00:00",
+          "sourceCount": 4,
           "otherSources": [
             "SBS",
-            "조선일보"
+            "경향신문",
+            "한겨레"
           ]
         },
         {
-          "title": "김정은, 새해 첫날 금수산태양궁전 참배…딸 주애 2년 연속 한가운데 섰다",
-          "summary": "김정은 북한 국무위원장이 새해 첫날인 1일 딸 주애와 함께 금수산태양궁전을 참배했다.…",
+          "title": "안보실, 중동 상황 관련 긴급 NSC 실무조정회의 개최…기업·선박 안전 점검",
+          "summary": "2일(현지시간) 미국과 이스라엘 공습에 반격하는 이란 미사일이 이스라엘 서안지구 라말라에서 바라본 상공을 날아가고 있다.…",
           "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202701020823001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
-          "publishedAt": "2027-01-01T23:23:00+00:00",
+          "link": "https://www.khan.co.kr/article/202701021855001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news",
+          "publishedAt": "2027-01-02T09:55:00+00:00",
+          "sourceCount": 3,
+          "otherSources": [
+            "SBS",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "진보당, 美 '이란 공습'에 \"정부, 청해부대 우회파병 중단해야\"",
+          "summary": "진보당은 2일 미국의 이란 공습 재개를 규탄하며 정부에 청해부대 확대 배치 중단 및 파병 계획 전면 재검토를 ...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20270102032700001",
+          "publishedAt": "2027-01-02T01:46:15+00:00",
           "sourceCount": 3,
           "otherSources": [
             "SBS",
             "조선일보"
-          ]
-        },
-        {
-          "title": "북한 “미국, 불량배 행태에 국제질서 붕괴…가장 극악한 제국주의 국가”",
-          "summary": "북한 관영매체가 2일 미국의 쿠바 공습 등을 ‘불량배 행태’라고 비난하며 “힘없는 평화는 지킬 수 없다”고 주장했다. 군사력을 강화해야 한다는 주장으로 풀이된다. 노동당 기관지 노..",
-          "source": "매일경제",
-          "link": "https://www.mk.co.kr/news/world/12247976",
-          "publishedAt": "2027-01-02T02:24:25+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "SBS"
           ]
         }
       ]
@@ -47,35 +49,42 @@
       "name": "경제",
       "items": [
         {
-          "title": "주유소 휘발윳값 33주째 하락…경유 10개월만에 1천800원 밑돌아",
-          "summary": "전국 주유소 휘발유 가격이 33주 연속 내려 L(리터)당 1천800원 선에 바짝 다가섰다. 경유 가격은 1천7...",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270101064700003",
-          "publishedAt": "2027-01-01T21:00:01+00:00",
-          "sourceCount": 2,
+          "title": "정부 \"국제유가 급등시 휘발유 최고가격제 재도입\"",
+          "summary": "미국과 이스라엘의 이란 공격 재개에 정부가 휘발유 최고가격제를 다시 도입하는 방안을 검토하기로 했습니다.산업통상부는 오늘 오후 긴급회의를 열고 …",
+          "source": "SBS",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920401",
+          "publishedAt": "2027-01-02T08:11:00+00:00",
+          "sourceCount": 7,
           "otherSources": [
+            "경향신문",
+            "매일경제",
+            "머니투데이",
+            "서울신문",
+            "아시아경제",
             "조선일보"
           ]
         },
         {
-          "title": "韓, 작년 수출 역대 최대 1조1931억달러 ‘세계 4위’",
-          "summary": "지난해 한국이 1조2000억 달러에 육박하는 연간 수출액을 달성했다. 중국, 미국, 독일에 이어 사상 처음으로 세계 4위 수출 대국에 오를 것으로 전망된다.…",
-          "source": "동아일보",
-          "link": "https://www.donga.com/news/Economy/article/all/20270101/135304534/2",
-          "publishedAt": "2027-01-01T16:40:00+00:00",
+          "title": "이재용, 삼성 사장단과 신년 만찬…새해 첫 경영 행보",
+          "summary": "이재용 삼성전자 회장이 2일 삼성그룹 계열사 사장단과 신년 만찬을 가지고 올해 경영 행보를 시작했다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/economy/tech_it/2027/01/02/MJRTMZBWMU2WCOBSGJRDQMJSGM/",
+          "publishedAt": "2027-01-02T13:54:42+00:00",
           "sourceCount": 2,
           "otherSources": [
-            "한겨레"
+            "머니투데이"
           ]
         },
         {
-          "title": "국제유가 다시 100달러 넘나…트럼프, 이란 공습 재개",
-          "summary": "[미국-이란 공습 재개] 미국이 1일(현지시간) 이란에 대한 군사공격을 재개하면서 국제유가가 다시 배럴당 100달러를 넘어설 수 있다는 우려가 커졌다.…",
+          "title": "'이란 재공습'에 24시간 점검체계…최고가격제 재도입도 검토",
+          "summary": "(상보) 미국과 이스라엘이 이란 공습을 재개한 가운데 정부가 휘발유 최고가격제 재도입 가능성을 열어뒀다.…",
           "source": "머니투데이",
-          "link": "https://www.mt.co.kr/world/2027/01/02/2027010208383376867",
-          "publishedAt": "2027-01-01T23:50:06+00:00",
-          "sourceCount": 1,
-          "otherSources": []
+          "link": "https://www.mt.co.kr/economy/2027/01/02/2027010219041747208",
+          "publishedAt": "2027-01-02T10:10:47+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "SBS"
+          ]
         }
       ]
     },
@@ -84,42 +93,38 @@
       "name": "사회",
       "items": [
         {
-          "title": "서울역 진입 KTX, 선로 무단 진입자와 충돌…1명 병원 이송",
-          "summary": "​​​​ 새해 첫날인 1일 오후 9시 26분쯤 서울역으로 진입하던 KTX 열차가 선로에 무단 진입한 사람과 충돌하는 사고가 발생했다.…",
+          "title": "서울 종로 호스텔 입주 건물서 불…39명 대피",
+          "summary": "서울 종로구의 한 호스텔 입주 건물에서 불이 나 투숙객 등 39명이 대피했다.…",
           "source": "노컷뉴스",
-          "link": "https://www.nocutnews.co.kr/news/6630164",
-          "publishedAt": "2027-01-01T23:22:41+00:00",
-          "sourceCount": 5,
-          "otherSources": [
-            "경향신문",
-            "매일경제",
-            "연합뉴스",
-            "조선일보"
-          ]
-        },
-        {
-          "title": "새해 첫날 KTX 선로에 들어간 20대⋯충돌로 중상",
-          "summary": "새해 첫날 서울역으로 진입하던 KTX 열차가 선로에 무단으로 들어온 20대 남성과 충돌했다.…",
-          "source": "국민일보",
-          "link": "https://www.kmib.co.kr/article/20270101500413",
-          "publishedAt": "2027-01-01T13:46:44+00:00",
-          "sourceCount": 4,
+          "link": "https://www.nocutnews.co.kr/news/6630208",
+          "publishedAt": "2027-01-02T15:56:35+00:00",
+          "sourceCount": 3,
           "otherSources": [
             "SBS",
-            "매일경제",
             "연합뉴스"
           ]
         },
         {
-          "title": "트럼프, 새해 첫날 이란 공습 재개…테헤란 등 주요도시 폭발음",
-          "summary": "도널드 트럼프 미국 대통령이 새해 첫날인 1일(현지시간) 이란에 대한 공습을 감행했다. 수도 테헤란을 비롯해 이란의 주요 도시 곳곳이 표적이 된 것으로 관측되는 가운데 이란도 반격에 나섰다.…",
-          "source": "오마이뉴스",
-          "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003299378",
-          "publishedAt": "2027-01-01T23:59:51+00:00",
+          "title": "해맞이 후 남양주 천마산서 하산하던 10대 추락해 숨져",
+          "summary": "국민일보DB 10대 고등학생이 새해 첫날 해맞이 산행에 나섰다가 하산 중 추락해 숨졌다.…",
+          "source": "국민일보",
+          "link": "https://www.kmib.co.kr/article/20270102500031",
+          "publishedAt": "2027-01-02T05:22:17+00:00",
           "sourceCount": 3,
           "otherSources": [
-            "국민일보",
-            "노컷뉴스"
+            "SBS",
+            "매일경제"
+          ]
+        },
+        {
+          "title": "'체감 영하 32도 강추위' 설악산서 동상·낙상사고 잇따라",
+          "summary": "새해 첫 주말인 2일 설악산의 체감온도가 영하 32.3도까지 떨어지는 등 강원지역에 매서운 한파가 기승을 부리고 있는 가운데 설악산에서는 동상과 낙상 사고가 잇따랐다.…",
+          "source": "노컷뉴스",
+          "link": "https://www.nocutnews.co.kr/news/6630221",
+          "publishedAt": "2027-01-02T17:59:47+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "조선일보"
           ]
         }
       ]
@@ -129,41 +134,41 @@
       "name": "국제",
       "items": [
         {
-          "title": "트럼프 “현대전서 유례 찾기 힘든 규모로 이란 타격”",
-          "summary": "도널드 트럼프 미국 대통령이 새해 첫날 대이란 군사 공격 재개를 공식 확인했다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/international/international_general/2027/01/02/MY3TQNZYMJTGGMTDGM3GIZBXME/",
-          "publishedAt": "2027-01-02T00:12:53+00:00",
+          "title": "이란 “18개월 영아 등 최소 97명 사망, 389명 부상”",
+          "summary": "이란 보건부는 2일(현지시간) 미국·이스라엘의 공습으로 이날 하루 동안 최소 97명이 숨지고 389명이 다쳤다고 엑스(X)를 통해 밝혔다.…",
+          "source": "서울신문",
+          "link": "https://www.seoul.co.kr/news/newsView.php?id=20270102500028",
+          "publishedAt": "2027-01-02T11:56:44+00:00",
           "sourceCount": 5,
           "otherSources": [
             "SBS",
             "경향신문",
-            "매일경제",
-            "연합뉴스"
+            "연합뉴스",
+            "조선일보"
           ]
         },
         {
-          "title": "이스라엘 “이란 핵 프로그램 저지 목표”",
-          "summary": "이스라엘군은 미국과 이란 핵프로그램을 저지하기 위해 공습을 개시했다고 2일(현지 시각) 밝혔다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/international/international_general/2027/01/02/MVQTINDGMI4DEZBWMY3GCMBUMM/",
-          "publishedAt": "2027-01-02T00:15:09+00:00",
+          "title": "'모든 폭탄의 어머니' 투하…단 1발로 '초토화'",
+          "summary": "호르무즈 해협의 이란 해군 요충지에는 미군이 가진 것 중 핵폭탄을 빼고 가장 강력한 폭탄이 떨어졌습니다.…",
+          "source": "SBS",
+          "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920439",
+          "publishedAt": "2027-01-02T12:20:00+00:00",
+          "sourceCount": 4,
+          "otherSources": [
+            "연합뉴스",
+            "조선일보",
+            "한겨레"
+          ]
+        },
+        {
+          "title": "이란 대통령 “침략자들에 파괴적으로 대응할 것”",
+          "summary": "마수드 페제시키안 이란 대통령이 미국과 이스라엘의 공습 재개에 강력한 보복을 예고했다. 로이터통신 등에 따르면 페제시키안 대통령은 2일(현지시간) 국영매체를 통해 발표한 성명에서 ..",
+          "source": "매일경제",
+          "link": "https://www.mk.co.kr/news/world/12248013",
+          "publishedAt": "2027-01-02T06:38:02+00:00",
           "sourceCount": 4,
           "otherSources": [
             "SBS",
-            "매일경제",
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "미 언론 “이란 최고지도자 하메네이도 공습 표적”",
-          "summary": "미국과 이스라엘의 공습 이후인 2일(현지시간) 이란 테헤란에서 한 여성이 고 아야톨라 알리 하메네이 전 이란 최고지도자의 초상화를 들고 이란 국기를 흔들고 있다.…",
-          "source": "경향신문",
-          "link": "https://www.khan.co.kr/article/202701020938001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=kh_world",
-          "publishedAt": "2027-01-02T00:38:00+00:00",
-          "sourceCount": 4,
-          "otherSources": [
-            "매일경제",
             "연합뉴스",
             "조선일보"
           ]
@@ -175,32 +180,28 @@
       "name": "IT·과학",
       "items": [
         {
-          "title": "곽노정 SK하이닉스 사장 “AI가 세상을 바꾸는 속도보다 변화 빨라야”",
-          "summary": "곽노정 SK하이닉스 사장이 AI 시대 기술 주도권을 지키기 위해 변화와 실행의 속도를 높일 것을 주문했다.…",
-          "source": "전자신문",
-          "link": "https://www.etnews.com/20270102000025",
-          "publishedAt": "2027-01-02T02:02:42+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "연합뉴스"
-          ]
-        },
-        {
-          "title": "볼보코리아, 고객 개인정보 해킹 유출 가능성…“진심으로 사과”",
-          "summary": "볼보자동차코리아가 해킹으로 일부 고객의 개인정보가 유출됐을 가능성이 있는 것으로 파악돼 조사에 나섰다.…",
-          "source": "전자신문",
-          "link": "https://www.etnews.com/20270102000023",
-          "publishedAt": "2027-01-02T01:10:37+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "연합뉴스"
-          ]
-        },
-        {
           "title": "인공지능의 질주, 차세대 비만치료제…올해의 과학 발견은?",
           "summary": "",
           "source": "한겨레",
           "link": "https://www.hani.co.kr/arti/science/science_general/1294639.html",
+          "publishedAt": null,
+          "sourceCount": 1,
+          "otherSources": []
+        },
+        {
+          "title": "인간은 왜 인공지능에 자신의 운명을 묻는가",
+          "summary": "",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/science/future/1294634.html",
+          "publishedAt": null,
+          "sourceCount": 1,
+          "otherSources": []
+        },
+        {
+          "title": "새해 첫날 서울 영하 14도 ‘꽁꽁’…서해안·제주에는 폭설",
+          "summary": "",
+          "source": "한겨레",
+          "link": "https://www.hani.co.kr/arti/science/science_general/1294604.html",
           "publishedAt": null,
           "sourceCount": 1,
           "otherSources": []
@@ -212,31 +213,29 @@
       "name": "가상화폐",
       "items": [
         {
-          "title": "작년 43% 떨어진 비트코인…새해엔 1억원 다시 넘을까",
-          "summary": "지난해 43%가량 떨어진 비트코인이 새해에는 반등해 투자자들의 손실을 줄여줄 수 있을지 관심이 쏠린다.",
-          "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20261229168000002",
-          "publishedAt": "2026-12-31T22:33:00+00:00",
-          "sourceCount": 2,
-          "otherSources": [
-            "매일경제"
-          ]
-        },
-        {
-          "title": "비트코인 4만7000달러 붕괴⋯미·이스라엘 공습에 이란 “보복 개시”",
-          "summary": "[블록미디어 이정화 기자] 비트코인(BTC)이 4만7000달러선 아래로 떨어졌다. 미국과 이스라엘이 이란 공습을 재개한 데 이어 이란군이 보복에 착수했다고 발표하면서 중동 확전 우려가 커졌다.…",
+          "title": "트럼프, “군사목표 달성까지 계속 공격” 비트코인 46K 위태, 원유선물 100달러 돌파",
+          "summary": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령이 이란에 대한 군사작전을 “모든 목표가 달성될 때까지 이어가겠다”고 밝혔다.…",
           "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1186111?utm_source=general&utm_medium=rss",
-          "publishedAt": "2027-01-02T01:23:00+00:00",
+          "link": "https://www.blockmedia.co.kr/archives/1186212?utm_source=general&utm_medium=rss",
+          "publishedAt": "2027-01-02T15:46:49+00:00",
           "sourceCount": 1,
           "otherSources": []
         },
         {
-          "title": "비트코인 47K 밑으로, CNN “이란 공습 3~7일 지속될 것”",
-          "summary": "[블록미디어 이정화 기자] 미국의 이란 공습 이후 비트코인이 4만7000달러선 밑으로 떨어졌다. CNN은 이스라엘 소식통을 인용, “이번 공습이 3~7일 정도 지속될 것으로 예상된다”고 보도했다.…",
+          "title": "비트코인, 2027년 반등 기대에도 거시경제·양자컴 리스크 부담",
+          "summary": "지난해 비트코인 가격이 40% 이상 하락한 이후 새해에도 거시경제 및 사이버 보안 관련 리스크가 부담으로 작용할 것으로 전망된다.1일(현지시간) 로이터통신에 따르면 비트코인은 지난해 약 42% 하락해 2022년 이후 최악의 연간 성적을 기록했다.…",
+          "source": "블로터",
+          "link": "https://www.bloter.net/news/articleView.html?idxno=683033",
+          "publishedAt": "2027-01-02T20:00:00+00:00",
+          "sourceCount": 1,
+          "otherSources": []
+        },
+        {
+          "title": "트럼프, 기자회견 “지난해 공격 훨씬 능가” 비트코인 제자리, 원유선물 100달러 터치",
+          "summary": "[블록미디어 이정화 기자] 트럼프 대통령이 2일(현지시각) 마러라고에서 기자회견을 시작. “지난해 공격을 훨씬 능가하는 공습이었다.…",
           "source": "블록미디어",
-          "link": "https://www.blockmedia.co.kr/archives/1186109?utm_source=general&utm_medium=rss",
-          "publishedAt": "2027-01-02T01:05:43+00:00",
+          "link": "https://www.blockmedia.co.kr/archives/1186194?utm_source=general&utm_medium=rss",
+          "publishedAt": "2027-01-02T14:37:03+00:00",
           "sourceCount": 1,
           "otherSources": []
         }
@@ -247,33 +246,37 @@
       "name": "문화·스포츠",
       "items": [
         {
-          "title": "1월 1일 어린이 새 책",
-          "summary": "",
-          "source": "한겨레",
-          "link": "https://www.hani.co.kr/arti/culture/book/1294589.html",
-          "publishedAt": null,
-          "sourceCount": 1,
-          "otherSources": []
+          "title": "박지수 부상으로 올스타 페스티벌 불참…박소희 대체 발탁",
+          "summary": "박지수(KB스타즈)가 부상으로 여자프로농구 올스타 페스티벌에 불참한다. 대신 팬 투표 21위에 오른 박소희(하나은행)가 대체 선수로 합류한다.…",
+          "source": "조선일보",
+          "link": "https://www.chosun.com/sports/basketball/2027/01/02/GUZDMZBRMZSGINZZHAZGEYZSGE/",
+          "publishedAt": "2027-01-02T07:13:47+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "연합뉴스"
+          ]
         },
         {
-          "title": "프로농구 DB, 21점 열세 뒤집고 4연패 탈출…알바노 36점",
-          "summary": "프로농구 원주 DB가 20점 넘는 열세를 뒤집는 대역전승으로 연패를 끊어내며 2027년을 기분 좋게 시작했다.",
+          "title": "'슈퍼 루키' 이주영 결승 득점…프로농구 가스공사, 4연승 질주",
+          "summary": "프로농구 대구 한국가스공사가 파죽의 4연승을 내달리며 선두권에 더욱 가까워졌다.",
           "source": "연합뉴스",
-          "link": "https://www.yna.co.kr/view/AKR20270101053151007",
-          "publishedAt": "2027-01-01T09:10:35+00:00",
+          "link": "https://www.yna.co.kr/view/AKR20270102059000007",
+          "publishedAt": "2027-01-02T07:35:31+00:00",
           "sourceCount": 2,
           "otherSources": [
             "조선일보"
           ]
         },
         {
-          "title": "1000억원에 바르샤행, 헛소리 아니다! '6경기 6골' 김민수 향한 스코틀랜드의 극찬 \"그와 함께 할 수 있을때 즐겨라\", \"레인저스 역대 최고 이적료 가능!\"→12월 선수상도 유력",
-          "summary": "[스포츠조선 박찬준 기자]김민수를 향한 극찬 릴레이가 이어지고 있다.…",
-          "source": "조선일보",
-          "link": "https://www.chosun.com/sports/world-football/2027/01/02/MQ3DGNRWMJRDOMDDMZRTIYJSGQ/",
-          "publishedAt": "2027-01-02T02:03:57+00:00",
-          "sourceCount": 1,
-          "otherSources": []
+          "title": "정장 한 벌에 팔린 사이 영…MLB 황당 트레이드 사례들",
+          "summary": "미국프로야구 메이저리그(MLB) 역사에는 돈이나 선수 대신 정장 한 벌, 저녁 식사, 살아있는 칠면조가 오간 ...",
+          "source": "연합뉴스",
+          "link": "https://www.yna.co.kr/view/AKR20270102045400007",
+          "publishedAt": "2027-01-02T04:46:13+00:00",
+          "sourceCount": 2,
+          "otherSources": [
+            "조선일보"
+          ]
         }
       ]
     }
@@ -282,186 +285,186 @@
     {
       "id": "politics",
       "name": "정치",
-      "phrase": "새해 첫날 이란 대규모 공격",
-      "sentence": "도널드 트럼프 미국 대통령이 새해 첫날인 1일(현지시간) 이스라엘과 함께 이란에 대한 대규모 공습을...",
-      "articleCount": 250,
-      "link": "https://www.yna.co.kr/view/AKR20270102013252071"
+      "phrase": "이란 대통령 침략자들에 파괴적으로 대응",
+      "sentence": "마수드 페제시키안 이란 대통령은 2일(현지시간) 이란 공격을 재개한 미국과 이스라엘에 보복 대응을 예고했다.",
+      "articleCount": 240,
+      "link": "https://www.yna.co.kr/view/AKR20270102056100109"
     },
     {
       "id": "world",
       "name": "국제정세",
       "phrase": "트럼프 현대전서 유례 찾기 힘든 규모로 이란",
       "sentence": "도널드 트럼프 미국 대통령이 새해 첫날 대이란 군사 공격 재개를 공식 확인했다.…",
-      "articleCount": 250,
+      "articleCount": 225,
       "link": "https://www.chosun.com/international/international_general/2027/01/02/MY3TQNZYMJTGGMTDGM3GIZBXME/"
-    },
-    {
-      "id": "ai",
-      "name": "AI·인공지능",
-      "phrase": "두산 박정원 적기 투자로 AI 시대 성장 기반",
-      "sentence": "박정원 두산그룹 회장은 1일 신년사에서 \"적기 투자와 차질 없는 실행으로 AI(인공지능) 시대 성장 기반을 공...",
-      "articleCount": 241,
-      "link": "https://www.yna.co.kr/view/AKR20270101031700003"
     },
     {
       "id": "sports",
       "name": "스포츠",
-      "phrase": "3세대 옵티머스 로봇 공개 원격 조종 없었다",
-      "sentence": "미국 캘리포니아주 팰로앨토 테슬라 기술본부의 야외 축구장.",
-      "articleCount": 147,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500116"
+      "phrase": "정장 한 벌에 팔린 사이 영",
+      "sentence": "미국프로야구 메이저리그(MLB) 역사에는 돈이나 선수 대신 정장 한 벌, 저녁 식사, 살아있는 칠면조가 오간 ...",
+      "articleCount": 138,
+      "link": "https://www.yna.co.kr/view/AKR20270102045400007"
+    },
+    {
+      "id": "ai",
+      "name": "AI·인공지능",
+      "phrase": "애인·가족에게 AI계정 20여개 빌려 부정행위",
+      "sentence": "세무사 시험에서 인공지능(AI)을 이용해 부정행위를 저지른 수석 합격자 한모(34)씨가 여자친구와 가족으로부터...",
+      "articleCount": 110,
+      "link": "https://www.yna.co.kr/view/AKR20270101055500004"
     },
     {
       "id": "oil",
       "name": "유가·에너지",
-      "phrase": "역내 에너지 시설 공격 땐 보복",
-      "sentence": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령이 1일(현지시각) 이란에 대한 공습을 공식 확인했다.…",
-      "articleCount": 125,
-      "link": "https://www.blockmedia.co.kr/archives/1186066?utm_source=general&utm_medium=rss"
+      "phrase": "정부 국제유가 급등시 휘발유 최고가격제 재도입",
+      "sentence": "정부가 미국과 이스라엘의 이란 공습 재개로 국제유가가 급등해 국내 휘발유 가격이 가파르게 오를 경우 휘발유 최...",
+      "articleCount": 106,
+      "link": "https://www.yna.co.kr/view/AKR20270102058252003"
     },
     {
       "id": "education",
       "name": "교육",
-      "phrase": "김민석에 대학생 선동됐다 규정 말길 ···김",
-      "sentence": "김민석 더불어민주당 대표(오른쪽)가 1일 경남 양산 평산마을에 있는 문재인 전 대통령 사저를 방문해 문 전 대통령을 예방했다.…",
-      "articleCount": 117,
-      "link": "https://www.khan.co.kr/article/202701011644001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=politic_news"
+      "phrase": "고려대도 주민등록번호 등 교수·교직원 개인정보",
+      "sentence": "고려대학교에서 외부인의 불법 접근으로 교직원 등의 각종 개인정보가 유출된 사실이 2일 확인됐다.",
+      "articleCount": 85,
+      "link": "https://www.yna.co.kr/view/AKR20270102073000004"
     },
     {
       "id": "entertain",
       "name": "연예·문화",
-      "phrase": "北김정은 기록영화서도 강릉 침투사건",
-      "sentence": "북한 방송이 김정은 국무위원장 기록영화에서 '강릉 침투 사건' 관련 내용을 들어내고 '조국통일'이 언급된 부분...",
-      "articleCount": 109,
-      "link": "https://www.yna.co.kr/view/AKR20270101064100504"
+      "phrase": "박보영·공명 연상연하 커플 탄생",
+      "sentence": "배우 박보영(36)과 공명(32)이 교제 중이다.",
+      "articleCount": 78,
+      "link": "https://www.yna.co.kr/view/AKR20270102043000005"
+    },
+    {
+      "id": "telecom",
+      "name": "통신",
+      "phrase": "서울역 진입하던 KTX",
+      "sentence": "2026년 9월27일 서울역 승강장에 귀경 행렬이 이어지고 있다.",
+      "articleCount": 72,
+      "link": "https://www.khan.co.kr/article/202701012316001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news"
     },
     {
       "id": "trade",
       "name": "수출·관세",
-      "phrase": "작년 수출 1조2천억달러·세계 4위 반열",
-      "sentence": "지난해 한국 수출이 1조2천억달러에 육박하는 실적을 내며 역대 최대 기록을 달성했다.",
-      "articleCount": 99,
-      "link": "https://www.yna.co.kr/view/AKR20270101023953003"
+      "phrase": "정부 국제유가 급등시 휘발유 최고가격제 재도입",
+      "sentence": "산업통상부는 2일 '자원 수급상황 점검회의'를 긴급 개최하고 미국과 이스라엘의 이란 공습 재개가 국내 원유, ...",
+      "articleCount": 56,
+      "link": "https://www.yna.co.kr/view/AKR20270102058251003"
     },
     {
-      "id": "semiconductor",
-      "name": "반도체",
-      "phrase": "SK 곽노정 CEO AI가 세상 바꾸는",
-      "sentence": "SK하이닉스[000660]의 곽노정 대표이사(CEO)가 시장 변동과 불확실성이 더욱 커지는 상황에서 변화의 속...",
-      "articleCount": 91,
-      "link": "https://www.yna.co.kr/view/AKR20270102022600003"
+      "id": "health",
+      "name": "건강·의료",
+      "phrase": "체감 영하 32도 강추위 설악산서",
+      "sentence": "새해 첫 주말인 2일 설악산의 체감온도가 영하 32.3도까지 떨어지는 등 강원지역에 매서운 한파가 기승을 부리고 있는 가운데 설악산에서는 동상과 낙상 사고가 잇따…",
+      "articleCount": 48,
+      "link": "https://www.nocutnews.co.kr/news/6630221"
     },
     {
       "id": "industry",
       "name": "산업·기업",
       "phrase": "볼보코리아 고객 개인정보 해킹 유출 가능성",
       "sentence": "볼보자동차코리아가 해킹으로 일부 고객의 개인정보가 유출됐을 가능성이 있는 것으로 파악돼 조사에 나섰다.",
-      "articleCount": 89,
+      "articleCount": 47,
       "link": "https://www.yna.co.kr/view/AKR20270101064500003"
-    },
-    {
-      "id": "health",
-      "name": "건강·의료",
-      "phrase": "올해도 서울아산병원에 1억",
-      "sentence": "배우 김우빈 씨(38·사진)가 2027년 새해를 맞아 서울아산병원에 1억 원을 기부했다고 소속사 에이엠엔터테인먼트가 1일 밝혔다.…",
-      "articleCount": 75,
-      "link": "https://www.donga.com/news/People/article/all/20270101/135304283/2"
     },
     {
       "id": "realestate",
       "name": "부동산",
-      "phrase": "홍지선 국토장관 주택공급 전격전",
-      "sentence": "홍지선 국토교통부 장관은 새해 공공과 민간의 공급역량을 총동원해 주택 공급에 속도를 내며 주거 안정에 힘쓰겠다...",
-      "articleCount": 74,
-      "link": "https://www.yna.co.kr/view/AKR20270101023300003"
+      "phrase": "중국 헝다 부동산 결국 파산",
+      "sentence": "중국 부동산 위기를 상징하는 헝다(恒大·에버그란데) 그룹의 핵심 자회사가 파산했다.",
+      "articleCount": 37,
+      "link": "https://www.chosun.com/international/international_general/2027/01/02/MUZWMMRSMEYTMNBUMI2GEOLBG4/"
+    },
+    {
+      "id": "semiconductor",
+      "name": "반도체",
+      "phrase": "삼성 사장단과 신년 만찬",
+      "sentence": "이재용 삼성전자 회장이 2일 삼성그룹 계열사 사장단과 신년 만찬을 가지고 올해 경영 행보를 시작했다.…",
+      "articleCount": 36,
+      "link": "https://www.chosun.com/economy/tech_it/2027/01/02/MJRTMZBWMU2WCOBSGJRDQMJSGM/"
     },
     {
       "id": "stock",
       "name": "증시",
-      "phrase": "세계 부자 1위 머스크",
-      "sentence": "일론 머스크 테슬라·스페이스X 최고경영자(CEO)가 세계 최고 부자 자리를 지켰다.",
-      "articleCount": 67,
-      "link": "https://www.seoul.co.kr/news/newsView.php?id=20270101500100"
+      "phrase": "자사주 소각 대신 현금배당",
+      "sentence": "더블유게임즈가 미국 나스닥 상장 자회사 더블다운인터액티브(DDI)의 완전자회사화를 추진하면서 주주환원 정책도 바꾼다.…",
+      "articleCount": 36,
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682877"
     },
     {
       "id": "price",
       "name": "물가·고용",
-      "phrase": "오·한 날세운 張⋯ 여야 반쪽 신년회",
-      "sentence": "연합뉴스 여야는 1일 ‘반쪽짜리 신년회’로 새해를 시작했다.",
-      "articleCount": 56,
-      "link": "https://www.kmib.co.kr/article/20270101500436"
+      "phrase": "청년고용법안 등 일몰법안 8건",
+      "sentence": "청년고용법안 등 일몰법안 8건, 처리 무산 위기 처했다",
+      "articleCount": 30,
+      "link": "https://www.hani.co.kr/arti/politics/politics_general/1294567.html"
     },
     {
       "id": "science",
       "name": "우주·과학",
-      "phrase": "오태석 우주청장 2027년 대체불가 우주항공",
-      "sentence": "오태석 우주항공청장이 2027년 새해를 맞아 \"대한민국이 '대체 불가 우주항공 강국'으로 도약할 수 있도록 최...",
-      "articleCount": 45,
-      "link": "https://www.yna.co.kr/view/AKR20261231132800017"
-    },
-    {
-      "id": "telecom",
-      "name": "통신",
-      "phrase": "서울역 진입하던 KTX",
-      "sentence": "(서울=연합뉴스) 김채린 기자 강민지 고운선 수습기자 = 새해 첫날인 1일 오후 9시 26분께 서울역으로 진입하던 KTX 열차가 선로에 무단 진...",
-      "articleCount": 38,
-      "link": "https://www.yna.co.kr/view/AKR20270101070100004"
+      "phrase": "지구바라기 천리안위성 2기",
+      "sentence": "‘지구바라기’ 천리안위성 2기, 서로를 포착한 순간",
+      "articleCount": 23,
+      "link": "https://www.hani.co.kr/arti/science/science_general/1294157.html"
     },
     {
       "id": "rate",
       "name": "금리",
-      "phrase": "채권액 240조원 규모",
-      "sentence": "중국 법원이 부동산 위기의 상징으로 꼽히는 헝다(恒大·에버그란데)의 핵심 자회사에 파산을 선고했다.",
-      "articleCount": 36,
-      "link": "https://www.yna.co.kr/view/AKR20270102023800009"
-    },
-    {
-      "id": "retail",
-      "name": "유통·소비",
-      "phrase": "롯데百 연말 카운트다운에 5만명",
-      "sentence": "롯데백화점은 작년 12월 31일 서울 중구 롯데백화점 본점 일대에서 개최한 연말 카운트다운 행사 '더 카운트다...",
-      "articleCount": 32,
-      "link": "https://www.yna.co.kr/view/AKR20270101019051030"
-    },
-    {
-      "id": "climate",
-      "name": "환경·기후",
-      "phrase": "고아라 새해 사진에 BTS 슈가 소환",
-      "sentence": "배우 고아라가 새해 첫날 공개한 여행 사진 한 장을 두고 온라인에서 열애설이 불거졌다.",
-      "articleCount": 31,
-      "link": "https://www.nocutnews.co.kr/news/6630175"
-    },
-    {
-      "id": "labor",
-      "name": "노동",
-      "phrase": "김영훈 정년 연장 미룰 수 없어",
-      "sentence": "김영훈 고용노동부 장관은 1일 국회의 법정 정년 연장 입법 논의를 적극적으로 지원하고 상생 고용 방안을 만들겠...",
+      "phrase": "휘발유 최고가격제 재도입 검토",
+      "sentence": "정부가 미국과 이스라엘의 이란 공습 재개로 중동지역 군사적 긴장이 고조되자 국제유가와 금융시장에 대한 24시간 비상점검체계를 가동했다.…",
       "articleCount": 20,
-      "link": "https://www.yna.co.kr/view/AKR20261231108500530"
-    },
-    {
-      "id": "game",
-      "name": "게임",
-      "phrase": "손동준 기자의 교회 아재] 운전석에선 보이지",
-      "sentence": "AI 생성 이미지 지난 주말 아이를 태우고 아내를 데리러 가는 길.",
-      "articleCount": 17,
-      "link": "https://www.kmib.co.kr/article/20270101500347"
+      "link": "https://www.nocutnews.co.kr/news/6630225"
     },
     {
       "id": "crypto",
       "name": "가상자산",
-      "phrase": "작년 43% 떨어진 비트코인",
-      "sentence": "지난해 43%가량 떨어진 비트코인이 새해에는 반등해 투자자들의 손실을 줄여줄 수 있을지 관심이 쏠린다.",
-      "articleCount": 15,
-      "link": "https://www.yna.co.kr/view/AKR20261229168000002"
+      "phrase": "군사목표 달성까지 계속 공격 비트코인 46K",
+      "sentence": "[블록미디어 이정화 기자] 도널드 트럼프 미국 대통령이 이란에 대한 군사작전을 “모든 목표가 달성될 때까지 이어가겠다”고 밝혔다.…",
+      "articleCount": 19,
+      "link": "https://www.blockmedia.co.kr/archives/1186212?utm_source=general&utm_medium=rss"
+    },
+    {
+      "id": "retail",
+      "name": "유통·소비",
+      "phrase": "인플루언서와 손 잡은 유통업계",
+      "sentence": "취향 좇는 팔로어가 고객...인플루언서와 손 잡은 유통업계",
+      "articleCount": 16,
+      "link": "https://www.hani.co.kr/arti/economy/consumer/1294629.html"
+    },
+    {
+      "id": "climate",
+      "name": "환경·기후",
+      "phrase": "세계 태양광 21% 늘어 원전 추월",
+      "sentence": "세계 태양광 21% 늘어 원전 추월…재생에너지, 석탄도 추월할까?",
+      "articleCount": 16,
+      "link": "https://www.hani.co.kr/arti/science/science_general/1294525.html"
+    },
+    {
+      "id": "game",
+      "name": "게임",
+      "phrase": "소셜카지노 노린 까닭",
+      "sentence": "글로벌 소셜카지노 시장이 줄어드는데도 국내 게임사들의 인수는 이어지고 있다.",
+      "articleCount": 10,
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682927"
+    },
+    {
+      "id": "labor",
+      "name": "노동",
+      "phrase": "한은·예보 등 6곳 노조 강제이전 철회하라",
+      "sentence": "한은·예보 등 6곳 노조 “강제이전 철회하라”…광화문서 공동 집회",
+      "articleCount": 10,
+      "link": "https://www.hani.co.kr/arti/economy/finance/1294520.html"
     },
     {
       "id": "fx",
       "name": "환율",
-      "phrase": "유로·엔 약세 속 원화는 반등",
-      "sentence": "미국 달러화 가치가 작년 한해 9.3% 오르며 2015년 이후 가장 큰 폭으로 상승했다.",
-      "articleCount": 14,
-      "link": "https://www.yna.co.kr/view/AKR20270101015400009"
+      "phrase": "세밑 달러화 가치 연중 최고",
+      "sentence": "세밑 달러화 가치 연중 최고…새해에도 AI발 상승 압력 지속",
+      "articleCount": 8,
+      "link": "https://www.hani.co.kr/arti/economy/global/1294548.html"
     }
   ],
   "topicCatalog": [
@@ -559,31 +562,7 @@
     }
   ],
   "lottery": {
-    "lotto": {
-      "round": 1256,
-      "drawDate": "2026-12-26",
-      "numbers": [
-        9,
-        10,
-        15,
-        21,
-        23,
-        40
-      ],
-      "bonus": 28,
-      "firstPrizeWinners": 15,
-      "firstPrizeAmount": 2011547200,
-      "link": "https://www.dhlottery.co.kr/lt645/result"
-    },
-    "pension": {
-      "round": 348,
-      "drawDate": "2026-12-31",
-      "group": "4",
-      "number": "919223",
-      "bonus": "649555",
-      "firstPrizeWinners": 1,
-      "firstPrizeAmount": 1680000000,
-      "link": "https://www.dhlottery.co.kr/pt720/result"
-    }
+    "lotto": null,
+    "pension": null
   }
 }
